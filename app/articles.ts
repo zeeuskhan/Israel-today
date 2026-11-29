@@ -1,4 +1,5 @@
 export type Article = {
+  language?: "en";
   slug: string;
   category: string;
   title: string;
@@ -8932,7 +8933,527 @@ export const articles: Article[] = [
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
 }
-
+,
+  {
+    "slug": "netanyahu-eisenkot-rotation-talks-israel-government-november-29-2026",
+    "language": "en",
+    "category": "פוליטיקה",
+    "title": "Netanyahu and Eisenkot Open High-Stakes Talks on a Rotating Israeli Government",
+    "description": "A proposed power-sharing deal puts Gadi Eisenkot first in a rotating premiership, but the parties still face major policy and coalition obstacles.",
+    "publishedAt": "2026-11-29T11:20:00+02:00",
+    "displayDate": "November 29, 2026",
+    "readTime": "6 min read",
+    "keywords": [
+      "Israel government talks 2026",
+      "Benjamin Netanyahu",
+      "Gadi Eisenkot",
+      "rotating prime minister",
+      "Israeli coalition"
+    ],
+    "intro": "Israeli Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot moved toward direct talks on Sunday after Netanyahu offered to serve second in a proposed rotating government. The meeting was shifted to the Kirya defence headquarters in Tel Aviv and was expected to begin with a security briefing, according to The Times of Israel. Reuters reported that Eisenkot has until December 6 to form a government, with a possible 14-day extension. No coalition agreement or transfer of power had been confirmed when this article was prepared.",
+    "sections": [
+      {
+        "heading": "What changed in the proposal",
+        "paragraphs": [
+          "Netanyahu’s offer reverses his earlier insistence that the leader of the largest party should take the first turn as prime minister. Under the proposal, Eisenkot would lead first and Netanyahu would become alternate prime minister. Reuters reported that Netanyahu framed the concession as a response to what he described as existential security threats and the possibility of a government unable to address them.",
+          "The offer followed coalition agreements between Eisenkot’s Yashar party and two potential partners, the Democrats and Yisrael Beiteinu. Those agreements appear to have increased pressure on Likud to negotiate, but they do not by themselves establish a governing majority. The parliamentary arithmetic and the positions of other parties remain decisive."
+        ]
+      },
+      {
+        "heading": "Why the talks remain uncertain",
+        "paragraphs": [
+          "Eisenkot said his team had sought substantive negotiations for weeks and invited Netanyahu to discuss policy principles. The Times of Israel reported that Eisenkot gave Likud 24 hours to demonstrate that the proposal was genuine. Separate media reports described disagreements over timing and security-related conditions; those details remain attributed reports, not confirmed terms of a signed agreement.",
+          "The parties would need to resolve issues extending beyond the order of the premiership. These include military conscription, the composition of the cabinet, the budget, the role of religious parties and the policy framework for security and diplomacy. A headline-making rotation offer cannot substitute for written agreements and a confidence vote."
+        ]
+      },
+      {
+        "heading": "The constitutional timetable",
+        "paragraphs": [
+          "President Isaac Herzog tasked Eisenkot with forming a government after the October 27 election produced no clear governing majority. Reuters reported that the initial deadline is December 6 and that an extension of up to 14 days may be available. The precise timetable and any extension should be checked against official presidential and parliamentary announcements.",
+          "For Israelis, the immediate test is whether Sunday’s meeting produces an agreed negotiating framework, not simply whether the two leaders appear together. Until a government is sworn in, the caretaker administration remains responsible for day-to-day government. Israel Today will update this report when the parties or the President’s Office publish confirmed decisions."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters — At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot",
+        "url": "https://www.reuters.com/world/middle-east/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-2026-11-28/"
+      },
+      {
+        "label": "The Times of Israel — Eisenkot-Netanyahu meeting to be held at IDF headquarters",
+        "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-meeting-on-potential-unity-government-to-be-held-at-idf-hq-begin-with-security-update/"
+      }
+    ],
+    "sourceNote": "This report distinguishes public statements from reported negotiating conditions. No final coalition agreement had been confirmed at publication."
+  },
+  {
+    "slug": "msf-gaza-clinic-strike-two-watchmen-disputed-claims-november-2026",
+    "language": "en",
+    "category": "ביטחון ודיפלומטיה",
+    "title": "Gaza Clinic Strike Kills Two MSF Watchmen as Israel and Aid Group Give Conflicting Accounts",
+    "description": "Doctors Without Borders says two colleagues were killed near its Gaza City clinic; Israel’s military says the men were Hamas operatives working as guards.",
+    "publishedAt": "2026-11-29T11:10:00+02:00",
+    "displayDate": "November 29, 2026",
+    "readTime": "6 min read",
+    "keywords": [
+      "Gaza clinic strike November 2026",
+      "Doctors Without Borders",
+      "MSF Gaza",
+      "IDF statement",
+      "humanitarian facilities"
+    ],
+    "intro": "Doctors Without Borders, also known as Médecins Sans Frontières (MSF), said an Israeli strike near one of its clinics in Gaza City late Friday killed two men who worked as watchmen. MSF said the clinic was clearly marked and that its coordinates had been shared with the Israeli military. The Israel Defense Forces said the two men were Hamas militants serving as security guards. The Associated Press reported that the military did not provide evidence for that allegation in its public statement.",
+    "sections": [
+      {
+        "heading": "What the two sides have said",
+        "paragraphs": [
+          "MSF described the deaths as the killing of two colleagues and called for accountability. The organization said its premises carried MSF markings and that the location had been communicated to Israeli forces. It said the deaths brought the number of its colleagues killed in Gaza since the start of the war to 17.",
+          "The IDF said it had killed two Hamas operatives who worked as security guards at the clinic. That is the military’s account of the men’s alleged affiliations and activities. The public reporting available at the time of publication did not include independent evidence resolving the competing descriptions."
+        ]
+      },
+      {
+        "heading": "Why the location and notification matter",
+        "paragraphs": [
+          "Medical facilities and humanitarian personnel receive protections under international humanitarian law. Those protections are not unlimited in every circumstance, but any allegation that a protected site was used for military purposes requires careful examination of the facts and applicable legal standards. A claim by one party does not, on its own, settle whether the legal conditions for an attack were met.",
+          "MSF’s statement that it shared the clinic’s coordinates raises questions about notification procedures, the accuracy of location data and how information is handled during military operations. The IDF’s account raises separate questions about the evidence supporting its identification of the two men. Independent investigation would be needed to establish the full circumstances."
+        ]
+      },
+      {
+        "heading": "What remains unverified",
+        "paragraphs": [
+          "The publicly available accounts do not establish whether the two men were members of an armed group, whether they were directly participating in hostilities at the time, or what intelligence informed the strike. Nor do the reports provide a complete independent assessment of damage to the clinic or nearby infrastructure.",
+          "Further information could come from an IDF investigation, MSF documentation, witness accounts, medical records or an independent inquiry. Until then, the responsible approach is to attribute each claim to its source and avoid presenting either side’s account as an independently established finding."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Associated Press — Houthis report airstrikes in Yemen, Israeli strike kills 2 near Gaza clinic",
+        "url": "https://apnews.com/article/mideast-israel-gaza-ukraine-libya-israel-houthis-november-28-2026-088cd858cd7def5c2c2296882e6e5be4"
+      },
+      {
+        "label": "The Times of Israel — IDF says Gaza strike killed two terror operatives working for MSF",
+        "url": "https://www.timesofisrael.com/idf-says-gaza-strike-killed-two-terror-operatives-working-for-doctors-without-borders/"
+      }
+    ],
+    "sourceNote": "MSF’s account and the IDF’s allegation are presented separately. The available reporting does not independently resolve the disputed claims."
+  },
+  {
+    "slug": "west-bank-mughayir-electricity-workers-attack-nine-arrests-november-2026",
+    "language": "en",
+    "category": "חדשות מקומיות",
+    "title": "Nine Suspects Arrested After Masked Men Attack Electricity Workers in West Bank Village",
+    "description": "Police say three East Jerusalem electricity-company employees were attacked while repairing a power pole in Mughayir; four vehicles were seized.",
+    "publishedAt": "2026-11-29T10:55:00+02:00",
+    "displayDate": "November 29, 2026",
+    "readTime": "5 min read",
+    "keywords": [
+      "Mughayir attack November 2026",
+      "West Bank violence",
+      "East Jerusalem Electric Company",
+      "Israel Police",
+      "electricity workers"
+    ],
+    "intro": "Israeli police said nine suspects were arrested after three employees of the East Jerusalem Electric Company were attacked while repairing an electricity pole in the West Bank village of Mughayir on Saturday. The Jerusalem Post reported that four vehicles were seized and that police and military forces opened an investigation. The Israel Defense Forces condemned the attack. The allegations concern specific suspects and should not be generalized to an entire community.",
+    "sections": [
+      {
+        "heading": "What happened in Mughayir",
+        "paragraphs": [
+          "According to the police account reported by The Jerusalem Post, the three workers were carrying out maintenance when masked men approached them. Video described in the report showed men carrying clubs and stones and attacking the workers. The report said the workers were Arab Israeli employees of the East Jerusalem Electric Company.",
+          "The police said officers, Border Police and IDF troops were dispatched to the scene, where investigators began collecting evidence and witness testimony. The reported arrests and seizure of vehicles are investigative steps; they do not amount to convictions or establish the guilt of every person detained."
+        ]
+      },
+      {
+        "heading": "The importance of protecting civilian infrastructure crews",
+        "paragraphs": [
+          "Electricity repair teams often need to enter areas where damaged lines or poles affect residents on more than one side of a political or administrative boundary. Their work can be dangerous even without violence, particularly when crews operate near roads, exposed wires or unstable equipment.",
+          "Attacks on repair workers can delay restoration, increase risks to residents and undermine access to essential services. The reported coordination with security forces, as described by KAN and cited by the Jerusalem Post, is relevant to the investigation but does not by itself establish every detail of the incident."
+        ]
+      },
+      {
+        "heading": "What investigators need to establish",
+        "paragraphs": [
+          "Investigators will need to determine who took part, what injuries were sustained, whether weapons or vehicles were used, and whether there was planning or a wider pattern. Evidence may include video, forensic material, medical documentation and witness statements. Suspects remain entitled to due process.",
+          "The IDF’s condemnation and the police investigation are important official responses, but the final legal outcome depends on evidence presented in court. Further updates should be based on police statements, charging decisions and independently corroborated reporting."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Jerusalem Post — Masked extremists attack three electrical workers in West Bank village",
+        "url": "https://www.jpost.com/onlybody/article/916379"
+      },
+      {
+        "label": "Associated Press — Middle East roundup, including West Bank arrests",
+        "url": "https://apnews.com/article/mideast-israel-gaza-ukraine-libya-israel-houthis-november-28-2026-088cd858cd7def5c2c2296882e6e5be4"
+      }
+    ],
+    "sourceNote": "Arrests are not convictions. Details of the attack are attributed to police and the reporting cited above."
+  },
+  {
+    "slug": "israel-police-chief-interpol-hong-kong-ben-gvir-dispute-2026",
+    "language": "en",
+    "category": "פוליטיקה",
+    "title": "Israel Police Chief Heads to Interpol Meeting Despite Dispute With Ben-Gvir",
+    "description": "Commissioner Danny Levy plans to attend Interpol’s Hong Kong assembly after National Security Minister Itamar Ben-Gvir objected to the trip and challenged his authority to represent Israel.",
+    "publishedAt": "2026-11-29T10:40:00+02:00",
+    "displayDate": "November 29, 2026",
+    "readTime": "5 min read",
+    "keywords": [
+      "Danny Levy Interpol 2026",
+      "Itamar Ben-Gvir",
+      "Israel Police",
+      "Interpol General Assembly",
+      "Hong Kong"
+    ],
+    "intro": "Israel Police Commissioner Danny Levy said he would travel to Hong Kong for Interpol’s General Assembly despite opposition from National Security Minister Itamar Ben-Gvir. The minister told Interpol officials that he had not authorized Levy’s participation and that the commissioner would not represent Israel, according to The Jerusalem Post. Israel Police said Levy intended to meet law-enforcement leaders and strengthen international cooperation. The public reports do not settle the legal question of what approval is required for the commissioner’s attendance.",
+    "sections": [
+      {
+        "heading": "The dispute over the delegation",
+        "paragraphs": [
+          "Ben-Gvir said he had approved participation by police professionals but not Levy’s request to lead the delegation. His office argued that the commissioner should remain in Israel for a cabinet meeting and because of domestic security and crime concerns. The minister also said the trip had not been approved under the relevant procedure.",
+          "Israel Police gave a different institutional rationale. The force said Levy’s participation would allow meetings with law-enforcement chiefs and help deepen professional ties and cooperation on transnational crime and security. The commissioner’s decision to travel has therefore become a public dispute about oversight, operational independence and international representation."
+        ]
+      },
+      {
+        "heading": "Why Interpol attendance matters",
+        "paragraphs": [
+          "Interpol’s General Assembly brings together representatives of member countries’ law-enforcement bodies to discuss cooperation, governance and shared policing challenges. Participation can support information-sharing and working relationships, but it does not automatically mean that every attendee is authorized to speak for a national government on every political issue.",
+          "The distinction between a police commissioner attending in a professional capacity and leading an officially accredited national delegation is central to the disagreement. The available reporting does not provide a definitive legal ruling on the minister’s authority or Interpol’s final accreditation decision."
+        ]
+      },
+      {
+        "heading": "What to watch next",
+        "paragraphs": [
+          "The assembly is scheduled for November 30 to December 3 in Hong Kong. Relevant developments include whether Levy is admitted in an official capacity, whether the government issues further instructions and whether the Attorney General or another authority clarifies the applicable procedure.",
+          "The dispute also comes amid a tense relationship between the minister and the police leadership following Israel’s inconclusive election. That political context may explain why the trip has become contentious, but it should not be treated as proof of either side’s legal position."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Jerusalem Post — Police chief to attend Interpol assembly despite Ben-Gvir’s objections",
+        "url": "https://www.jpost.com/israel-news/article-916406"
+      },
+      {
+        "label": "The Times of Israel — Police chief heads to Interpol conference abroad",
+        "url": "https://www.timesofisrael.com/police-chief-heads-to-interpol-conference-abroad-defying-ben-gvirs-objections/"
+      }
+    ],
+    "sourceNote": "The minister’s and police’s positions are attributed to their respective offices. The legal status of the commissioner’s attendance was not conclusively established in the cited reporting."
+  },
+  {
+    "slug": "israel-winter-storm-heavy-rain-flooding-hermon-snow-november-2026",
+    "language": "en",
+    "category": "חדשות מקומיות",
+    "title": "Israel Braces for Heavy Rain, Flood Risk and Possible Snow on Mount Hermon",
+    "description": "The Israel Meteorological Service forecasts a major change after a dry spell, with more than 100 millimeters possible in some areas later in the week.",
+    "publishedAt": "2026-11-29T10:25:00+02:00",
+    "displayDate": "November 29, 2026",
+    "readTime": "5 min read",
+    "keywords": [
+      "Israel weather forecast November 2026",
+      "heavy rain Israel",
+      "Mount Hermon snow",
+      "flood warning Israel",
+      "Israel Meteorological Service"
+    ],
+    "intro": "Israel is preparing for a wetter and colder spell, with heavy rain, strong winds, possible flooding and significant snowfall on Mount Hermon forecast in the coming days. The Jerusalem Post, citing the Israel Meteorological Service, reported that rainfall could exceed 100 millimeters in parts of northern Israel, the coastal plain and the Shfela. The forecast is time-sensitive and may change; residents should check the latest official warnings before travelling or making plans.",
+    "sections": [
+      {
+        "heading": "What the forecast says",
+        "paragraphs": [
+          "The forecast described a sharp shift after an extended dry period and an unusually warm weekend. Rain was expected across northern and central Israel on Sunday, with temperatures falling while remaining slightly above seasonal averages at first. The strongest part of the storm was forecast for Tuesday and Wednesday.",
+          "More than 100 millimeters of rain was possible in some northern and coastal areas, according to the report. That is a forecast, not a confirmed rainfall total. Local conditions can differ considerably, especially between coastal districts, inland valleys and elevated terrain."
+        ]
+      },
+      {
+        "heading": "Where flooding and snow are possible",
+        "paragraphs": [
+          "Heavy rainfall can produce rapid runoff in urban areas, low-lying roads and wadis. Drivers should pay attention to road closures and avoid entering flooded roads or streams. Strong winds may also affect trees, temporary structures and outdoor equipment.",
+          "Mount Hermon was forecast to receive significant snowfall, potentially the first major snow of the season. Snowfall forecasts depend on temperature and elevation and can change as the system approaches. Visitors should check resort and road updates before travelling."
+        ]
+      },
+      {
+        "heading": "How to follow official alerts",
+        "paragraphs": [
+          "The Israel Meteorological Service publishes weather warnings and city-level forecasts. Its public alerts included a yellow thunderstorm warning for several northern and valley areas early on November 29. Warnings are issued for specific places and time windows, so a warning for one district should not be assumed to apply nationwide.",
+          "Residents should secure loose outdoor items, allow extra time for travel, follow emergency-service instructions and monitor official updates. This article will be updated if the Meteorological Service changes the expected timing, intensity or affected areas."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Jerusalem Post — Israel braces for heavy rainfall, flooding and Mount Hermon snow",
+        "url": "https://www.jpost.com/israel-news/article-916415"
+      },
+      {
+        "label": "Israel Meteorological Service — Weather alerts and forecasts",
+        "url": "https://ims.gov.il/he/ImsNewsFlashPage"
+      }
+    ],
+    "sourceNote": "Weather information is a forecast as of November 29, 2026, not a guarantee. Check the Israel Meteorological Service for the latest local warnings."
+  },
+  {
+    "slug": "egypt-border-balloon-smuggling-15-rifles-100kg-drugs-israel-november-2026",
+    "language": "en",
+    "category": "ביטחון",
+    "title": "IDF Says Balloon Smuggling Attempt Carried 15 Rifles and More Than 100 Kilograms of Drugs",
+    "description": "Israeli forces say they recovered 15 Kalashnikov rifles, two phones and three sacks of suspected narcotics after balloons crossed the western border.",
+    "publishedAt": "2026-11-29T10:10:00+02:00",
+    "displayDate": "November 29, 2026",
+    "readTime": "5 min read",
+    "keywords": [
+      "Israel balloon smuggling November 2026",
+      "Egypt border smuggling",
+      "15 Kalashnikov rifles",
+      "drug seizure Israel",
+      "IDF Border Police"
+    ],
+    "intro": "The Israel Defense Forces and police said they intercepted a cross-border smuggling attempt involving balloons carrying 15 Kalashnikov rifles, two mobile phones and more than 100 kilograms of suspected drugs. The military said troops from its 80th Division and police units located the cargo after detecting balloons moving into Israeli territory from the west. The seized items were transferred to security authorities for further handling. The authorities had not publicly identified suspects or the type of drug in the cited reports.",
+    "sections": [
+      {
+        "heading": "What security forces reported",
+        "paragraphs": [
+          "The IDF said the balloons were detected overnight and that soldiers and police officers were sent to locate them. The cargo reportedly included 15 rifles, two mobile phones and three sacks containing more than 100 kilograms of an unnamed substance suspected to be drugs.",
+          "The Jerusalem Post reported that the weapons, phones and suspected narcotics were transferred to security forces. The public statement did not identify a suspected recipient network, specify the precise launch location or announce arrests connected to this particular shipment."
+        ]
+      },
+      {
+        "heading": "Why the method is drawing attention",
+        "paragraphs": [
+          "Israeli security reporting has described increased use of unmanned aerial systems and, more recently, balloons in attempts to move contraband across borders. Balloons can be difficult to control and may depend on wind conditions, but they can also carry cargo without a pilot crossing the border.",
+          "Authorities face a mix of security and criminal risks when weapons and drugs are moved together. Rifles can be diverted into criminal markets or used in violent attacks, while large narcotics shipments can support organized crime. The seizure itself does not establish who ordered the attempt or where the cargo was ultimately intended to go."
+        ]
+      },
+      {
+        "heading": "What remains unknown",
+        "paragraphs": [
+          "The type and street value of the suspected drugs were not specified in the reports. There was also no public account of arrests, the identity of the people behind the operation or whether investigators linked the shipment to previous attempts.",
+          "Further details should come from police or military statements and any subsequent indictments. Until then, the figures should be attributed to the IDF and police rather than presented as independently measured totals."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Jerusalem Post — IDF intercepts balloons carrying drugs and 15 Kalashnikov rifles",
+        "url": "https://www.jpost.com/israel-news/article-916375"
+      },
+      {
+        "label": "The Times of Israel — Large shipment of weapons and drugs attached to balloons seized",
+        "url": "https://www.timesofisrael.com/liveblog_entry/large-shipment-of-weapons-drugs-attached-to-balloons-seized-on-egypt-border-idf/"
+      }
+    ],
+    "sourceNote": "The quantities and description of the cargo are attributed to the IDF and police. The substance was not publicly identified in the cited reports."
+  },
+  {
+    "slug": "raam-mansour-abbas-hamas-terror-designation-coalition-talks-november-2026",
+    "language": "en",
+    "category": "פוליטיקה",
+    "title": "Ra’am Leader Mansour Abbas Says Party’s Position on Hamas Is Clear Amid Coalition Talks",
+    "description": "Abbas pointed to a bill his party co-sponsored that describes Hamas as a terrorist organization, a statement with potential implications for coalition negotiations.",
+    "publishedAt": "2026-11-29T09:55:00+02:00",
+    "displayDate": "November 29, 2026",
+    "readTime": "6 min read",
+    "keywords": [
+      "Mansour Abbas Hamas statement",
+      "Raam party Israel",
+      "Gadi Eisenkot coalition",
+      "Israeli Arab politics",
+      "Hamas designation"
+    ],
+    "intro": "Ra’am chairman Mansour Abbas said in a televised interview that the party’s position on Hamas was clear, pointing to legislation his party co-sponsored that describes Hamas as a terrorist organization. The interview, broadcast by Channel 12 on Saturday night, comes as Gadi Eisenkot seeks to assemble a new Israeli government. The Times of Israel reported that Abbas said he had voted for the bill and that the issue was settled for him. The statement may affect coalition discussions, but it does not by itself establish that Ra’am has signed a coalition agreement.",
+    "sections": [
+      {
+        "heading": "What Abbas said",
+        "paragraphs": [
+          "During the interview, Abbas referred to a bill that includes language describing Hamas as a terrorist organization. When asked to clarify the wording, he pointed to the text and said the matter was closed for him. The Times of Israel reported that he had avoided making an unprompted declaration but confirmed that his party had co-sponsored the bill and that he had voted for it.",
+          "Abbas also said that his hesitation about how to express the position publicly had been driven by concerns about how the wording might be used politically. His comments should be understood as his own explanation, not as a statement that every voter or member of the Arab political community shares the same view."
+        ]
+      },
+      {
+        "heading": "Why the statement matters for coalition arithmetic",
+        "paragraphs": [
+          "Ra’am’s potential role in a government led by Eisenkot has been discussed as one possible route to a parliamentary majority. The coalition talks involve policy commitments and mutual trust, not only statements about Hamas. Parties would also need to agree on domestic priorities, budgets, civil equality, security policy and the limits of coalition partners’ responsibilities.",
+          "Abbas has said Ra’am does not seek to manage Israel’s foreign or security policy and has emphasized personal safety and services for Arab citizens. Whether that position is acceptable to other potential partners remains a political question that must be resolved through formal negotiations."
+        ]
+      },
+      {
+        "heading": "Security concerns and public reaction",
+        "paragraphs": [
+          "The Times of Israel reported that Abbas said the public declaration could increase threats against him and his family. Such threats should be treated seriously, but the reports do not establish who might be responsible or whether a specific threat has been substantiated by authorities.",
+          "The political significance of the interview will depend on what Ra’am agrees to in writing and how other parties respond. Until a signed agreement and confidence vote are confirmed, the party’s comments should not be treated as proof that it has joined a government."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Times of Israel — Mansour Abbas affirms that Ra’am considers Hamas a terror organization",
+        "url": "https://www.timesofisrael.com/mansour-abbas-affirms-that-his-raam-party-considers-hamas-a-terror-organization/"
+      },
+      {
+        "label": "The Jerusalem Post — Ra’am chairman Abbas calls Hamas a terrorist organization",
+        "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916396"
+      }
+    ],
+    "sourceNote": "The article summarizes Abbas’s televised comments as reported by the cited outlets. Coalition implications remain uncertain until formal agreements are announced."
+  },
+  {
+    "slug": "eight-western-countries-palestinian-elections-first-quarter-2027-israel-diplomacy",
+    "language": "en",
+    "category": "חוץ ודיפלומטיה",
+    "title": "Eight Western Governments Urge Palestinian Authority to Hold Elections in Early 2027",
+    "description": "Foreign ministers from Australia, Belgium, Canada, France, Luxembourg, Norway, Poland and the UK called for legislative and presidential elections in the first quarter of 2027.",
+    "publishedAt": "2026-11-29T09:40:00+02:00",
+    "displayDate": "November 29, 2026",
+    "readTime": "6 min read",
+    "keywords": [
+      "Palestinian elections 2027",
+      "Mahmoud Abbas",
+      "France foreign ministry statement",
+      "Palestinian Authority",
+      "Israel diplomacy"
+    ],
+    "intro": "Foreign ministers from eight Western countries urged the Palestinian Authority to hold legislative and presidential elections in the first quarter of 2027, after President Mahmoud Abbas postponed votes that had been scheduled for November 28 and early 2027. The joint statement was published by France’s Ministry for Europe and Foreign Affairs on November 28. Reuters reported that Abbas had moved the elections to September 11, 2027, citing political and security conditions. The statement is a diplomatic call, not a new election date imposed by the signatories.",
+    "sections": [
+      {
+        "heading": "What the eight countries requested",
+        "paragraphs": [
+          "The joint statement was issued by Australia, Belgium, Canada, France, Luxembourg, Norway, Poland and the United Kingdom. It said Palestinians should be able to choose representatives through free and transparent elections and called for legislative and presidential votes during the first three months of 2027.",
+          "The ministers linked democratic renewal to the future of Palestinian institutions and to the possibility of the Palestinian Authority returning to Gaza. They also called on all parties to facilitate elections throughout the occupied Palestinian territory and referred to the role that international election observers could play."
+        ]
+      },
+      {
+        "heading": "Why the vote was postponed",
+        "paragraphs": [
+          "Reuters reported in October that Palestinian officials had cited worsening political, security and economic conditions when explaining the delay. The Palestinian leadership said those conditions threatened the inclusiveness and integrity of the vote. Israel has rejected responsibility for the postponement, according to reporting by regional outlets.",
+          "Palestinians have not held national legislative and presidential elections since 2005–06. The repeated postponement of promised elections has therefore become a long-running issue for Palestinian political legitimacy, institutional reform and international relations."
+        ]
+      },
+      {
+        "heading": "What happens next",
+        "paragraphs": [
+          "The eight governments said their continued support for the Palestinian Authority was linked to commitments on reform and democratic renewal. That language signals diplomatic pressure, but the statement does not specify a new enforcement mechanism or guarantee that elections can be held in the requested timeframe.",
+          "Practical questions include voter registration, candidate participation, arrangements in Gaza and East Jerusalem, security, election monitoring and whether all relevant political factions accept the process. Any confirmed timetable should be checked against official Palestinian announcements and subsequent diplomatic statements."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "France Diplomatie — Joint statement on the need to hold elections in Palestine, November 28, 2026",
+        "url": "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/declaration-conjointe-des-ministres-des-affaires-etrangeres-sur-la-necessite-d-organiser-des"
+      },
+      {
+        "label": "Reuters — Eight countries urge Palestinian Authority to hold elections by early 2027",
+        "url": "https://www.reuters.com/world/asia-pacific/eight-countries-urge-palestinian-authority-hold-elections-by-early-2027-2026-11-28/"
+      }
+    ],
+    "sourceNote": "The ministers’ request is taken from the official French statement. The September 2027 date is attributed to Reuters’ reporting on the Palestinian decision."
+  },
+  {
+    "slug": "yougov-poll-americans-view-israel-ally-november-2026",
+    "language": "en",
+    "category": "חוץ ודיפלומטיה",
+    "title": "YouGov Poll Finds 30% of Americans See Israel as a U.S. Ally",
+    "description": "An Economist/YouGov survey found 30% called Israel an ally and 14% an enemy; the results varied sharply by party identification.",
+    "publishedAt": "2026-11-29T09:25:00+02:00",
+    "displayDate": "November 29, 2026",
+    "readTime": "6 min read",
+    "keywords": [
+      "Americans view Israel poll 2026",
+      "Economist YouGov Israel poll",
+      "US Israel public opinion",
+      "Mike Huckabee",
+      "Israel ally survey"
+    ],
+    "intro": "A new Economist/YouGov survey found that 30% of U.S. adults described Israel as an ally, while 14% called it an enemy. Another 20% said Israel was friendly, 14% unfriendly and 21% were unsure. The poll was conducted online from November 20 to 23 among 1,623 U.S. citizens. The Jerusalem Post reported the findings on November 29 and discussed comments by U.S. Ambassador Mike Huckabee. The poll was fielded before the television advertisement that Huckabee criticized, so it cannot establish that the ad caused the results.",
+    "sections": [
+      {
+        "heading": "The headline numbers",
+        "paragraphs": [
+          "In the survey, 30% selected ally and 20% selected friendly. Fourteen percent described Israel as unfriendly, 14% as an enemy and 21% said they were not sure. The categories should be read separately: the 30% figure does not include respondents who selected friendly.",
+          "The published cross-tabs showed a substantial partisan gap. Fifty-three percent of Republicans described Israel as an ally, compared with 16% of Democrats and 23% of independents. Around 40% of Democrats selected either unfriendly or enemy, compared with about 12% of Republicans."
+        ]
+      },
+      {
+        "heading": "How the poll was conducted",
+        "paragraphs": [
+          "YouGov surveyed 1,623 adult U.S. citizens online between November 20 and 23, 2026. The reported margin of error for the full sample was plus or minus 2.9 percentage points. Subgroup estimates, such as results for individual age or party groups, generally carry more uncertainty than the full-sample figure.",
+          "The survey asked respondents whether they considered Israel an ally or an enemy, with intermediate response options. It did not ask what shaped each respondent’s view. The results therefore describe attitudes at the time of fieldwork, not the causes of those attitudes."
+        ]
+      },
+      {
+        "heading": "Why the timing matters",
+        "paragraphs": [
+          "Huckabee blamed what he called propaganda and social-media content for worsening perceptions of Israel. However, the poll was completed before the advertisement discussed in his interview aired. The timing means the poll cannot be used as evidence that the advertisement changed public opinion.",
+          "The figures are also not a measure of U.S. government policy or congressional voting. Public attitudes can influence political debate, but foreign policy is shaped by elected officials, strategic interests, security developments and diplomatic decisions. Future surveys using comparable wording will be needed to establish whether the trend is changing."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Economist/YouGov Poll, November 20–23, 2026 — full tabulation report",
+        "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_6RSfRkJ.pdf"
+      },
+      {
+        "label": "The Jerusalem Post — Only 30% of Americans see Israel as a US ally",
+        "url": "https://www.jpost.com/israel-news/article-916414"
+      }
+    ],
+    "sourceNote": "Poll results are estimates from a defined U.S. sample, not a census. The survey predates the advertisement discussed by Huckabee and does not identify causes of respondents’ views."
+  },
+  {
+    "slug": "houthi-saudi-missile-yemen-strikes-regional-escalation-november-2026",
+    "language": "en",
+    "category": "ביטחון ודיפלומטיה",
+    "title": "Houthi Claims and Saudi Missile Interception Raise Regional Tensions Around Yemen",
+    "description": "The Houthis reported casualties from strikes in Yemen, while Saudi Arabia said it intercepted a missile aimed at Riyadh; the claims have not all been independently verified.",
+    "publishedAt": "2026-11-29T09:10:00+02:00",
+    "displayDate": "November 29, 2026",
+    "readTime": "6 min read",
+    "keywords": [
+      "Houthis Saudi Arabia November 2026",
+      "Yemen airstrikes",
+      "Riyadh missile interception",
+      "Red Sea security",
+      "Middle East regional tensions"
+    ],
+    "intro": "The Houthis reported that airstrikes in Yemen’s capital and a Red Sea port city wounded at least 15 people, while Saudi Arabia said its air defences intercepted a Houthi missile aimed at Riyadh. The Associated Press reported the claims on November 28 and said the Saudi-led coalition had also announced operations against Houthi targets. The parties’ accounts describe a rapidly changing regional security picture, but some details were not independently verified in the public reporting.",
+    "sections": [
+      {
+        "heading": "What was reported in Yemen",
+        "paragraphs": [
+          "A Houthi-run health ministry spokesman said at least 15 people were wounded in a strike in Sanaa, including two women. Houthi-run media reported damage to homes and shops and a fire at a power plant in the Red Sea port city of Mokha. These casualty and damage details were attributed to Houthi sources by the Associated Press.",
+          "The Houthis blamed Saudi Arabia for the strikes. Saudi Arabia did not confirm responsibility for the specific attacks in the AP report. The Saudi-led coalition said it had launched an operation against Houthi targets in Sanaa and other provinces on Friday, adding another layer to the competing accounts."
+        ]
+      },
+      {
+        "heading": "The reported missile interception",
+        "paragraphs": [
+          "Saudi military spokesman Maj. Gen. Turki al-Malki said Saudi air defences intercepted and destroyed a Houthi cruise missile targeting Riyadh. The statement, as reported by AP, was an official Saudi account. The public report did not provide independent technical evidence about the missile’s trajectory or the circumstances of the interception.",
+          "Separately, the Houthis said they had attacked Saudi infrastructure over the previous 48 hours, including an airport, an oil refinery and power stations. Those claims were carried in a Times of Israel live update citing Reuters. They should be treated as claims by the group unless independently confirmed."
+        ]
+      },
+      {
+        "heading": "Why the developments matter for Israel",
+        "paragraphs": [
+          "Renewed Houthi-Saudi hostilities can affect shipping routes, energy infrastructure and the security environment around the Red Sea and Gulf of Aden. Israel has a direct interest in regional missile threats and maritime security, but the reports do not establish that Israel was involved in the Yemen strikes described here.",
+          "The next indicators to watch are official statements from Saudi Arabia, the Houthis and the coalition, independent reporting from the affected areas, and any confirmed impact on commercial shipping. It is too early to infer the duration or scale of a renewed campaign from the initial reports alone."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Associated Press — Houthis report airstrikes in Yemen and other Middle East news",
+        "url": "https://apnews.com/article/mideast-israel-gaza-ukraine-libya-israel-houthis-november-28-2026-088cd858cd7def5c2c2296882e6e5be4"
+      },
+      {
+        "label": "The Times of Israel — November 28 live updates, including Reuters report on Houthi claims",
+        "url": "https://www.timesofisrael.com/liveblog-november-28-2026/"
+      }
+    ],
+    "sourceNote": "Casualty figures and damage reports are attributed to Houthi sources; the missile interception is attributed to Saudi Arabia. Independent verification was limited in the cited coverage."
+  }
 ];
 
 export function getArticle(slug: string) {
