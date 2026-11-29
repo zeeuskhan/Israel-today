@@ -1,5 +1,6 @@
 "use client";
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import { ISRAEL_TAX_2026 } from "../../lib/israel-tax-rules";
 import { calculateAnnualIncomeTax, calculateMonthlyEmployeeNationalInsurance } from "../../lib/israel-payroll";
 type Lang = "he" | "en";
@@ -17,7 +18,7 @@ export default function SalaryToolkit(){
  const [gross,setGross]=useState("15000"),[points,setPoints]=useState("2.25"),[pRate,setPRate]=useState("6");
  const [amount,setAmount]=useState("100"),[period,setPeriod]=useState("hour"),[hours,setHours]=useState("4"),[days,setDays]=useState("5");
  const [dailyHours,setDailyHours]=useState("8"),[hourlyRate,setHourlyRate]=useState("50"),[firstHours,setFirstHours]=useState("2"),[extraHours,setExtraHours]=useState("2"),[firstRate,setFirstRate]=useState("1.25"),[extraRate,setExtraRate]=useState("1.5"),[restHours,setRestHours]=useState("0"),[restRate,setRestRate]=useState("1.5"),[offers,setOffers]=useState<Record<string,string>>({});
- const l=lang,t=T[lang],g=n(gross),pts=n(points),taxMonthly=calculateAnnualIncomeTax(g*12,pts)/12,niMonthly=calculateMonthlyEmployeeNationalInsurance(g),pensionMonthly=g*n(pRate)/100,deduct=taxMonthly+niMonthly+pensionMonthly,net=Math.max(0,g-deduct);
+ const t=T[lang],g=n(gross),pts=n(points),taxMonthly=calculateAnnualIncomeTax(g*12,pts)/12,niMonthly=calculateMonthlyEmployeeNationalInsurance(g),pensionMonthly=g*n(pRate)/100,deduct=taxMonthly+niMonthly+pensionMonthly,net=Math.max(0,g-deduct);
  const monthly=useMemo(()=>{const a=n(amount),d=n(days),h=n(hours);if(period==="hour")return a*h*d*52/12;if(period==="day")return a*d*52/12;if(period==="week")return a*52/12;if(period==="year")return a/12;return a;},[amount,period,hours,days]);
  const overtime=n(hourlyRate)*(n(firstHours)*n(firstRate)+n(extraHours)*n(extraRate)+n(restHours)*n(restRate));
  const hourlyMonthly=n(hourlyRate)*n(dailyHours)*n(days)*52/12;
@@ -25,8 +26,8 @@ export default function SalaryToolkit(){
  const title=(x:Tab)=>t[x];
  const field=(label:string,value:string,set:(v:string)=>void,step="1")=><label>{label}<input type="number" min="0" step={step} value={value} onChange={e=>set(e.target.value)}/></label>;
  return <div className={"st-wrap "+(dark?"st-dark":"")} dir={lang==="he"?"rtl":"ltr"} lang={lang}>
- <header className="st-header"><div className="st-container st-header-inner"><a className="st-brand" href="/">Israel <b>Today</b></a><div className="st-controls"><button onClick={()=>setLang(lang==="he"?"en":"he")}>{t.language}</button><button onClick={()=>setDark(!dark)}>{dark?t.light:t.dark}</button></div></div></header>
- <main className="st-container"><div className="st-breadcrumb"><a href="/">Israel Today</a> / {t.title}</div>
+ <header className="st-header"><div className="st-container st-header-inner"><Link className="st-brand" href="/">Israel <b>Today</b></Link><div className="st-controls"><button onClick={()=>setLang(lang==="he"?"en":"he")}>{t.language}</button><button onClick={()=>setDark(!dark)}>{dark?t.light:t.dark}</button></div></div></header>
+ <main className="st-container"><div className="st-breadcrumb"><Link href="/">Israel Today</Link> / {t.title}</div>
  <section className="st-hero"><div><span className="st-eyebrow">ISRAEL • PAYROLL • 2026</span><h1>{t.title}</h1><p>{t.sub}</p><small>{t.updated}</small></div><div className="st-hero-badge">₪<strong>2026</strong></div></section>
  <nav className="st-tabs" aria-label="Salary calculators">{tabs.map(x=><button key={x} className={tab===x?"active":""} onClick={()=>setTab(x)}>{title(x)}</button>)}</nav>
  <section className="st-panel">
@@ -40,5 +41,5 @@ export default function SalaryToolkit(){
  {tab==="compare"&&<><h2>{t.compare}</h2><p>{t.offer}</p><div className="st-compare">{jobs.map((job,i)=><label key={job}>{lang==="he"?heJobs[i]:job}<input type="number" min="0" placeholder={t.offerSalary} value={offers[job]||""} onChange={e=>setOffers(o=>({...o,[job]:e.target.value}))}/>{offers[job]&&<div className="st-bar"><span style={{width:(Math.min(100,n(offers[job])/Math.max(1,...Object.values(offers).map(n))*100))+"%"}}/></div>}</label>)}</div></>}
  </section>
  <section className="st-info"><h2>{t.method}</h2><p>{t.disclaimer}</p><p>{t.employeeOnly}</p><h3>{t.sources}</h3><ul><li><a href={ISRAEL_TAX_2026.sources.incomeTax} target="_blank" rel="noreferrer">Israel Tax Authority — 2026 income tax brackets (PDF)</a></li><li><a href="https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf" target="_blank" rel="noreferrer">Israel Tax Authority — 2026 monthly deductions booklet (credit-point value)</a></li><li><a href={ISRAEL_TAX_2026.sources.nationalInsurance} target="_blank" rel="noreferrer">National Insurance Institute — 2026 salaried worker rates</a></li><li><a href={ISRAEL_TAX_2026.sources.pension} target="_blank" rel="noreferrer">Ministry of Labor — pension insurance</a></li><li><a href={ISRAEL_TAX_2026.sources.severance} target="_blank" rel="noreferrer">Ministry of Labor — severance provisions</a></li></ul><p className="st-small">{t.currency} {t.updated} • Not an official government service.</p></section>
- </main><footer className="st-footer"><div className="st-container">© 2026 Israel Today · Salary & Tax Toolkit · <a href="/">News homepage</a></div></footer></div>;
+ </main><footer className="st-footer"><div className="st-container">© 2026 Israel Today · Salary & Tax Toolkit · <Link href="/">News homepage</Link></div></footer></div>;
 }
