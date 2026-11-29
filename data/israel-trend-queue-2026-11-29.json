@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "runDate": "2026-11-29",
+  "timezone": "Asia/Jerusalem",
+  "scanType": "afternoon",
+  "scanTimestamp": "2026-11-29T15:21:54+02:00",
+  "scanWindowStart": "2026-11-29T10:04:33+02:00",
+  "site": "https://todayisrael.vercel.app/",
+  "repository": "zeeuskhan/Israel-today",
+  "branch": "main",
+  "publishing": "none",
+  "morningRecordsPreserved": {
+    "priorTrendQueueExisted": false,
+    "note": "No durable trend-queue file existed in data/ at scan start. The two earlier editorial logs were left unchanged and are referenced here for deduplication; their article records were not re-added as new candidates.",
+    "sourceLogs": [
+      {
+        "path": "data/editorial-log-2026-11-29.json",
+        "articlesPreserved": 10,
+        "slugs": [
+          "netanyahu-eisenkot-rotation-talks-israel-government-november-29-2026",
+          "msf-gaza-clinic-strike-two-watchmen-disputed-claims-november-2026",
+          "west-bank-mughayir-electricity-workers-attack-nine-arrests-november-2026",
+          "israel-police-chief-interpol-hong-kong-ben-gvir-dispute-2026",
+          "israel-winter-storm-heavy-rain-flooding-hermon-snow-november-2026",
+          "egypt-border-balloon-smuggling-15-rifles-100kg-drugs-israel-november-2026",
+          "raam-mansour-abbas-hamas-terror-designation-coalition-talks-november-2026",
+          "eight-western-countries-palestinian-elections-first-quarter-2027-israel-diplomacy",
+          "yougov-poll-americans-view-israel-ally-november-2026",
+          "houthi-saudi-missile-yemen-strikes-regional-escalation-november-2026"
+        ]
+      },
+      {
+        "path": "data/editorial-log-2026-11-29-extra.json",
+        "articlesPreserved": 3,
+        "slugs": [
+          "herzog-renews-mediation-offer-netanyahu-trial-november-29-2026",
+          "pakistan-deploys-troops-saudi-defense-houthi-threat-november-29-2026",
+          "madama-west-bank-fatal-raid-idf-officer-wounded-november-29-2026"
+        ]
+      }
+    ]
+  },
+  "newCandidates": [
+    {
+      "id": "gaza-rafah-idf-isa-three-hamas-operatives-2026-11-29",
+      "category": "security",
+      "geography": "Rafah, southern Gaza",
+      "headline": "IDF and Shin Bet announce three Hamas operatives killed in Rafah strike",
+      "firstReportedAt": "2026-11-29T13:22:00+02:00",
+      "timestampNotes": [
+        "The Times of Israel liveblog entry is timestamped Today, 1:22 pm (Israel local time).",
+        "An IDF post embedded by Israel.com is timestamped 11:02 AM on Nov. 29; the embedded timestamp does not specify a timezone."
+      ],
+      "sourceUrls": [
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/idf-3-hamas-operatives-killed-in-friday-strike-in-south-gaza/",
+          "publisher": "The Times of Israel",
+          "role": "Israeli military correspondent reporting the joint IDF-Shin Bet announcement"
+        },
+        {
+          "url": "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-israeli-airstrikes-killed-three-hamas-terrorists-in-rafah",
+          "publisher": "i24NEWS",
+          "role": "Israeli outlet reporting the joint announcement"
+        },
+        {
+          "url": "https://www.israel.com/news/israel-says-strike-near-rafah-killed-three-hamas-men-two-from-naval-unit",
+          "publisher": "Israel.com",
+          "role": "Cross-source review reproducing the official IDF post and noting the limits of independent verification"
+        },
+        {
+          "url": "https://x.com/IDF",
+          "publisher": "Israel Defense Forces",
+          "role": "Official account; the relevant Nov. 29 post is embedded in the Israel.com report, but its exact post URL was not exposed in the indexed result"
+        }
+      ],
+      "verificationStatus": "official_statement_confirmed; operational_claims_not_independently_verified",
+      "verificationNotes": "The core fact that the IDF and Shin Bet issued a joint announcement naming three men killed in a Rafah-area strike is corroborated across Israeli outlets. The assertions that the men were preparing attacks and rebuilding Hamas capabilities remain the agencies' claims; no independent evidence, Hamas response, Gaza health-authority response, or civilian-casualty accounting was located in this scan. The exact strike date is reported as Friday by The Times of Israel, while the official statement says only 'over the weekend'.",
+      "suggestedArticleAngle": "Explain what the joint IDF-Shin Bet announcement establishes, identify the three men only with attribution to the agencies, distinguish the reported Friday strike date from the official 'over the weekend' wording, and state clearly that the operational allegations and civilian-harm picture are not independently established.",
+      "priority": "high",
+      "trendSignal": "A fresh same-day official security announcement was carried by multiple Israeli newsrooms after the earlier scan. Those reports trace back to one joint IDF-Shin Bet statement, so outlet count should not be mistaken for independent confirmation."
+    },
+    {
+      "id": "gaza-jabaliya-overnight-strike-2026-11-29",
+      "category": "security",
+      "geography": "Jabaliya, northern Gaza",
+      "headline": "Shifa officials report one killed in Jabaliya strike; IDF says it targeted a militant",
+      "firstReportedAt": "2026-11-29T03:58:00-05:00",
+      "timestampNotes": [
+        "The Washington Post's AP-syndicated version is timestamped Nov. 29 at 3:58 a.m. EST, equivalent to 10:58 a.m. in Jerusalem.",
+        "The incident is described as occurring early Sunday; no exact incident time was reported."
+      ],
+      "sourceUrls": [
+        {
+          "url": "https://apnews.com/article/3c8ad3d80773d80de6ed5968ae912c75",
+          "publisher": "Associated Press",
+          "role": "Reports Shifa Hospital health officials' casualty account and the IDF's response"
+        },
+        {
+          "url": "https://www.washingtonpost.com/national/2026/11/29/west-bank-gaza-israel-november-29-2026/41183344-ebd2-11f1-8db0-6f1e3c389e7c_story/",
+          "publisher": "The Washington Post",
+          "role": "AP-syndicated version with a visible publication timestamp; not an independent second report"
+        }
+      ],
+      "verificationStatus": "partially_verified_attribution_only",
+      "verificationNotes": "AP reports that Shifa Hospital health officials said one Palestinian was killed and others wounded, and that the Israeli military said it struck a militant in the area. The strike acknowledgement and target characterization are attributed to the IDF through AP; no detailed public IDF statement or independent casualty verification was located. Do not describe the person killed as a civilian or the IDF's target characterization as independently proven.",
+      "suggestedArticleAngle": "Treat this as a separate early-Sunday Jabaliya incident, not as part of Friday's MSF-clinic strike. Attribute the casualty report to Shifa officials and the target claim to the IDF, explain what remains unverified, and avoid turning one incident into proof of a wider escalation without further data.",
+      "priority": "medium",
+      "trendSignal": "A new AP report appeared after the earlier scan and was syndicated by The Washington Post. These are one underlying wire report, not two independent confirmations; this is a developing incident rather than evidence by itself of an accelerating trend."
+    }
+  ],
+  "updatesNotQueued": [
+    {
+      "story": "Netanyahu-Eisenkot unity-government talks",
+      "reason": "AP and other outlets now report that the meeting ended without progress and with substantial differences. This materially updates the morning story but is the same coalition-talks event already represented by the existing article, so it should be handled as an update to that article rather than a duplicate new candidate.",
+      "sourceUrls": [
+        "https://apnews.com/article/ab7a16233495af365228392d626d5dfb",
+        "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+      ]
+    },
+    {
+      "story": "42% rise in settler 'nationalistic crime' in 2026",
+      "reason": "The underlying figures were first reported on Nov. 24 and the Times of Israel liveblog update appeared before the earlier scan baseline; it is not a new afternoon development.",
+      "sourceUrls": [
+        "https://www.timesofisrael.com/liveblog_entry/42-rise-in-settler-nationalistic-crime-so-far-in-2026-compared-to-all-of-last-year-data-shows/"
+      ]
+    },
+    {
+      "story": "TASE and shekel rebound",
+      "reason": "The Globes market report was published at 9:54 a.m. Jerusalem time, before the earlier scan baseline. The Bank of Israel confirms the representative FX rates but does not independently confirm the reported index moves in the source material reviewed.",
+      "sourceUrls": [
+        "https://en.globes.co.il/en/article-fri-recovery-continues-1001565341",
+        "https://www.boi.org.il/en/economic-roles/financial-markets/"
+      ]
+    },
+    {
+      "story": "Pakistan troop deployment to Saudi Arabia, Herzog mediation talks, and the Madama raid",
+      "reason": "These are already represented in the earlier supplemental editorial log and were not duplicated.",
+      "sourceUrls": [
+        "https://www.reuters.com/world/asia-pacific/pakistan-deploys-troops-saudi-arabia-army-says-2026-11-29/",
+        "https://www.timesofisrael.com/liveblog-november-29-2026/",
+        "https://apnews.com/article/3c8ad3d80773d80de6ed5968ae912c75"
+      ]
+    },
+    {
+      "story": "Iranian Revolutionary Guard claim that tankers struck mines in the Strait of Hormuz",
+      "reason": "AP says the claim could not be independently verified; no reliable primary confirmation was found, so it was not promoted to the queue.",
+      "sourceUrls": [
+        "https://apnews.com/article/3c8ad3d80773d80de6ed5968ae912c75"
+      ]
+    }
+  ],
+  "publicTrendSignalAssessment": {
+    "checked": [
+      "Same-day Israeli newsroom live updates",
+      "AP and other international reporting",
+      "Indexed public Bluesky-related search results"
+    ],
+    "result": "No reliable public-platform trend count or independently verifiable new Bluesky surge was established. Candidate selection is based on fresh official-source and newsroom signals, not unverified social chatter."
+  },
+  "limitations": [
+    "No direct platform-level trend metrics were available in the accessible public search results.",
+    "Several same-day reports repeat a single official statement or AP wire story; these are not counted as independent corroboration.",
+    "No articles were published and no existing article records were modified."
+  ]
+}
