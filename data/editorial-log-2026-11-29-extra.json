@@ -1,0 +1,55 @@
+{
+  "runDate": "2026-11-29",
+  "timezone": "Asia/Jerusalem",
+  "site": "https://todayisrael.vercel.app",
+  "repository": "zeeuskhan/Israel-today",
+  "branch": "main",
+  "status": "awaiting_production_verification",
+  "researchedCandidates": 3,
+  "qualifiedAndAdded": 3,
+  "skipped": 0,
+  "articles": [
+    {
+      "slug": "herzog-renews-mediation-offer-netanyahu-trial-november-29-2026",
+      "title": "הרצוג חידש את הצעת התיווך במשפט נתניהו; צוות ההגנה הסכים לשיחות",
+      "sources": [
+        "https://www.timesofisrael.com/herzog-invites-netanyahu-prosecution-to-his-residence-for-talks-on-potential-deal-to-end-trial/",
+        "https://www.jpost.com/israel-news/crime-in-israel/article-916436",
+        "https://www.ynetnews.com/article/bkrkobyy7x"
+      ]
+    },
+    {
+      "slug": "pakistan-deploys-troops-saudi-defense-houthi-threat-november-29-2026",
+      "title": "פקיסטן שולחת כוחות לסעודיה על רקע איומי החות׳ים והסכם ההגנה האזורי",
+      "sources": [
+        "https://www.reuters.com/world/asia-pacific/pakistan-deploys-troops-saudi-arabia-army-says-2026-11-29/",
+        "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a",
+        "https://www.dawn.com/news/2047878"
+      ]
+    },
+    {
+      "slug": "madama-west-bank-fatal-raid-idf-officer-wounded-november-29-2026",
+      "title": "הרוג פלסטיני וקצין צה״ל פצוע בעימות בכפר מדמא; גרסאות הצדדים נבדקות",
+      "sources": [
+        "https://apnews.com/article/3c8ad3d80773d80de6ed5968ae912c75",
+        "https://www.timesofisrael.com/palestinian-man-killed-idf-officer-moderately-hurt-in-west-bank-altercation/",
+        "https://www.ynetnews.com/article/byduz6uy7g"
+      ]
+    }
+  ],
+  "trendQueue": {
+    "morningQueueFound": false,
+    "afternoonQueueFound": false,
+    "consumed": 0,
+    "cleared": 0
+  },
+  "validation": {
+    "delimiterBalance": "passed",
+    "uniqueSlugs": "passed",
+    "requiredFields": "passed",
+    "hebrewContent": "passed",
+    "httpsSourceUrls": "passed",
+    "localBuild": "not_run"
+  },
+  "note": "Three Hebrew-first articles added from same-day reporting. No images added. Verify Vercel deployment and production URLs before marking live."
+}
