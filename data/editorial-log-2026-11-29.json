@@ -1,0 +1,60 @@
+{
+  "runDate": "2026-11-29",
+  "timezone": "Asia/Jerusalem",
+  "site": "https://todayisrael.vercel.app",
+  "repository": "zeeuskhan/Israel-today",
+  "branch": "main",
+  "status": "committed_pending_production_verification",
+  "trendQueue": {
+    "morningQueueFound": false,
+    "afternoonQueueFound": false,
+    "note": "Neither data/israel-trend-queue.json nor data/editorial-log.json existed at run start. This run used fresh public reporting and official-source checks; no prior queue entries were consumed or cleared."
+  },
+  "researchedCandidates": 15,
+  "qualifiedAndAdded": 10,
+  "skipped": 5,
+  "skipReason": "Five additional candidates were not published because the available material was single-source, insufficiently corroborated, too thin for a distinct useful article, or did not meet the freshness/verification threshold.",
+  "articles": [
+    [
+      "netanyahu-eisenkot-rotation-talks-israel-government-november-29-2026",
+      "Netanyahu and Eisenkot Open High-Stakes Talks on a Rotating Israeli Government"
+    ],
+    [
+      "msf-gaza-clinic-strike-two-watchmen-disputed-claims-november-2026",
+      "Gaza Clinic Strike Kills Two MSF Watchmen as Israel and Aid Group Give Conflicting Accounts"
+    ],
+    [
+      "west-bank-mughayir-electricity-workers-attack-nine-arrests-november-2026",
+      "Nine Suspects Arrested After Masked Men Attack Electricity Workers in West Bank Village"
+    ],
+    [
+      "israel-police-chief-interpol-hong-kong-ben-gvir-dispute-2026",
+      "Israel Police Chief Heads to Interpol Meeting Despite Dispute With Ben-Gvir"
+    ],
+    [
+      "israel-winter-storm-heavy-rain-flooding-hermon-snow-november-2026",
+      "Israel Braces for Heavy Rain, Flood Risk and Possible Snow on Mount Hermon"
+    ],
+    [
+      "egypt-border-balloon-smuggling-15-rifles-100kg-drugs-israel-november-2026",
+      "IDF Says Balloon Smuggling Attempt Carried 15 Rifles and More Than 100 Kilograms of Drugs"
+    ],
+    [
+      "raam-mansour-abbas-hamas-terror-designation-coalition-talks-november-2026",
+      "Ra’am Leader Mansour Abbas Says Party’s Position on Hamas Is Clear Amid Coalition Talks"
+    ],
+    [
+      "eight-western-countries-palestinian-elections-first-quarter-2027-israel-diplomacy",
+      "Eight Western Governments Urge Palestinian Authority to Hold Elections in Early 2027"
+    ],
+    [
+      "yougov-poll-americans-view-israel-ally-november-2026",
+      "YouGov Poll Finds 30% of Americans See Israel as a U.S. Ally"
+    ],
+    [
+      "houthi-saudi-missile-yemen-strikes-regional-escalation-november-2026",
+      "Houthi Claims and Saudi Missile Interception Raise Regional Tensions Around Yemen"
+    ]
+  ],
+  "note": "Article entries are English-language. No article images were created or invented. Live publication is not confirmed until Vercel deployment and HTTP checks succeed."
+}
