@@ -8945,22 +8945,6 @@ export const articles: Article[] = [
     "keywords": ["בנימין נתניהו","גדי איזנקוט","ממשלה ברוטציה","הרכבת ממשלה","פוליטיקה בישראל"],
     "intro": "ראש הממשלה בנימין נתניהו ויו״ר האופוזיציה גדי איזנקוט התקדמו ביום ראשון לקראת שיחות ישירות, לאחר שנתניהו הציע לכהן שני במסגרת ממשלה ברוטציה. לפי הדיווחים, הפגישה הועברה למטה הקריה בתל אביב וצפויה להיפתח בתדרוך ביטחוני. לרשות איזנקוט עומד עד 6 בדצמבר להרכבת ממשלה, עם אפשרות להארכה של עד 14 ימים. בעת הכנת הכתבה לא אושר הסכם קואליציוני או חילופי שלטון.",
     "sections": [{"heading":"מה השתנה בהצעה","paragraphs":["הצעת נתניהו הופכת את עמדתו הקודמת, שלפיה ראש המפלגה הגדולה צריך לכהן ראשון כראש ממשלה. לפי המתווה החדש, איזנקוט יעמוד בראש הממשלה בתחילה ונתניהו יכהן כראש ממשלה חלופי. נתניהו הציג את הוויתור כמענה לאיומים ביטחוניים שלדבריו מחייבים ממשלה מתפקדת.","איזנקוט אמר כי צוותו ביקש במשך שבועות לקיים משא ומתן ענייני והזמין את הליכוד לדון בעקרונות מדיניות. לפי הדיווחים, הוא דרש סימן בתוך 24 שעות לכך שההצעה רצינית. פרטי התנאים עדיין מיוחסים לכלי התקשורת ולא להסכם חתום."]},{"heading":"מדוע השיחות עדיין אינן מבטיחות ממשלה","paragraphs":["הסכמים קואליציוניים בין מפלגת ישר של איזנקוט לבין שותפות אפשריות, ובהן הדמוקרטים וישראל ביתנו, עשויים להגביר את הלחץ על הליכוד. עם זאת, ההסכמים האלה אינם מבטיחים לבדם רוב בכנסת. עמדתן של מפלגות נוספות ומספר חברי הכנסת שיתמכו בממשלה יהיו מכריעים.","המחלוקות עשויות לכלול גיוס לצה״ל, הרכב הממשלה, תקציב המדינה, מעמד המפלגות הדתיות ומדיניות הביטחון והחוץ. הצעה לרוטציה היא רק נקודת פתיחה; נדרשים מסמכים מוסכמים והצבעת אמון בכנסת."]},{"heading":"לוח הזמנים החוקתי ומה צפוי כעת","paragraphs":["לאחר הבחירות ב־27 באוקטובר, הנשיא יצחק הרצוג הטיל על איזנקוט את מלאכת הרכבת הממשלה. לפי הדיווח, המועד הראשוני מסתיים ב־6 בדצמבר וניתן לבקש הארכה של עד 14 ימים. יש לאמת כל שינוי בלוח הזמנים מול הודעות רשמיות של בית הנשיא והכנסת.","המבחן המיידי הוא האם הפגישה תניב מסגרת מוסכמת למשא ומתן. עד להשבעת ממשלה חדשה, הממשלה המכהנת ממשיכה לנהל את ענייני המדינה. Israel Today יעדכן את הדיווח לאחר פרסום החלטות מאומתות מצד המפלגות או בית הנשיא."]}]
-      },
-      {
-        "heading": "Why the talks remain uncertain",
-        "paragraphs": [
-          "Eisenkot said his team had sought substantive negotiations for weeks and invited Netanyahu to discuss policy principles. The Times of Israel reported that Eisenkot gave Likud 24 hours to demonstrate that the proposal was genuine. Separate media reports described disagreements over timing and security-related conditions; those details remain attributed reports, not confirmed terms of a signed agreement.",
-          "The parties would need to resolve issues extending beyond the order of the premiership. These include military conscription, the composition of the cabinet, the budget, the role of religious parties and the policy framework for security and diplomacy. A headline-making rotation offer cannot substitute for written agreements and a confidence vote."
-        ]
-      },
-      {
-        "heading": "The constitutional timetable",
-        "paragraphs": [
-          "President Isaac Herzog tasked Eisenkot with forming a government after the October 27 election produced no clear governing majority. Reuters reported that the initial deadline is December 6 and that an extension of up to 14 days may be available. The precise timetable and any extension should be checked against official presidential and parliamentary announcements.",
-          "For Israelis, the immediate test is whether Sunday’s meeting produces an agreed negotiating framework, not simply whether the two leaders appear together. Until a government is sworn in, the caretaker administration remains responsible for day-to-day government. Israel Today will update this report when the parties or the President’s Office publish confirmed decisions."
-        ]
-      }
-    ],
     "sources": [
       {
         "label": "Reuters — At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot",
@@ -8984,22 +8968,6 @@ export const articles: Article[] = [
     "keywords": ["רופאים ללא גבולות","עזה","תקיפה בעזה","צה״ל","חמאס"],
     "intro": "ארגון רופאים ללא גבולות (MSF) מסר כי תקיפה ישראלית סמוך לאחת המרפאות שלו בעיר עזה ביום שישי בלילה הרגה שני גברים שעבדו כשומרים. הארגון אמר כי המרפאה סומנה בבירור וכי מיקומה הועבר לצה״ל. צה״ל מסר כי השניים היו פעילי חמאס ששימשו מאבטחים. לפי Associated Press, הצבא לא הציג בפומבי ראיות לטענה זו.",
     "sections": [{"heading":"מה אומרים שני הצדדים","paragraphs":["MSF תיאר את ההרוגים כשני עמיתים לעבודה וקרא לבירור ולמתן דין וחשבון. הארגון מסר כי המבנה נשא את סימוניו וכי הקואורדינטות שלו הועברו לכוחות הישראליים. לדבריו, מספר עובדי הארגון שנהרגו בעזה מאז תחילת המלחמה עלה ל־17.","צה״ל מסר כי הרג שני פעילי חמאס ששימשו מאבטחים במרפאה. זו גרסת הצבא בנוגע לזהותם ולפעילותם של ההרוגים. הדיווחים הפומביים בעת פרסום הכתבה לא כללו ראיות עצמאיות שמכריעות בין התיאורים."]},{"heading":"מדוע חשובים מיקום המרפאה והודעה מוקדמת","paragraphs":["מתקנים רפואיים ועובדי סיוע הומניטרי נהנים מהגנות לפי המשפט ההומניטרי הבינלאומי. ההגנות כפופות לתנאים משפטיים, אך טענה לשימוש צבאי במתקן מוגן מחייבת בחינה זהירה של העובדות ושל הדין החל. טענה של אחד הצדדים אינה מספיקה לבדה כדי לקבוע אם התקיפה הייתה חוקית.","הודעת MSF על מסירת הקואורדינטות מעלה שאלות לגבי מנגנוני עדכון, דיוק המידע והאופן שבו הוא משמש בתכנון מבצעי. מנגד, טענת צה״ל מחייבת בחינה של הראיות שעליהן התבססה קביעת זהותם ותפקידם של השניים."]},{"heading":"מה עדיין לא אומת","paragraphs":["המידע הפומבי אינו קובע אם שני הגברים השתייכו לארגון חמוש, אם השתתפו ישירות בלחימה בזמן התקיפה או איזה מידע מודיעיני עמד לרשות הצבא. גם אין בדיווחים הערכה עצמאית מלאה של הנזק למרפאה ולמבנים סמוכים.","בירור אמין עשוי להסתמך על חקירת צה״ל, תיעוד של MSF, עדויות עדי ראייה, מסמכים רפואיים או חקירה עצמאית. עד לפרסום ממצאים כאלה, יש לייחס כל טענה למקורה ולא להציג את גרסת אחד הצדדים כממצא מוכח."]}]
-      },
-      {
-        "heading": "Why the location and notification matter",
-        "paragraphs": [
-          "Medical facilities and humanitarian personnel receive protections under international humanitarian law. Those protections are not unlimited in every circumstance, but any allegation that a protected site was used for military purposes requires careful examination of the facts and applicable legal standards. A claim by one party does not, on its own, settle whether the legal conditions for an attack were met.",
-          "MSF’s statement that it shared the clinic’s coordinates raises questions about notification procedures, the accuracy of location data and how information is handled during military operations. The IDF’s account raises separate questions about the evidence supporting its identification of the two men. Independent investigation would be needed to establish the full circumstances."
-        ]
-      },
-      {
-        "heading": "What remains unverified",
-        "paragraphs": [
-          "The publicly available accounts do not establish whether the two men were members of an armed group, whether they were directly participating in hostilities at the time, or what intelligence informed the strike. Nor do the reports provide a complete independent assessment of damage to the clinic or nearby infrastructure.",
-          "Further information could come from an IDF investigation, MSF documentation, witness accounts, medical records or an independent inquiry. Until then, the responsible approach is to attribute each claim to its source and avoid presenting either side’s account as an independently established finding."
-        ]
-      }
-    ],
     "sources": [
       {
         "label": "Associated Press — Houthis report airstrikes in Yemen, Israeli strike kills 2 near Gaza clinic",
@@ -9023,22 +8991,6 @@ export const articles: Article[] = [
     "keywords": ["מוג׳ייר","תקיפת עובדי חברת חשמל","הגדה המערבית","משטרת ישראל","תשתיות אזרחיות"],
     "intro": "משטרת ישראל מסרה כי תשעה חשודים נעצרו לאחר ששלושה עובדים של חברת החשמל של מזרח ירושלים הותקפו בעת תיקון עמוד חשמל בכפר מוג׳ייר שבגדה המערבית, ביום שבת. לפי The Jerusalem Post, ארבעה כלי רכב נתפסו ונפתחה חקירה בשיתוף המשטרה והצבא. צה״ל גינה את התקיפה. החשדות נוגעים לאנשים מסוימים ואין להכליל מהם לגבי קהילה שלמה.",
     "sections": [{"heading":"מה אירע בכפר מוג׳ייר","paragraphs":["לפי גרסת המשטרה שפורסמה בתקשורת, שלושת העובדים ביצעו עבודות תחזוקה כאשר גברים רעולי פנים התקרבו אליהם. בדיווח תואר תיעוד שבו נראים אנשים נושאים אלות ואבנים ותוקפים את העובדים. לפי הפרסום, העובדים הם אזרחים ערבים ישראלים שהועסקו בחברת החשמל של מזרח ירושלים.","המשטרה מסרה כי שוטרים, לוחמי מג״ב וכוחות צה״ל הגיעו למקום והחלו באיסוף ראיות ועדויות. המעצרים ותפיסת כלי הרכב הם צעדי חקירה בלבד ואינם הרשעה או הוכחה לאשמת כל מי שנעצר."]},{"heading":"מדוע יש להגן על צוותי תשתיות אזרחיות","paragraphs":["צוותי תיקון חשמל נדרשים לעיתים להיכנס לאזורים שבהם תקלות פוגעות בתושבים משני צדי גבולות מנהליים או פוליטיים. עבודתם כרוכה בסיכונים גם ללא אלימות, ובהם כבלי חשמל חשופים, כבישים מסוכנים ותנאי שטח מורכבים.","תקיפת עובדים עלולה לעכב תיקונים, לסכן תושבים ולפגוע באספקת שירות חיוני. הגנה על צוותים אזרחיים מחייבת חקירה יעילה, תיאום ביטחוני ומתן אפשרות לעובדים לבצע את עבודתם בבטחה."]},{"heading":"מה החוקרים צריכים לברר","paragraphs":["החוקרים יצטרכו לקבוע מי השתתף בתקיפה, אילו פציעות נגרמו, האם נעשה שימוש בכלי נשק או בכלי רכב והאם הייתה פעולה מתוכננת. ראיות אפשריות כוללות סרטונים, ממצאים פורנזיים, מסמכים רפואיים ועדויות של עובדים ותושבים.","גינוי צה״ל ופתיחת החקירה הם תגובות רשמיות חשובות, אך התוצאה המשפטית תיקבע לפי הראיות שיוצגו בבית המשפט. יש לעקוב אחר הודעות המשטרה, החלטות על הגשת כתבי אישום והמשך ההליך, תוך שמירה על חזקת החפות."]}]
-      },
-      {
-        "heading": "The importance of protecting civilian infrastructure crews",
-        "paragraphs": [
-          "Electricity repair teams often need to enter areas where damaged lines or poles affect residents on more than one side of a political or administrative boundary. Their work can be dangerous even without violence, particularly when crews operate near roads, exposed wires or unstable equipment.",
-          "Attacks on repair workers can delay restoration, increase risks to residents and undermine access to essential services. The reported coordination with security forces, as described by KAN and cited by the Jerusalem Post, is relevant to the investigation but does not by itself establish every detail of the incident."
-        ]
-      },
-      {
-        "heading": "What investigators need to establish",
-        "paragraphs": [
-          "Investigators will need to determine who took part, what injuries were sustained, whether weapons or vehicles were used, and whether there was planning or a wider pattern. Evidence may include video, forensic material, medical documentation and witness statements. Suspects remain entitled to due process.",
-          "The IDF’s condemnation and the police investigation are important official responses, but the final legal outcome depends on evidence presented in court. Further updates should be based on police statements, charging decisions and independently corroborated reporting."
-        ]
-      }
-    ],
     "sources": [
       {
         "label": "The Jerusalem Post — Masked extremists attack three electrical workers in West Bank village",
@@ -9062,22 +9014,6 @@ export const articles: Article[] = [
     "keywords": ["דני לוי","איתמר בן גביר","אינטרפול","משטרת ישראל","הונג קונג"],
     "intro": "מפכ״ל המשטרה דני לוי הודיע כי ייסע להונג קונג לכינוס האספה הכללית של אינטרפול, למרות התנגדותו של השר לביטחון לאומי איתמר בן גביר. לפי The Jerusalem Post, השר מסר לגורמי אינטרפול כי לא אישר את השתתפות לוי וכי המפכ״ל אינו מייצג את ישראל. המשטרה אמרה כי לוי מבקש להיפגש עם בכירי אכיפת חוק ולחזק שיתוף פעולה בינלאומי. הדיווחים הפומביים אינם מכריעים מהו האישור המשפטי הנדרש לנסיעה.",
     "sections": [{"heading":"המחלוקת סביב המשלחת הישראלית","paragraphs":["בן גביר אמר כי אישר השתתפות של אנשי מקצוע במשטרה, אך לא את בקשת המפכ״ל לעמוד בראש המשלחת. בלשכת השר נטען כי על לוי להישאר בישראל בשל ישיבת ממשלה וסוגיות ביטחון ופשיעה. השר טען גם כי הנסיעה לא אושרה לפי ההליך הנדרש.","המשטרה הציגה נימוק מוסדי שונה: לדבריה, השתתפות המפכ״ל תאפשר פגישות עם ראשי כוחות משטרה ותחזק קשרים מקצועיים ושיתוף פעולה נגד פשיעה חוצת גבולות."]},{"heading":"מדוע ההשתתפות באינטרפול חשובה","paragraphs":["האספה הכללית של אינטרפול מפגישה נציגים של גופי אכיפת חוק ממדינות חברות כדי לדון בשיתוף פעולה, בממשל הארגון ובאתגרי שיטור משותפים. השתתפות יכולה לסייע בחילופי מידע ובבניית קשרי עבודה, אך אינה מעניקה אוטומטית לכל משתתף סמכות לדבר בשם הממשלה בכל עניין מדיני.","הכינוס מתוכנן להתקיים בהונג קונג בין 30 בנובמבר ל־3 בדצמבר. השאלות המרכזיות הן האם לוי יוכר כנציג רשמי, האם הממשלה תפרסם הנחיות נוספות והאם היועצת המשפטית לממשלה או גורם מוסמך אחר יבהירו את ההליך."]},{"heading":"מה צפוי בהמשך","paragraphs":["בלב המחלוקת עומדת ההבחנה בין השתתפות מקצועית של מפכ״ל משטרה לבין הובלת משלחת לאומית מוסמכת. המידע שפורסם אינו כולל הכרעה משפטית סופית בשאלת סמכות השר או החלטה סופית של אינטרפול בדבר ההסמכה.","העימות מתרחש על רקע יחסים מתוחים בין השר לבין הנהגת המשטרה. ההקשר הפוליטי עשוי להסביר את עוצמת המחלוקת, אך אינו מוכיח כשלעצמו את עמדתו המשפטית של אחד הצדדים."]}]
-      },
-      {
-        "heading": "Why Interpol attendance matters",
-        "paragraphs": [
-          "Interpol’s General Assembly brings together representatives of member countries’ law-enforcement bodies to discuss cooperation, governance and shared policing challenges. Participation can support information-sharing and working relationships, but it does not automatically mean that every attendee is authorized to speak for a national government on every political issue.",
-          "The distinction between a police commissioner attending in a professional capacity and leading an officially accredited national delegation is central to the disagreement. The available reporting does not provide a definitive legal ruling on the minister’s authority or Interpol’s final accreditation decision."
-        ]
-      },
-      {
-        "heading": "What to watch next",
-        "paragraphs": [
-          "The assembly is scheduled for November 30 to December 3 in Hong Kong. Relevant developments include whether Levy is admitted in an official capacity, whether the government issues further instructions and whether the Attorney General or another authority clarifies the applicable procedure.",
-          "The dispute also comes amid a tense relationship between the minister and the police leadership following Israel’s inconclusive election. That political context may explain why the trip has become contentious, but it should not be treated as proof of either side’s legal position."
-        ]
-      }
-    ],
     "sources": [
       {
         "label": "The Jerusalem Post — Police chief to attend Interpol assembly despite Ben-Gvir’s objections",
@@ -9101,22 +9037,6 @@ export const articles: Article[] = [
     "keywords": ["מזג אוויר בישראל","סופה בישראל","הצפות","שלג בחרמון","השירות המטאורולוגי"],
     "intro": "ישראל נערכת למזג אוויר קר וגשום יותר, עם גשמים חזקים, רוחות, חשש להצפות ואפשרות לשלג משמעותי בחרמון בימים הקרובים. לפי The Jerusalem Post, שציטט את השירות המטאורולוגי, בחלקים מצפון הארץ, במישור החוף ובשפלה עשויים לרדת יותר מ־100 מילימטרים של גשם. תחזית מזג האוויר עשויה להשתנות, ולכן יש לבדוק אזהרות רשמיות עדכניות לפני נסיעה או תכנון פעילות.",
     "sections": [{"heading":"מה צופה התחזית","paragraphs":["התחזית מתארת שינוי חד לאחר תקופה יבשה וסוף שבוע חם מהרגיל. גשם צפוי בצפון ובמרכז, לצד ירידה בטמפרטורות. לפי התחזית שפורסמה, עיקר המערכת עשוי להגיע ביום שלישי וברביעי, אך התזמון והעוצמה תלויים בהתפתחות המערכת.","גשם כבד עלול לגרום לזרימה מהירה ברחובות עירוניים, בכבישים נמוכים ובנחלים. נהגים צריכים להתעדכן בחסימות ולהימנע מכניסה לכביש מוצף או לאפיק נחל. רוחות חזקות עלולות להשפיע גם על עצים, מתקנים זמניים וחפצים במרפסות."]},{"heading":"איפה קיים חשש להצפות ולשלג","paragraphs":["לפי הדיווח, באזורים מסוימים בצפון ובמישור החוף עשויה כמות המשקעים לעבור 100 מ״מ. מדובר בתחזית ולא במדידה שכבר בוצעה. כמויות הגשם עשויות להשתנות מאוד בין אזורי החוף, העמקים והאזורים הגבוהים.","בחרמון צפוי שלג משמעותי, שעשוי להיות השלג הראשון בהיקף נרחב בעונה. שלג תלוי בטמפרטורה ובגובה, ולכן התחזית עשויה להשתנות. מבקרים צריכים לבדוק את מצב האתר והכבישים לפני היציאה."]},{"heading":"כיצד לעקוב אחר התרעות רשמיות","paragraphs":["השירות המטאורולוגי מפרסם תחזיות ואזהרות לפי אזורים ולוחות זמנים. אזהרה למחוז מסוים אינה בהכרח חלה על כל המדינה. מומלץ לבדוק את העדכונים הרשמיים סמוך למועד הנסיעה ולא להסתמך על תחזית ישנה.","כדאי לקבע חפצים שעלולים להתעופף, להקדיש זמן נוסף לנסיעות, להימנע מחציית מים זורמים ולפעול לפי הנחיות כוחות החירום. Israel Today יעדכן את הכתבה אם השירות המטאורולוגי ישנה את עיתוי המערכת, עוצמתה או האזורים המושפעים."]}]
-      },
-      {
-        "heading": "Where flooding and snow are possible",
-        "paragraphs": [
-          "Heavy rainfall can produce rapid runoff in urban areas, low-lying roads and wadis. Drivers should pay attention to road closures and avoid entering flooded roads or streams. Strong winds may also affect trees, temporary structures and outdoor equipment.",
-          "Mount Hermon was forecast to receive significant snowfall, potentially the first major snow of the season. Snowfall forecasts depend on temperature and elevation and can change as the system approaches. Visitors should check resort and road updates before travelling."
-        ]
-      },
-      {
-        "heading": "How to follow official alerts",
-        "paragraphs": [
-          "The Israel Meteorological Service publishes weather warnings and city-level forecasts. Its public alerts included a yellow thunderstorm warning for several northern and valley areas early on November 29. Warnings are issued for specific places and time windows, so a warning for one district should not be assumed to apply nationwide.",
-          "Residents should secure loose outdoor items, allow extra time for travel, follow emergency-service instructions and monitor official updates. This article will be updated if the Meteorological Service changes the expected timing, intensity or affected areas."
-        ]
-      }
-    ],
     "sources": [
       {
         "label": "The Jerusalem Post — Israel braces for heavy rainfall, flooding and Mount Hermon snow",
@@ -9140,22 +9060,6 @@ export const articles: Article[] = [
     "keywords": ["הברחה בגבול מצרים","בלוני הברחה","רובי קלצ׳ניקוב","צה״ל","סמים"],
     "intro": "צה״ל והמשטרה מסרו כי סיכלו ניסיון הברחה חוצה גבול באמצעות בלונים, שנשאו 15 רובי קלצ׳ניקוב, שני טלפונים ניידים ויותר מ־100 קילוגרמים של חומר החשוד כסם. לפי הצבא, כוחות מאוגדה 80 ושוטרים איתרו את המטען לאחר זיהוי בלונים שחדרו לשטח ישראל ממערב. הפריטים הועברו לטיפול גורמי הביטחון. בדיווחים לא נמסרו שמות חשודים או סוג הסם.",
     "sections": [{"heading":"מה דיווחו כוחות הביטחון","paragraphs":["צה״ל מסר כי הבלונים זוהו במהלך הלילה וכי חיילים ושוטרים נשלחו לאתר את המטען. לפי ההודעה, נמצאו 15 רובים, שני טלפונים ושלושה שקים ובהם יותר מ־100 קילוגרמים של חומר החשוד כסם, שסוגו לא צוין.","לפי The Jerusalem Post, הנשק, הטלפונים והחומר החשוד הועברו לגורמי הביטחון. בהודעה הפומבית לא זוהתה רשת מקבלי המטען, לא נמסר מיקום השיגור המדויק ולא דווח על מעצרים הקשורים למשלוח המסוים."]},{"heading":"מדוע שיטת ההברחה מעוררת תשומת לב","paragraphs":["דיווחים ביטחוניים בישראל תיארו שימוש גובר בכלים בלתי מאוישים בניסיונות להעברת סחורות אסורות מעבר לגבול. בלונים תלויים בתנאי הרוח וקשה לשלוט בהם, אך הם עשויים לשאת מטען בלי שמפעיל יחצה בעצמו את הגבול.","העברת כלי נשק וסמים באותו משלוח יוצרת סיכונים ביטחוניים ופליליים. רובים עלולים להגיע לשוק הפלילי או לשמש באלימות, ואילו משלוחי סמים גדולים עשויים לממן פעילות של ארגוני פשיעה. עצם תפיסת המטען אינה מוכיחה מי הזמין אותו או לאן נועד להגיע."]},{"heading":"מה עדיין לא ידוע","paragraphs":["בדיווחים לא צוין מהו סוג הסם החשוד או שוויו, ולא פורסם מידע על זהות האנשים שעמדו מאחורי הניסיון. גם לא ברור אם החוקרים קושרים את המשלוח לניסיונות הברחה קודמים או לרשת מסוימת.","פרטים נוספים עשויים להתפרסם בהודעות המשטרה והצבא או במסגרת כתבי אישום עתידיים. עד אז יש לייחס את המספרים לצה״ל ולמשטרה ולא להציגם כנתונים שנבדקו באופן עצמאי."]}]
-      },
-      {
-        "heading": "Why the method is drawing attention",
-        "paragraphs": [
-          "Israeli security reporting has described increased use of unmanned aerial systems and, more recently, balloons in attempts to move contraband across borders. Balloons can be difficult to control and may depend on wind conditions, but they can also carry cargo without a pilot crossing the border.",
-          "Authorities face a mix of security and criminal risks when weapons and drugs are moved together. Rifles can be diverted into criminal markets or used in violent attacks, while large narcotics shipments can support organized crime. The seizure itself does not establish who ordered the attempt or where the cargo was ultimately intended to go."
-        ]
-      },
-      {
-        "heading": "What remains unknown",
-        "paragraphs": [
-          "The type and street value of the suspected drugs were not specified in the reports. There was also no public account of arrests, the identity of the people behind the operation or whether investigators linked the shipment to previous attempts.",
-          "Further details should come from police or military statements and any subsequent indictments. Until then, the figures should be attributed to the IDF and police rather than presented as independently measured totals."
-        ]
-      }
-    ],
     "sources": [
       {
         "label": "The Jerusalem Post — IDF intercepts balloons carrying drugs and 15 Kalashnikov rifles",
@@ -9179,22 +9083,6 @@ export const articles: Article[] = [
     "keywords": ["מנסור עבאס","רע״ם","חמאס","קואליציה בישראל","גדי איזנקוט"],
     "intro": "יו״ר רע״ם מנסור עבאס אמר בריאיון טלוויזיוני כי עמדת מפלגתו בנוגע לחמאס ברורה, והפנה להצעת חוק שמפלגתו הייתה שותפה לקידומה ושמתארת את חמאס כארגון טרור. הריאיון שודר בערוץ 12 במוצאי שבת, בזמן שגדי איזנקוט מנסה להרכיב ממשלה חדשה. לפי The Times of Israel, עבאס אמר שהצביע בעד החוק וכי מבחינתו הנושא סגור. הדברים עשויים להשפיע על השיחות, אך אינם מעידים שרע״ם חתמה על הסכם קואליציוני.",
     "sections": [{"heading":"מה אמר עבאס","paragraphs":["בריאיון התייחס עבאס להצעת חוק הכוללת ניסוח שמגדיר את חמאס כארגון טרור. כאשר נשאל על הנוסח, הפנה לטקסט ואמר שהעניין סגור מבחינתו. לפי The Times of Israel, רע״ם הייתה שותפה להצעת החוק ועבאס הצביע בעדה.","עבאס אמר כי הצהרה פומבית בנושא עלולה להגביר איומים נגדו ונגד משפחתו. יש להתייחס לאיומים ברצינות, אך הדיווחים אינם קובעים מי עומד מאחוריהם או אם איום מסוים אומת בידי הרשויות."]},{"heading":"מדוע הדברים חשובים למגעים הקואליציוניים","paragraphs":["האפשרות שרע״ם תתמוך בממשלה בראשות איזנקוט עלתה כחלק מהדיון על השגת רוב בכנסת. עם זאת, שותפות קואליציונית מחייבת הסכמות רחבות בנושאי פנים, תקציב, שוויון אזרחי וביטחון, ולא רק הצהרות בנוגע לחמאס.","עבאס אמר בעבר שרע״ם אינה מבקשת לנהל את מדיניות החוץ או הביטחון של ישראל, והדגיש נושאים הקשורים לביטחון אישי ולשירותים לאזרחים הערבים. השאלה אם עמדה זו תתקבל על ידי שותפות אפשריות תתברר רק במשא ומתן רשמי."]},{"heading":"מה עשוי לקרות בהמשך","paragraphs":["המשמעות הפוליטית של הריאיון תלויה בהסכמות שרע״ם תנסח בכתב ובתגובות המפלגות האחרות. עד לחתימה על הסכם ולהצבעת אמון בכנסת, אין לראות בדברים הוכחה לכך שהמפלגה הצטרפה לממשלה.","יש להבחין בין עמדתו האישית של עבאס, החלטות מוסדות רע״ם והעמדות של כלל מצביעי המפלגה או הציבור הערבי. הצהרה של מנהיג פוליטי אינה מייצגת בהכרח כל אדם בקהילה שאותה הוא מבקש לייצג."]}]
-      },
-      {
-        "heading": "Why the statement matters for coalition arithmetic",
-        "paragraphs": [
-          "Ra’am’s potential role in a government led by Eisenkot has been discussed as one possible route to a parliamentary majority. The coalition talks involve policy commitments and mutual trust, not only statements about Hamas. Parties would also need to agree on domestic priorities, budgets, civil equality, security policy and the limits of coalition partners’ responsibilities.",
-          "Abbas has said Ra’am does not seek to manage Israel’s foreign or security policy and has emphasized personal safety and services for Arab citizens. Whether that position is acceptable to other potential partners remains a political question that must be resolved through formal negotiations."
-        ]
-      },
-      {
-        "heading": "Security concerns and public reaction",
-        "paragraphs": [
-          "The Times of Israel reported that Abbas said the public declaration could increase threats against him and his family. Such threats should be treated seriously, but the reports do not establish who might be responsible or whether a specific threat has been substantiated by authorities.",
-          "The political significance of the interview will depend on what Ra’am agrees to in writing and how other parties respond. Until a signed agreement and confidence vote are confirmed, the party’s comments should not be treated as proof that it has joined a government."
-        ]
-      }
-    ],
     "sources": [
       {
         "label": "The Times of Israel — Mansour Abbas affirms that Ra’am considers Hamas a terror organization",
@@ -9218,22 +9106,6 @@ export const articles: Article[] = [
     "keywords": ["בחירות פלסטיניות","הרשות הפלסטינית","מחמוד עבאס","צרפת","יחסי חוץ"],
     "intro": "שרי החוץ של שמונה מדינות מערביות קראו לרשות הפלסטינית לקיים בחירות לפרלמנט ולנשיאות ברבעון הראשון של 2027. ההצהרה המשותפת פורסמה ב־28 בנובמבר באתר משרד החוץ של צרפת, לאחר שנשיא הרשות מחמוד עבאס דחה הצבעות שתוכננו ל־28 בנובמבר ולתחילת 2027. לפי Reuters, עבאס קבע מועד חדש ל־11 בספטמבר 2027, בנימוק של תנאים פוליטיים וביטחוניים. קריאת המדינות היא עמדה דיפלומטית ואינה קובעת בעצמה את מועד הבחירות.",
     "sections": [{"heading":"מה ביקשו שמונה המדינות","paragraphs":["ההצהרה נחתמה בידי אוסטרליה, בלגיה, קנדה, צרפת, לוקסמבורג, נורווגיה, פולין ובריטניה. המדינות אמרו כי יש לאפשר לפלסטינים לבחור את נציגיהם בבחירות חופשיות ושקופות, וקראו לקיים בחירות לפרלמנט ולנשיאות בשלושת החודשים הראשונים של 2027.","המדינות קשרו בין התחדשות דמוקרטית לבין עתיד המוסדות הפלסטיניים והאפשרות שהרשות תחזור למלא תפקיד בעזה. ההצהרה מבטאת לחץ דיפלומטי, אך אינה כוללת מנגנון אכיפה חדש ואינה מבטיחה שהבחירות יתקיימו במועד המבוקש."]},{"heading":"מדוע נדחו הבחירות","paragraphs":["לפי Reuters, גורמים פלסטיניים הצביעו על החמרה בתנאים הפוליטיים, הביטחוניים והכלכליים כסיבה לדחייה. ההנהגה הפלסטינית טענה כי התנאים מאיימים על הכללת כלל האוכלוסייה ועל תקינות ההצבעה. ישראל דחתה את האחריות לדחייה, לפי דיווחים אזוריים.","פלסטינים לא קיימו בחירות לאומיות לפרלמנט ולנשיאות מאז 2005 ו־2006. הדחיות החוזרות הפכו את הסוגיה למרכזית בדיון על הלגיטימיות הפוליטית של ההנהגה ועל הרפורמות הנדרשות במוסדות הרשות."]},{"heading":"מה צפוי כעת","paragraphs":["כדי לקיים בחירות נדרשים הסדרים לרישום בוחרים, השתתפות מועמדים, הצבעה בעזה ובמזרח ירושלים, ביטחון ופיקוח בינלאומי. נדרשת גם הסכמה פוליטית רחבה לגבי כללי התהליך ותוצאותיו.","יש לעקוב אחר הודעות רשמיות של הרשות הפלסטינית, משרד החוץ הצרפתי והמדינות החתומות. כל מועד חדש צריך להיחשב מאושר רק לאחר פרסום רשמי, ואין לראות בקריאה הדיפלומטית שינוי מחייב בלוח הבחירות."]}]
-      },
-      {
-        "heading": "Why the vote was postponed",
-        "paragraphs": [
-          "Reuters reported in October that Palestinian officials had cited worsening political, security and economic conditions when explaining the delay. The Palestinian leadership said those conditions threatened the inclusiveness and integrity of the vote. Israel has rejected responsibility for the postponement, according to reporting by regional outlets.",
-          "Palestinians have not held national legislative and presidential elections since 2005–06. The repeated postponement of promised elections has therefore become a long-running issue for Palestinian political legitimacy, institutional reform and international relations."
-        ]
-      },
-      {
-        "heading": "What happens next",
-        "paragraphs": [
-          "The eight governments said their continued support for the Palestinian Authority was linked to commitments on reform and democratic renewal. That language signals diplomatic pressure, but the statement does not specify a new enforcement mechanism or guarantee that elections can be held in the requested timeframe.",
-          "Practical questions include voter registration, candidate participation, arrangements in Gaza and East Jerusalem, security, election monitoring and whether all relevant political factions accept the process. Any confirmed timetable should be checked against official Palestinian announcements and subsequent diplomatic statements."
-        ]
-      }
-    ],
     "sources": [
       {
         "label": "France Diplomatie — Joint statement on the need to hold elections in Palestine, November 28, 2026",
@@ -9257,22 +9129,6 @@ export const articles: Article[] = [
     "keywords": ["סקר YouGov","דעת קהל בארצות הברית","יחסי ישראל ארצות הברית","ישראל בעלת ברית","Economist YouGov"],
     "intro": "סקר חדש של Economist/YouGov מצא כי 30% מהמבוגרים בארצות הברית תיארו את ישראל כבעלת ברית, בעוד 14% הגדירו אותה כאויבת. 20% אמרו שישראל ידידותית, 14% לא ידידותית ו־21% לא היו בטוחים. הסקר נערך באינטרנט בין 20 ל־23 בנובמבר בקרב 1,623 אזרחים אמריקאים. לפי The Jerusalem Post, השאלון הושלם לפני פרסומת טלוויזיה שעליה מתח ביקורת שגריר ארצות הברית בישראל, ולכן אינו יכול להוכיח שהפרסומת גרמה לתוצאות.",
     "sections": [{"heading":"המספרים המרכזיים בסקר","paragraphs":["בסקר, 30% בחרו בתשובה ״בעלת ברית״ ו־20% בתשובה ״ידידותית״. 14% הגדירו את ישראל כלא ידידותית, 14% כאויבת ו־21% אמרו שאינם בטוחים. חשוב להפריד בין הקטגוריות: נתון 30% אינו כולל את מי שבחרו בתשובה ״ידידותית״.","הנתונים מתארים את עמדות הנשאלים בזמן עריכת הסקר. הם אינם מדד ישיר למדיניות ממשלת ארצות הברית או להצבעות בקונגרס, ואינם מסבירים כשלעצמם מדוע אנשים מחזיקים בעמדה מסוימת."]},{"heading":"כיצד נערך הסקר","paragraphs":["YouGov סקרה 1,623 אזרחים אמריקאים בוגרים באינטרנט בין 20 ל־23 בנובמבר 2026. טעות הדגימה שדווחה למדגם המלא היא כ־2.9 נקודות אחוז לכל כיוון. תוצאות של קבוצות קטנות יותר, למשל לפי גיל או השתייכות מפלגתית, עשויות להיות פחות מדויקות.","בסקר נשאלו המשתתפים אם הם רואים בישראל בעלת ברית או אויבת, עם אפשרויות ביניים. השאלה לא ביקשה מהם לקבוע מה השפיע על עמדתם. לכן אין להשתמש בתוצאות כדי לקבוע מה גרם לשינוי אפשרי בדעת הקהל."]},{"heading":"הפערים בין קבוצות פוליטיות ומשמעות העיתוי","paragraphs":["הנתונים שפורסמו הצביעו על פער מפלגתי ניכר: 53% מהרפובליקנים תיארו את ישראל כבעלת ברית, לעומת 16% מהדמוקרטים ו־23% מהעצמאים. בקרב הדמוקרטים, כ־40% בחרו באחת משתי האפשרויות ״לא ידידותית״ או ״אויבת״, לעומת כ־12% מהרפובליקנים.","הסקר הסתיים לפני שידור הפרסומת שעליה דיבר השגריר מייק האקבי. לכן אי אפשר להסיק ממנו שהפרסומת השפיעה על התוצאות. כדי לזהות מגמה לאורך זמן יש להשוות סקרים עתידיים שנערכו בשיטה ובניסוח שאלות דומים."]}]
-      },
-      {
-        "heading": "How the poll was conducted",
-        "paragraphs": [
-          "YouGov surveyed 1,623 adult U.S. citizens online between November 20 and 23, 2026. The reported margin of error for the full sample was plus or minus 2.9 percentage points. Subgroup estimates, such as results for individual age or party groups, generally carry more uncertainty than the full-sample figure.",
-          "The survey asked respondents whether they considered Israel an ally or an enemy, with intermediate response options. It did not ask what shaped each respondent’s view. The results therefore describe attitudes at the time of fieldwork, not the causes of those attitudes."
-        ]
-      },
-      {
-        "heading": "Why the timing matters",
-        "paragraphs": [
-          "Huckabee blamed what he called propaganda and social-media content for worsening perceptions of Israel. However, the poll was completed before the advertisement discussed in his interview aired. The timing means the poll cannot be used as evidence that the advertisement changed public opinion.",
-          "The figures are also not a measure of U.S. government policy or congressional voting. Public attitudes can influence political debate, but foreign policy is shaped by elected officials, strategic interests, security developments and diplomatic decisions. Future surveys using comparable wording will be needed to establish whether the trend is changing."
-        ]
-      }
-    ],
     "sources": [
       {
         "label": "The Economist/YouGov Poll, November 20–23, 2026 — full tabulation report",
@@ -9296,22 +9152,6 @@ export const articles: Article[] = [
     "keywords": ["החות׳ים","סעודיה","תימן","ריאד","ים סוף"],
     "intro": "החות׳ים דיווחו כי תקיפות אוויריות בבירת תימן ובעיר נמל בים האדום פצעו לפחות 15 בני אדם, בעוד סעודיה מסרה כי מערכות ההגנה האווירית שלה יירטו טיל חות׳י ששוגר לעבר ריאד. לפי Associated Press, הקואליציה בהובלת סעודיה הודיעה גם על פעילות נגד יעדים של החות׳ים. מדובר בהתפתחויות ביטחוניות מהירות, וחלק מהפרטים בדיווחי הצדדים לא אומתו באופן עצמאי.",
     "sections": [{"heading":"מה דווח בתימן","paragraphs":["דובר משרד הבריאות הנתון לשליטת החות׳ים מסר כי לפחות 15 בני אדם נפצעו בתקיפה בצנעא, בהם שתי נשים. כלי תקשורת המזוהים עם החות׳ים דיווחו על נזק לבתים ולעסקים ועל שריפה בתחנת כוח בעיר הנמל מוח׳א. Associated Press ייחס את נתוני הנפגעים והנזק למקורות החות׳יים.","החות׳ים הטילו על סעודיה את האחריות לתקיפות. בדיווח AP סעודיה לא אישרה במפורש אחריות לתקיפות המסוימות, אך הקואליציה בהובלתה הודיעה על מבצע נגד יעדים חות׳יים בצנעא ובמחוזות נוספים."]},{"heading":"הטיל שעל פי סעודיה יורט","paragraphs":["דובר צבא סעודיה, האלוף טורקי אל־מאלכי, מסר כי מערכות ההגנה האווירית יירטו והשמידו טיל שיוט חות׳י שהיה בדרכו לריאד. זו הודעה רשמית סעודית כפי שדווחה ב־AP; הפרסום לא כלל ראיות טכניות עצמאיות למסלול הטיל או לנסיבות היירוט.","בנפרד, החות׳ים טענו כי תקפו תשתיות סעודיות ב־48 השעות שקדמו לדיווח, ובהן שדה תעופה, בית זיקוק ותחנות כוח. הטענות הובאו בעדכון חי של The Times of Israel שציטט את Reuters, ויש להתייחס אליהן כטענות של הארגון עד לאימות נוסף."]},{"heading":"מדוע ההתפתחויות חשובות לישראל","paragraphs":["חידוש העימות בין החות׳ים לסעודיה עלול להשפיע על נתיבי השיט, תשתיות אנרגיה והביטחון בים האדום ובמפרץ עדן. לישראל יש עניין ישיר באיומי טילים ובביטחון ימי באזור, אך הדיווחים אינם מוכיחים שישראל הייתה מעורבת בתקיפות בתימן המתוארות כאן.","ההתפתחויות הבאות שיש לעקוב אחריהן הן הודעות רשמיות של סעודיה, החות׳ים והקואליציה, דיווחים עצמאיים מהאזורים שנפגעו והשפעה אפשרית על תנועת ספינות מסחריות. בשלב זה מוקדם לקבוע את היקף המערכה או את משכה על סמך הדיווחים הראשוניים בלבד."]}]
-      },
-      {
-        "heading": "The reported missile interception",
-        "paragraphs": [
-          "Saudi military spokesman Maj. Gen. Turki al-Malki said Saudi air defences intercepted and destroyed a Houthi cruise missile targeting Riyadh. The statement, as reported by AP, was an official Saudi account. The public report did not provide independent technical evidence about the missile’s trajectory or the circumstances of the interception.",
-          "Separately, the Houthis said they had attacked Saudi infrastructure over the previous 48 hours, including an airport, an oil refinery and power stations. Those claims were carried in a Times of Israel live update citing Reuters. They should be treated as claims by the group unless independently confirmed."
-        ]
-      },
-      {
-        "heading": "Why the developments matter for Israel",
-        "paragraphs": [
-          "Renewed Houthi-Saudi hostilities can affect shipping routes, energy infrastructure and the security environment around the Red Sea and Gulf of Aden. Israel has a direct interest in regional missile threats and maritime security, but the reports do not establish that Israel was involved in the Yemen strikes described here.",
-          "The next indicators to watch are official statements from Saudi Arabia, the Houthis and the coalition, independent reporting from the affected areas, and any confirmed impact on commercial shipping. It is too early to infer the duration or scale of a renewed campaign from the initial reports alone."
-        ]
-      }
-    ],
     "sources": [
       {
         "label": "Associated Press — Houthis report airstrikes in Yemen and other Middle East news",
