@@ -96,7 +96,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <header className="masthead"><div className="container">
         <Link href="/" className="brand">Israel <span>Today</span></Link>
         <div className="tagline">{isEnglish ? "Israel news — reporting, context and sources" : "חדשות ישראל — דיווחים, הקשר ומקורות"}</div>
-        <nav className="nav" aria-label="ניווט ראשי"><Link href="/">{isEnglish ? "Home" : "ראשי"}</Link><Link href="/#latest">{isEnglish ? "All articles" : "כל הכתבות"}</Link><Link href="/search">{isEnglish ? "Search" : "חיפוש"}</Link></nav>
+        <nav className="nav" aria-label="ניווט ראשי"><Link href="/">{isEnglish ? "Home" : "ראשי"}</Link><Link href="/#latest">{isEnglish ? "All articles" : "כל הכתבות"}</Link><Link href="/search">{isEnglish ? "Search" : "חיפוש"}</Link><a className="language-toggle" href={`https://translate.google.com/translate?sl=iw&tl=en&u=${encodeURIComponent(`${baseUrl}/articles/${article.slug}`)}`} hrefLang="en">English (automatic translation)</a></nav>
       </div></header>
       <main className="container">
         <article className="article" itemScope itemType="https://schema.org/NewsArticle">
