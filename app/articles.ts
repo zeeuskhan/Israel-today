@@ -8176,14 +8176,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.reuters.com/world/middle-east/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-2026-11-28/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של Reuters — Netanyahu makes unity appeal to Eisenkot בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "Reuters — Netanyahu makes unity appeal to Eisenkot"
+      "label": "Reuters — Netanyahu makes unity appeal to Eisenkot",
+      "url": "https://www.reuters.com/world/middle-east/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-2026-11-28/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8214,14 +8215,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/liveblog_entry/netanyahu-said-to-demand-to-stay-pm-amid-potential-security-incident-before-rotation-deal/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Netanyahu’s reported condition בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Report on Netanyahu’s reported condition"
+      "label": "The Times of Israel — Netanyahu’s reported condition",
+      "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-said-to-demand-to-stay-pm-amid-potential-security-incident-before-rotation-deal/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8252,14 +8254,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/mansour-abbas-affirms-that-his-raam-party-considers-hamas-a-terror-organization/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Mansour Abbas interview בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Mansour Abbas interview"
+      "label": "The Times of Israel — Mansour Abbas interview",
+      "url": "https://www.timesofisrael.com/mansour-abbas-affirms-that-his-raam-party-considers-hamas-a-terror-organization/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8290,14 +8293,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/masked-settlers-wound-3-arab-israeli-electric-workers-in-central-west-bank-attack/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — West Bank workers attack בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — West Bank attack report"
+      "label": "The Times of Israel — West Bank workers attack",
+      "url": "https://www.timesofisrael.com/masked-settlers-wound-3-arab-israeli-electric-workers-in-central-west-bank-attack/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8329,14 +8333,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/board-of-peace-warns-pm-it-will-return-gaza-mandate-if-he-doesnt-uphold-commitments/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Board of Peace warning בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Board of Peace warning"
+      "label": "The Times of Israel — Board of Peace warning",
+      "url": "https://www.timesofisrael.com/board-of-peace-warns-pm-it-will-return-gaza-mandate-if-he-doesnt-uphold-commitments/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8368,14 +8373,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/idf-says-gaza-strike-killed-two-terror-operatives-working-for-doctors-without-borders/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Gaza strike and MSF בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Gaza strike and MSF response"
+      "label": "The Times of Israel — Gaza strike and MSF",
+      "url": "https://www.timesofisrael.com/idf-says-gaza-strike-killed-two-terror-operatives-working-for-doctors-without-borders/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8406,14 +8412,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/liveblog_entry/saudi-arabia-says-it-downed-a-houthi-missile-heading-toward-riyadh/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Saudi missile interception בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Saudi missile interception report"
+      "label": "The Times of Israel — Saudi missile interception",
+      "url": "https://www.timesofisrael.com/liveblog_entry/saudi-arabia-says-it-downed-a-houthi-missile-heading-toward-riyadh/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8444,14 +8451,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/liveblog_entry/iran-reportedly-used-musks-starlink-system-in-attacks-on-us-forces/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Report on alleged Starlink use בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Report on alleged Starlink use"
+      "label": "The Times of Israel — Report on alleged Starlink use",
+      "url": "https://www.timesofisrael.com/liveblog_entry/iran-reportedly-used-musks-starlink-system-in-attacks-on-us-forces/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8482,14 +8490,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.reuters.com/world/middle-east/bethlehem-businesses-hopeful-tourism-will-return-this-christmas-2026-11-28/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של Reuters — Bethlehem tourism recovery בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "Reuters — Bethlehem businesses hope tourism will return"
+      "label": "Reuters — Bethlehem tourism recovery",
+      "url": "https://www.reuters.com/world/middle-east/bethlehem-businesses-hopeful-tourism-will-return-this-christmas-2026-11-28/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8520,14 +8529,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/uk-france-6-other-countries-call-on-pa-s-abbas-to-hold-postponed-elections-in-early-2027/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Call for Palestinian elections בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — International call for PA elections"
+      "label": "The Times of Israel — Call for Palestinian elections",
+      "url": "https://www.timesofisrael.com/uk-france-6-other-countries-call-on-pa-s-abbas-to-hold-postponed-elections-in-early-2027/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8558,14 +8568,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/large-section-of-cliff-collapses-at-herzliya-beach-none-injured/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Herzliya cliff collapse בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Herzliya cliff collapse"
+      "label": "The Times of Israel — Herzliya cliff collapse",
+      "url": "https://www.timesofisrael.com/large-section-of-cliff-collapses-at-herzliya-beach-none-injured/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8596,14 +8607,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/israeli-and-turkish-soccer-fans-clash-at-georgia-airport-days-after-game-was-briefly-suspended/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Soccer fans clash in Georgia בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Soccer fans clash in Georgia"
+      "label": "The Times of Israel — Soccer fans clash in Georgia",
+      "url": "https://www.timesofisrael.com/israeli-and-turkish-soccer-fans-clash-at-georgia-airport-days-after-game-was-briefly-suspended/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8634,14 +8646,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/in-remote-papua-new-guinea-israeli-researcher-seeks-out-tribe-claiming-ancient-jewish-roots/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Papua New Guinea community feature בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Papua New Guinea community feature"
+      "label": "The Times of Israel — Papua New Guinea community feature",
+      "url": "https://www.timesofisrael.com/in-remote-papua-new-guinea-israeli-researcher-seeks-out-tribe-claiming-ancient-jewish-roots/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8672,14 +8685,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/the-daily-edition/2026-11-28/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Daily Edition, UNIFIL report בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Daily Edition, Lebanon and UNIFIL update"
+      "label": "The Times of Israel — Daily Edition, UNIFIL report",
+      "url": "https://www.timesofisrael.com/the-daily-edition/2026-11-28/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8710,14 +8724,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/the-daily-edition/2026-11-28/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Daily Edition, sesame research בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Daily Edition, sesame research report"
+      "label": "The Times of Israel — Daily Edition, sesame research",
+      "url": "https://www.timesofisrael.com/the-daily-edition/2026-11-28/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8748,14 +8763,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/the-daily-edition/2026-11-28/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Daily Edition, Nir Oz report בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Daily Edition, Nir Oz and Yarden Bibas report"
+      "label": "The Times of Israel — Daily Edition, Nir Oz report",
+      "url": "https://www.timesofisrael.com/the-daily-edition/2026-11-28/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8786,14 +8802,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/the-daily-edition/2026-11-28/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Daily Edition, Kfar Qasim report בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Daily Edition, Kfar Qasim investigation"
+      "label": "The Times of Israel — Daily Edition, Kfar Qasim report",
+      "url": "https://www.timesofisrael.com/the-daily-edition/2026-11-28/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8824,14 +8841,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/the-daily-edition/2026-11-28/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Daily Edition, music industry report בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Daily Edition, music industry report"
+      "label": "The Times of Israel — Daily Edition, music industry report",
+      "url": "https://www.timesofisrael.com/the-daily-edition/2026-11-28/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8862,14 +8880,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/the-daily-edition/2026-11-28/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Daily Edition, SNL ad report בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Daily Edition, SNL ad controversy"
+      "label": "The Times of Israel — Daily Edition, SNL ad report",
+      "url": "https://www.timesofisrael.com/the-daily-edition/2026-11-28/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
@@ -8900,14 +8919,15 @@ export const articles: Article[] = [
     {
       "heading": "מה כדאי לעקוב אחריו",
       "paragraphs": [
-        "https://www.timesofisrael.com/the-daily-edition/2026-11-28/",
+        "לקריאת הדיווח המקורי והפרטים המלאים, ראו את המקור המקושר של The Times of Israel — Daily Edition, Hebrew-labelled chocolate report בסוף הכתבה.",
         "הפרטים עשויים להתעדכן עם פרסום הודעות רשמיות, מסמכים נוספים או אימות עצמאי. יש לבדוק את מועד העדכון ואת זהות הגורם שמסר כל נתון."
       ]
     }
   ],
   "sources": [
     {
-      "url": "The Times of Israel — Daily Edition, Hebrew-labeled chocolate report"
+      "label": "The Times of Israel — Daily Edition, Hebrew-labelled chocolate report",
+      "url": "https://www.timesofisrael.com/the-daily-edition/2026-11-28/"
     }
   ],
   "sourceNote": "הכתבה מבוססת על הדיווח המקושר. טענות והודעות מיוחסות למקורותיהן; פרטים שלא אומתו באופן עצמאי אינם מוצגים כעובדה."
