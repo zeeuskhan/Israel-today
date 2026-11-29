@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     alternates: { canonical: `/articles/${article.slug}` },
     openGraph: {
       type: "article",
-      locale: "he_IL",
+      locale: article.language === "en" ? "en_US" : "he_IL",
       title: article.title,
       description: article.description,
       publishedTime: article.publishedAt,
@@ -38,6 +38,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const article = getArticle(slug);
   if (!article) notFound();
+  const isEnglish = article.language === "en";
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -45,7 +46,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     headline: article.title,
     description: article.description,
     datePublished: article.publishedAt,
-    inLanguage: "he-IL",
+    inLanguage: article.language === "en" ? "en-US" : "he-IL",
     articleSection: article.category,
     keywords: article.keywords.join(", "),
     author: { "@type": "Organization", name: "מערכת Israel Today", url: baseUrl + "/authors/editorial-team" },
@@ -54,7 +55,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       name: "Israel Today",
       url: baseUrl,
       areaServed: { "@type": "Country", name: "Israel" },
-      inLanguage: "he-IL"
+      inLanguage: article.language === "en" ? "en-US" : "he-IL"
     },
     articleBody: article.sections.map(section => section.paragraphs.join(" ")).join(" "),
     wordCount: article.sections.reduce((total, section) => total + section.paragraphs.join(" ").trim().split(/\s+/).filter(Boolean).length, 0),
@@ -83,7 +84,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "ראשי", item: baseUrl },
+      { "@type": "ListItem", position: 1, name: isEnglish ? "Home" : "ראשי", item: baseUrl },
       { "@type": "ListItem", position: 2, name: article.category, item: `${baseUrl}${categoryPath(article.category)}` },
       { "@type": "ListItem", position: 3, name: article.title, item: `${baseUrl}/articles/${article.slug}` }
     ]
@@ -95,7 +96,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <header className="masthead"><div className="container">
         <Link href="/" className="brand">Israel <span>Today</span></Link>
         <div className="tagline">חדשות ישראל — דיווחים, הקשר ומקורות</div>
-        <nav className="nav" aria-label="ניווט ראשי"><Link href="/">ראשי</Link><Link href="/#latest">כל הכתבות</Link><Link href="/search">חיפוש</Link></nav>
+        <nav className="nav" aria-label="ניווט ראשי"><Link href="/">{isEnglish ? "Home" : "ראשי"}</Link><Link href="/#latest">כל הכתבות</Link><Link href="/search">חיפוש</Link></nav>
       </div></header>
       <main className="container">
         <article className="article" itemScope itemType="https://schema.org/NewsArticle">
@@ -114,25 +115,25 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             ))}
           </div>
           <aside className="sources">
-            <h2>מקורות וקישורים</h2>
-            <p>הכתבה מבוססת על המקורות הבאים. מומלץ לעיין בדיווח המקורי לפרטים המלאים ולעדכונים:</p>
+            <h2>{isEnglish ? "Sources and Further Reading" : "מקורות וקישורים"}</h2>
+            <p>{isEnglish ? "This report draws on the following sources. Consult the original reports for full details and updates:" : "הכתבה מבוססת על המקורות הבאים. מומלץ לעיין בדיווח המקורי לפרטים המלאים ולעדכונים:"}</p>
             <ul>{article.sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a></li>)}</ul>
           </aside>
           <p className="editorial-note">{article.sourceNote}</p>
           {relatedArticles.length > 0 && (
             <section className="sources" aria-labelledby="related-articles-title">
-              <h2 id="related-articles-title">כתבות קשורות והקשר נוסף</h2>
-              <p>המשך לקרוא כתבות בעלות מילות מפתח ונושאים משותפים. הקישורים מובילים לעמודים פנימיים באתר.</p>
+              <h2 id="related-articles-title">{isEnglish ? "Related Coverage" : "כתבות קשורות והקשר נוסף"}</h2>
+              <p>{isEnglish ? "Continue with related coverage and background from Israel Today." : "המשך לקרוא כתבות בעלות מילות מפתח ונושאים משותפים. הקישורים מובילים לעמודים פנימיים באתר."}</p>
               <ul>{relatedArticles.map((related) => (
                 <li key={related.slug}><Link href={`/articles/${related.slug}`}>{related.title}</Link></li>
               ))}</ul>
             </section>
           )}
           <nav className="more-link" aria-label="קישורים נוספים">
-            <Link href={categoryPath(article.category)}>כל כתבות {article.category}</Link>　•　
-            <Link href="/search">חיפוש כתבות נוספות</Link>　•　
-            <Link href="/editorial-policy">מדיניות המקורות והתיקונים</Link>　•　
-            <Link href="/">← חזרה לעמוד הראשי</Link>
+            <Link href={categoryPath(article.category)}>{isEnglish ? `More in ${article.category}` : `כל כתבות ${article.category}`}</Link>　•　
+            <Link href="/search">{isEnglish ? "Search more articles" : "חיפוש כתבות נוספות"}</Link>　•　
+            <Link href="/editorial-policy">{isEnglish ? "Editorial and corrections policy" : "מדיניות המקורות והתיקונים"}</Link>　•　
+            <Link href="/">{isEnglish ? "← Back to homepage" : "← חזרה לעמוד הראשי"}</Link>
           </nav>
         </article>
       </main>
