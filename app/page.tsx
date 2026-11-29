@@ -51,7 +51,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ p
             <button type="submit">חיפוש</button>
           </form>
         </div>
-        <nav className="nav" aria-label="ניווט ראשי"><Link href="/">ראשי</Link><Link href="/#latest">כל החדשות</Link><Link href="/search">חיפוש</Link>{categories.map(category=><Link href={categoryPath(category)} key={category}>{category}</Link>)}</nav>
+        <nav className="nav" aria-label="ניווט ראשי"><Link href="/">ראשי</Link><Link href="/#latest">כל החדשות</Link><Link href="/search">חיפוש</Link><Link href="/salary-tax-toolkit">מחשבון שכר ומסים</Link>{categories.map(category=><Link href={categoryPath(category)} key={category}>{category}</Link>)}</nav>
       </div></header>
       <div className="breaking"><div className="container"><strong>העדכונים האחרונים</strong><span>הכתבות האחרונות מישראל — עם ייחוס למקורות וקישור לפרסום המקורי.</span></div></div>
       <main className="container" id="top">
