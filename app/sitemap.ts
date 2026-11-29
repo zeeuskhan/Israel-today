@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "hourly",
       priority: 1
     },
+    { url: `${baseUrl}/salary-tax-toolkit`, changeFrequency: "monthly" as const, priority: 0.85 },
     ...["about", "editorial-policy", "privacy", "authors/editorial-team"].map((path) => ({
       url: `${baseUrl}/${path}`,
       changeFrequency: "yearly" as const,
