@@ -45,6 +45,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ p
       <header className="masthead"><div className="container">
         <div className="brandrow">
           <div><Link href="/" className="brand">Israel <span>Today</span></Link><div className="tagline">חדשות ישראל — דיווחים, הקשר ומקורות</div></div>
+          <Link href="https://translate.google.com/translate?sl=iw&tl=en&u=https%3A%2F%2Ftodayisrael.vercel.app" className="language-toggle" hrefLang="en">English (automatic translation)</Link>
           <form action="/search" method="get" className="search-form">
             <label className="sr-only" htmlFor="home-search">חיפוש כתבות</label>
             <input id="home-search" name="q" type="search" placeholder="חיפוש חדשות וכתבות..." maxLength={100}/>
