@@ -233,40 +233,6 @@
       "trendSignal": "A fresh in-country UN review began and was reported by an Israeli environment correspondent, with the UN schedule and Israel's official BTR available as primary documents."
     },
     {
-      "id": "israel-services-exports-september-2026",
-      "category": "economy_technology",
-      "geography": "Israel",
-      "headline": "Israel's services exports rose in September, led by stronger high-tech services",
-      "suggestedSlug": "israel-services-exports-high-tech-september-2026",
-      "firstReportedAt": "2026-11-29T13:00:00+02:00",
-      "timestampNotes": [
-        "The CBS release calendar lists the September services-export release for Nov. 29; the CBS says ordinary press releases are published at 13:00.",
-        "The official CBS search listing reports seasonally adjusted growth of 5.4% in total services exports excluding start-ups and 7.2% in high-tech services excluding start-ups."
-      ],
-      "sourceUrls": [
-        {
-          "url": "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx",
-          "publisher": "Israel Central Bureau of Statistics",
-          "role": "Official release listing with the September 2026 services-export figures."
-        },
-        {
-          "url": "https://www.cbs.gov.il/he/Pages/%D7%AA%D7%97%D7%96%D7%99%D7%AA-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.aspx",
-          "publisher": "Israel Central Bureau of Statistics",
-          "role": "Official publication calendar confirming the release date and normal publication time."
-        }
-      ],
-      "verificationStatus": "official_cbs_summary_confirms_growth_rates; detailed_table_not_independently_retrieved",
-      "verificationNotes": "The CBS listing reports +5.4% in total services exports excluding start-ups and +7.2% in high-tech services excluding start-ups, seasonally adjusted, after +4% in total services exports in the prior month. Use the CBS methodology and tables for comparisons; do not conflate services exports with goods exports or startup-company sales.",
-      "suggestedArticleAngle": "Translate the new CBS data into a clear explanation of what is growing in Israel's services and high-tech exports, how the figures compare with the previous month, and what the exclusion of start-ups means for interpreting the headline.",
-      "editorialGuardrails": [
-        "Keep seasonally adjusted data separate from original data.",
-        "Do not add a dollar total unless it is verified in the CBS tables.",
-        "Do not treat one monthly increase as proof of a long-term trend."
-      ],
-      "priority": "medium",
-      "trendSignal": "A new official monthly dataset was released and quickly picked up by Israeli business coverage; the data itself, not social chatter, is the trend signal."
-    },
-    {
       "id": "el-al-israel-argentina-direct-route-2026",
       "category": "business_transport_diplomacy",
       "geography": "Tel Aviv / Buenos Aires",
@@ -427,40 +393,6 @@
       ],
       "priority": "low",
       "trendSignal": "The incident was covered by several Israeli outlets and is linked in reporting to coalition tensions, but the court's release and disputed motive make it a lower-priority story."
-    },
-    {
-      "id": "cbs-public-service-use-survey-2025-2026",
-      "category": "society_public_services",
-      "geography": "Israel",
-      "headline": "CBS survey measures how Israelis use Population Authority and Tax Authority services",
-      "suggestedSlug": "israel-cbs-survey-population-tax-authority-services-2025",
-      "firstReportedAt": "2026-11-29T13:00:00+02:00",
-      "timestampNotes": [
-        "The CBS press-release listing dates both Social Survey 2025 extracts to Nov. 29, 2026.",
-        "The CBS publication calendar states ordinary press releases are normally published at 13:00."
-      ],
-      "sourceUrls": [
-        {
-          "url": "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx",
-          "publisher": "Israel Central Bureau of Statistics",
-          "role": "Official listing with the population and tax authority survey summaries."
-        },
-        {
-          "url": "https://www.cbs.gov.il/he/Pages/SubjectPressReleases.aspx",
-          "publisher": "Israel Central Bureau of Statistics",
-          "role": "Official subject index for the Social Survey 2025 releases."
-        }
-      ],
-      "verificationStatus": "official_cbs_summary_confirmed; full_questionnaire_and_tables_not_retrieved",
-      "verificationNotes": "The CBS summary says 38% of people aged 20+ (about 2.4 million) used Population and Immigration Authority services in the previous year; 26% (about 1.6 million) used Tax Authority services. Among employed respondents, the tax-service figure was 32%, including 26% of salaried workers and 63% of self-employed workers. Verify denominators and definitions in the full release before detailed comparisons.",
-      "suggestedArticleAngle": "A data-led explainer on which public services Israelis actually use, how usage differs between salaried and self-employed people, and what the survey can and cannot say about service quality.",
-      "editorialGuardrails": [
-        "Do not interpret usage rates as satisfaction rates.",
-        "Check the exact survey population and denominator in the full tables.",
-        "Do not infer digital-service adoption unless the survey explicitly measures it."
-      ],
-      "priority": "low",
-      "trendSignal": "A fresh official CBS dataset was published; this is a useful data story rather than a measured social-media trend."
     }
   ],
   "updatesToExistingArticles": [
@@ -523,12 +455,35 @@
         "https://www.cbs.gov.il/he/Pages/%D7%AA%D7%97%D7%96%D7%99%D7%AA-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.aspx"
       ],
       "instruction": "Recheck after 13:00 Jerusalem time. Do not publish figures or infer consumer spending direction before the CBS release is live."
+    },
+    {
+      "id": "cbs-services-exports-september-2026",
+      "topic": "CBS monthly services exports data for September 2026",
+      "scheduledReleaseAt": "2026-11-29T13:00:00+02:00",
+      "statusAtScan": "listed_on_official_calendar_but_primary_release_table_not_retrieved",
+      "sourceUrls": [
+        "https://www.cbs.gov.il/en/Pages/Release-Calendar.aspx",
+        "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx"
+      ],
+      "instruction": "The CBS calendar confirms the release was scheduled for Nov. 29. The underlying September tables were not retrieved in this scan. Do not publish growth rates, dollar totals or high-tech shares until the actual CBS release/PDF is verified."
+    },
+    {
+      "id": "cbs-social-survey-population-tax-authority-2025",
+      "topic": "CBS 2025 Social Survey extracts on the Population Authority and Tax Authority",
+      "scheduledReleaseAt": "2026-11-29T13:00:00+02:00",
+      "statusAtScan": "listed_on_official_calendar_but_primary_release_tables_not_retrieved",
+      "sourceUrls": [
+        "https://www.cbs.gov.il/en/Pages/Release-Calendar.aspx",
+        "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx"
+      ],
+      "instruction": "The CBS calendar confirms both releases were scheduled for Nov. 29. No usage percentages or respondent counts should be published until the official release text and tables are retrieved."
     }
   ],
   "sectorCoverageNotes": {
-    "technologyBusiness": "No new, independently verified Israeli tech-company funding, product, acquisition or regulatory announcement with a Nov. 29-30 publication time passed the threshold in this scan. The CBS high-tech services-export figures are the strongest fresh technology-adjacent economic candidate. Older layoff and funding stories and the Nov. 29 defense-tech opinion piece were not promoted as breaking news.",
+    "technologyBusiness": "No new, independently verified Israeli tech-company funding, product, acquisition or regulatory announcement with a Nov. 29-30 publication time passed the threshold in this scan. The CBS September services-export release is on the official calendar but its primary tables were not retrieved, so it remains watchlist-only. Older layoff and funding stories and the Nov. 29 defense-tech opinion piece were not promoted as breaking news.",
     "securityAndDiplomacy": "Strongest fresh items are the Gaza ISF pilot decision and Spain's election-related diplomatic opening.",
-    "society": "Fresh local safety and press-freedom stories are qualified only with careful attribution; they are not evidence of a nationwide trend."
+    "society": "Fresh local safety and press-freedom stories are qualified only with careful attribution; they are not evidence of a nationwide trend.",
+    "economy": "The CBS calendar lists the September services-export release and two 2025 Social Survey extracts, but the underlying primary release tables were not retrieved at scan time. These are watchlist items, not verified article candidates."
   },
   "publicTrendSignalAssessment": {
     "checked": [
@@ -547,8 +502,10 @@
     "The Israeli Police investigation into the reported attack on German journalists is confirmed, but details and perpetrator identity remain unverified.",
     "The Ramle daycare story contains an unverified allegation about staff conduct; it is explicitly excluded from the factual headline and suggested angle.",
     "Spanish election seat totals differed between early Reuters and later AP updates; final official certification was not retrieved.",
-    "No qualifying same-day standalone Israeli tech-company announcement was found."
+    "No qualifying same-day standalone Israeli tech-company announcement was found.",
+    "The CBS calendar confirms three Nov. 29 releases, but the underlying services-export and Social Survey tables were not retrieved; any secondary percentages or growth rates remain unverified and are excluded from qualified candidates."
   ],
   "publishingStatus": "no_articles_published; no_article_data_or_site_pages_modified; only_this_research_queue_file_is_to_be_committed",
-  "queueConsumption": "none; preserve all prior queue files and entries until the evening publishing run explicitly consumes them"
+  "queueConsumption": "none; preserve all prior queue files and entries until the evening publishing run explicitly consumes them",
+  "limits": []
 }
