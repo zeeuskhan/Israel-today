@@ -206,18 +206,23 @@
           "role": "Primary event record confirming the in-country technical review dates and location."
         },
         {
-          "url": "https://www.gov.il/BlobFolder/reports/btr-report/he/news_files_2025_btr-report-2025.pdf",
+          "url": "https://www.gov.il/BlobFolder/reports/btr-report/ar/climate_change_and_energy_efficiency_israels_%20first_btr_and_ncr_report_2025.pdf",
           "publisher": "Israel Ministry of Environmental Protection",
-          "role": "Israel's primary Biennial Transparency Report under the Paris Agreement."
+          "role": "Accessible official copy of Israel's first Biennial Transparency Report under the Paris Agreement."
+        },
+        {
+          "url": "https://www.gov.il/BlobFolder/reports/btr-report/ar/climate_change_and_energy_efficiency_israels_%20first_btr_and_ncr_report_2025.pdf",
+          "publisher": "Israel Ministry of Environmental Protection",
+          "role": "Accessible official copy of Israel's first Biennial Transparency Report under the Paris Agreement."
         },
         {
           "url": "https://www.gov.il/he/pages/cop_31",
           "publisher": "Israel Ministry of Environmental Protection",
-          "role": "Official context on Israel's climate commitments and COP process."
+          "role": "Official ministry notice that the UN expert visit would begin on Nov. 29 and examine Israel's BTR."
         }
       ],
       "verificationStatus": "review_dates_and_official_report_confirmed; ministry_arrival_statement_reported_by_media",
-      "verificationNotes": "The UN event record confirms a technical expert review in Jerusalem from Nov. 29 to Dec. 3. Israel's BTR is a primary government document. No final review findings were available at scan time; the Times of Israel said initial findings were expected Wednesday. Do not imply that the delegation has already judged Israel compliant or non-compliant. The linked government BTR PDF returned HTTP 403 to automated retrieval in this scan, so its tables were not inspected; the UN event page remains the primary confirmation of the review dates. The evening writer should open an accessible official copy before quoting emissions figures.",
+      "verificationNotes": "The UN event record confirms the in-country technical review in Jerusalem from Nov. 29 to Dec. 3. The Environmental Protection Ministry's official notice says the expert visit is to examine Israel's BTR, and an accessible official copy of the BTR is linked. No final review findings were available at scan time; the Times of Israel reported that initial findings were expected Wednesday. Do not imply that the delegation has already judged Israel compliant or non-compliant.",
       "suggestedArticleAngle": "Explain what a Paris Agreement technical expert review examines, what Israel disclosed in its first BTR, which emissions and adaptation policies are being assessed, and when any preliminary findings are expected.",
       "editorialGuardrails": [
         "Do not invent a pass/fail verdict.",
