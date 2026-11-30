@@ -506,5 +506,347 @@
     "The CBS calendar confirms three Nov. 29 releases, but the underlying services-export and Social Survey tables were not retrieved; any secondary percentages or growth rates remain unverified and are excluded from qualified candidates."
   ],
   "publishingStatus": "no_articles_published; no_article_data_or_site_pages_modified; only_the_research_queue_file_was_committed",
-  "queueConsumption": "none; preserve all prior queue files and entries until the evening publishing run explicitly consumes them"
+  "queueConsumption": "none; preserve all prior queue files and entries until the evening publishing run explicitly consumes them",
+  "eveningScan": {
+    "scanType": "afternoon_second_scan",
+    "scanTimestamp": "2026-11-30T17:12:08+02:00",
+    "scanWindowStart": "2026-11-30T08:54:37+02:00",
+    "scanWindowEnd": "2026-11-30T17:12:08+02:00",
+    "timezone": "Asia/Jerusalem",
+    "publishing": "none",
+    "repositoryState": {
+      "branch": "main",
+      "mainHeadBeforeQueueUpdate": "d8bc44df4bcda93f65ef83719805e469e4cf455a",
+      "liveSitemapTotalUrls": 217,
+      "liveSitemapArticleUrls": 203,
+      "checkedLiveSitemapAt": "2026-11-30T15:12:08Z",
+      "newCandidateSlugsAbsentFromLiveSitemap": [
+        "ormat-coso-california-geothermal-acquisition-340m-2026",
+        "zoomd-q3-2026-results-revenue-decline",
+        "mcdonalds-israel-rappaport-franchise-signing-2026"
+      ],
+      "latestAttemptedProductionDeployment": {
+        "id": "dpl_8WTNMWdZaYvEoHxnUpaA8tsQ9gTN",
+        "commitSha": "d8bc44df4bcda93f65ef83719805e469e4cf455a",
+        "status": "ERROR",
+        "errorCode": "lint_or_type_error",
+        "errorMessage": "Command \"npm run build\" exited with 1"
+      },
+      "productionNote": "The prior main-branch commit added ten Hebrew articles, but its production deployment attempt failed. The live sitemap still contains 203 article URLs and does not yet include those ten new slugs. This scan did not publish or modify any article pages."
+    },
+    "newCandidates": [
+      {
+        "id": "ormat-coso-acquisition-2026-11-30",
+        "category": "technology_business_energy",
+        "geography": "Israeli-listed Ormat; Coso geothermal complex, California, USA",
+        "topic": "Ormat signs a $340 million definitive agreement to acquire California's Coso geothermal complex, two battery-storage projects and geothermal leases",
+        "suggestedSlug": "ormat-coso-california-geothermal-acquisition-340m-2026",
+        "firstReportedAt": "2026-11-30T14:00:00+02:00",
+        "sourceTimestamps": [
+          {
+            "source": "Ormat Technologies issuer release via GlobeNewswire",
+            "publishedAt": "2026-11-30T12:00:00Z",
+            "localTime": "2026-11-30T14:00:00+02:00"
+          },
+          {
+            "source": "Globes",
+            "publishedAt": "2026-11-30T14:51:49+02:00"
+          }
+        ],
+        "primarySourceUrls": [
+          "https://www.globenewswire.com/news-release/2026/11/30/3411808/26372/en/ormat-technologies-announces-agreement-to-acquire-coso-geothermal-complex-and-energy-storage-projects-from-atlantica-for-340-million.html"
+        ],
+        "secondarySourceUrls": [
+          "https://en.globes.co.il/en/article-ormat-to-buy-third-largest-us-geothermal-facility-for-340m-1001565557"
+        ],
+        "verificationStatus": "issuer_primary_release_verified; transaction_not_closed",
+        "verificationNotes": "Ormat says the definitive agreement covers a geothermal complex averaging 105 MW net output in 2025, two contracted battery projects totaling 45 MW/180 MWh, and leases with potential for up to 470 MW of enhanced geothermal systems. Base price is $340 million: $265 million cash at closing plus three annual deferred payments of $25 million; additional contingent payments may apply to EGS capacity installed by the end of 2035. Closing is expected toward the end of Q1 2027, subject to approvals. The 470 MW figure is development potential, not current installed capacity. The company release reports 2025 Coso revenue of $60.7 million and EBITDA of $14 million.",
+        "suggestedArticleAngleHebrew": "רכישת קוסו ב־340 מיליון דולר: כיצד אורמת מרחיבה את פעילות הגיאותרמיה והאגירה בארה״ב, ומה עדיין בגדר פוטנציאל — היתרים, תפוקה קיימת, חוזי החשמל והאפשרות להרחבה עד 470 מגה־ואט.",
+        "editorialGuardrails": [
+          "Do not describe the acquisition as completed; it is a signed definitive agreement awaiting closing conditions and approvals.",
+          "Do not present 470 MW as current generation; it is potential EGS development capacity.",
+          "Separate the existing 105 MW output and 45 MW/180 MWh storage assets from future redevelopment plans.",
+          "Attribute financial figures and forward-looking benefits to Ormat."
+        ],
+        "priority": "high",
+        "trendSignal": "Fresh issuer disclosure on a major cross-border acquisition, independently covered by Globes."
+      },
+      {
+        "id": "zoomd-q3-results-2026-11-30",
+        "category": "technology_business",
+        "geography": "Herzliya, Israel; TSXV-listed company",
+        "topic": "Israeli MarTech company Zoomd reports Q3 revenue down 55% year over year while remaining EBITDA-positive",
+        "suggestedSlug": "zoomd-q3-2026-results-revenue-decline",
+        "firstReportedAt": "2026-11-30T11:30:00+02:00",
+        "sourceTimestamps": [
+          {
+            "source": "Zoomd issuer release distributed by PR Newswire",
+            "publishedAt": "2026-11-30T15:00:00+05:30",
+            "localTime": "2026-11-30T11:30:00+02:00"
+          }
+        ],
+        "primarySourceUrls": [
+          "https://www.prnewswire.com/il/news-releases/zoomd-technologies-reports-third-quarter-2026-financial-results-302952456.html",
+          "https://zoomd.com/investors-relations/",
+          "https://zoomd.com/zoomd-goes-public-tsxv/"
+        ],
+        "secondarySourceUrls": [
+          "https://www.the1news.com/article/zoomd-technologies-reports-third-quarter-2026-financial-results"
+        ],
+        "verificationStatus": "issuer_financial_release_verified; Israel_headquarters_link_supported_by_company_release",
+        "verificationNotes": "The issuer reports Q3 revenue of $7.3 million, down 55% from $16.1 million a year earlier; gross margin was 44% versus 43%; EBITDA was $0.6 million versus $4.0 million; net income was $0.1 million versus $3.8 million. It reported about $1 million operating cash flow, $22.7 million cash and no bank debt at September 30. The company attributes the revenue decline mainly to operating-model changes at two major customers; it says a meaningful recovery with one is unlikely in the foreseeable future. Zoomd's own 2019 company release identifies Herzliya, Israel as its base.",
+        "suggestedArticleAngleHebrew": "הכנסות Zoomd ירדו ב־55% ברבעון השלישי, אך החברה נותרה רווחית תפעולית: פירוק הירידה בהכנסות, תלות בלקוחות גדולים, קיצוץ הוצאות, יתרת המזומנים והאסטרטגיה להתרחבות.",
+        "editorialGuardrails": [
+          "Lead with the 55% revenue decline; do not frame the results as revenue growth.",
+          "Distinguish EBITDA from net income and label both as company-reported measures.",
+          "Attribute the explanation about major customers and the outlook to management.",
+          "Do not imply that positive EBITDA eliminates customer-concentration or execution risks."
+        ],
+        "priority": "medium_high",
+        "trendSignal": "Fresh listed-company earnings disclosure with material year-over-year deterioration and a clear Israel headquarters link."
+      },
+      {
+        "id": "mcdonalds-israel-franchise-rappaport-2026-11-30",
+        "category": "business_consumer",
+        "geography": "Israel",
+        "topic": "Globes reports that an investor group led by Wiz cofounder Assaf Rappaport is expected to sign a 20-year McDonald's Israel franchise deal this week",
+        "suggestedSlug": "mcdonalds-israel-rappaport-franchise-signing-2026",
+        "firstReportedAt": "2026-11-30T13:53:47+02:00",
+        "sourceTimestamps": [
+          {
+            "source": "Globes",
+            "publishedAt": "2026-11-30T13:53:47+02:00"
+          },
+          {
+            "source": "JBizNews",
+            "publishedAt": "2026-11-30T12:26:00+02:00",
+            "note": "Secondary report; says the agreement has not yet been signed."
+          }
+        ],
+        "primarySourceUrls": [],
+        "secondarySourceUrls": [
+          "https://en.globes.co.il/en/article-assaf-rappaport-set-to-buy-mcdonalds-israel-franchise-1001565538",
+          "https://jbiznews.com/wiz-founders-expected-to-sign-a-20-year-mcdonalds-israel-franchise-this-week/",
+          "https://agenciaajn.com/noticia/mcdonalds-eligio-a-los-fundadores-de-wiz-para-liderar-su-regreso-a-israel-317878"
+        ],
+        "verificationStatus": "credible_media_reporting_only; no_primary_confirmation_retrieved; agreement_unsigned_at_scan_time",
+        "verificationNotes": "Globes reports that an investor group led by Rappaport is expected to sign this week for a 20-year operating franchise. Globes cites approximately 239 outlets, nearly 5,000 employees and estimated annual sales of NIS 1.5 billion; it says the deal value has not been disclosed. Earlier reporting in October described Rappaport as a leading bidder, so the fresh element is the reported near-term signing, not the first appearance of the idea. No official statement from McDonald's, the investor group or the current operator was found. JBizNews also says the deal has not been signed.",
+        "suggestedArticleAngleHebrew": "דיווח: קבוצת משקיעים בראשות אסף רפפורט צפויה לחתום השבוע על זיכיון מקדונלד'ס בישראל ל־20 שנה — מה עשוי להשתנות בתפעול, בדיגיטל, בסניפים ובשירות, ומה עדיין לא אושר רשמית.",
+        "editorialGuardrails": [
+          "Use conditional wording such as 'לפי דיווח Globes' and 'צפויה לחתום'; do not say the deal is signed or completed.",
+          "Do not invent or repeat an unverified purchase price.",
+          "Do not present planned branch expansion or investment as a binding commitment.",
+          "Seek an official McDonald's or investor-group confirmation before publication."
+        ],
+        "priority": "medium",
+        "trendSignal": "Fresh Globes report with secondary pickup; public interest is high, but primary confirmation is absent."
+      }
+    ],
+    "updatesToExistingArticles": [
+      {
+        "existingSlug": "netanyahu-security-incident-condition-rotation-talks-november-2026",
+        "relatedExistingSlugs": [
+          "netanyahu-iran-policy-israel-domestic-politics",
+          "israel-iran-threat-debate-coalition-2026"
+        ],
+        "topic": "Trump says Israel should not launch renewed strikes on Iran before a stable Israeli government is formed",
+        "reason": "A new on-record Trump interview published on Nov. 30 materially changes the context of the existing article about Netanyahu's reported condition for a rotation deal and an Iran-related security move. Update the existing article rather than create a duplicate Iran-strike story.",
+        "firstReportedAt": "2026-11-30T13:03:21+02:00",
+        "updatedAt": "2026-11-30T14:05:00+02:00",
+        "sourceUrls": [
+          "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+          "https://www.jpost.com/middle-east/iran-news/article-916589",
+          "https://www.israelhayom.com/2026/11/30/trump-israel-hold-off-iran-strike-netanyahu-eisenkot-government/"
+        ],
+        "verificationStatus": "Trump_on_record_interview_verified_by_Axios; additional_party_and_PMO_responses_reported_by_JPost",
+        "verificationNotes": "Trump told Axios that Israel should establish who its government is before launching a strike against Iran and said he had not given Netanyahu a green light for renewed strikes. Axios also reports, citing two unnamed sources, that Netanyahu told Eisenkot he would hand over the premiership only after 'finishing the job' with Iran; the Prime Minister's Office called reports about the Iran-related conversation completely false, according to JPost. Keep the direct Trump quote separate from anonymous-source claims and the PMO denial. No formal US veto, written directive or evidence of an imminent Israeli strike was found.",
+        "suggestedUpdate": "Add Trump's direct remarks, the absence of a US green light, his expressed doubt about the immediacy of the alleged chemical-weapons threat, and the reported Yashar response supporting broad national consensus before war. Attribute the behind-the-scenes account to Axios sources and include the PMO denial as a separate response.",
+        "editorialGuardrails": [
+          "Do not write that Trump formally prohibited an Israeli strike or issued a binding veto.",
+          "Do not claim an Israeli attack is imminent or authorized.",
+          "The Netanyahu-Eisenkot Iran conversation is disputed: Axios cites unnamed sources, while the PMO denied the report.",
+          "Do not conflate Trump's direct interview with the anonymous-source account."
+        ],
+        "priority": "high"
+      },
+      {
+        "existingSlug": "gaza-hamas-governance-disarmament-roadmap",
+        "relatedExistingSlugs": [
+          "gaza-technocratic-administration-transition",
+          "board-of-peace-gaza-mandate-warning-israel-nov-2026"
+        ],
+        "topic": "Hamas spokesperson calls for a genuine ceasefire and a Palestinian technocratic committee, while saying the group remains committed to the disarmament agreement",
+        "reason": "AP published a fresh interview-based account on Nov. 30 after the morning scan. It directly updates the site's existing Gaza governance and disarmament coverage; do not create a near-duplicate.",
+        "firstReportedAt": "2026-11-30T11:57:01+02:00",
+        "updatedAt": "2026-11-30T16:26:00+02:00",
+        "sourceUrls": [
+          "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3",
+          "https://www.gov.il/en/pages/cabinet-decides-to-allow-an-initial-pilot-of-the-international-stabilization-force-to-enter-gaza-29-nov-2026"
+        ],
+        "verificationStatus": "AP_directly_quotes_Hamas_spokesperson; no_standalone_Hamas_primary_statement_retrieved; Israeli_position_available_in_MFA_release",
+        "verificationNotes": "AP quotes Hamas spokesperson Hazem Kassem calling for a 'genuine ceasefire' and a Palestinian technocratic committee to handle day-to-day affairs and aid, while saying Hamas remains committed to the ceasefire and disarmament agreement. Israel's Nov. 29 MFA statement says the initial ISF pilot's mission is disarming Hamas. Do not imply Hamas has begun disarming, that Israel accepted Hamas's proposed committee, or that a transfer of governance has been agreed.",
+        "suggestedUpdate": "Add the Hamas spokesperson's latest position and compare it with the Israeli MFA's stated condition that the ISF pilot's mission is Hamas disarmament. Explain the gap between the public positions and the absence of an agreed operational handover.",
+        "editorialGuardrails": [
+          "Attribute Hamas's claims and commitments to its spokesperson as reported by AP.",
+          "Do not describe the technocratic committee as established or accepted.",
+          "Do not infer that the disarmament process has started.",
+          "Keep Israel's official position distinct from AP's description of the stalled US-backed plan."
+        ],
+        "priority": "medium"
+      },
+      {
+        "existingSlug": "saudi-arabia-intercepts-houthi-missile-riyadh-november-29-2026",
+        "relatedExistingSlugs": [
+          "houthi-saudi-missile-yemen-strikes-regional-escalation-november-2026",
+          "saudi-houthi-missile-riyadh-regional-security"
+        ],
+        "topic": "Saudi-led coalition says it intercepted three Houthi cruise missiles and a UAV in the western region, then reported a separate military response against launch-support targets",
+        "reason": "The Saudi Press Agency published new official coalition statements dated Nov. 30. This is a separate western-region interception and response, not the Nov. 29 ballistic missile toward Riyadh; update existing Saudi-Houthi coverage rather than create a duplicate.",
+        "firstReportedAt": "2026-11-30",
+        "sourceUrls": [
+          "https://www.spa.gov.sa/en/N2739265",
+          "https://www.spa.gov.sa/en/N2739266",
+          "https://www.saudigazette.com.sa/article/666615/saudi-arabia/coalition-launches-military-response-to-houthi-attacks-on-civilians"
+        ],
+        "verificationStatus": "official_Saudi_Press_Agency_release_of_coalition_statements; operational_claims_not_independently_verified",
+        "verificationNotes": "The coalition spokesperson said air defenses intercepted and destroyed three cruise missiles and one UAV in the western region. A separate SPA release says coalition forces destroyed 19 targets supporting ballistic-missile and UAV launch operations and five targets linked to Houthi operational capabilities at Ras Isa Port. Attribute the interceptions and target-destruction claims to the coalition; no independent damage assessment was retrieved.",
+        "suggestedUpdate": "Add the Nov. 30 western-region interceptions and the separate coalition response, clearly distinguishing cruise missiles/UAVs from the Nov. 29 ballistic missile incident near Riyadh. Attribute target counts to the coalition and avoid presenting them as independently confirmed.",
+        "editorialGuardrails": [
+          "Do not merge the Nov. 30 western-region incident with the Nov. 29 Riyadh interception.",
+          "Attribute all interception and target-destruction claims to the coalition spokesperson.",
+          "Do not infer casualties, damage or the intended target beyond the official wording."
+        ],
+        "priority": "medium_high"
+      }
+    ],
+    "monitorOnly": [
+      {
+        "id": "jordan-hezbollah-aqaba-equestrian-case",
+        "topic": "Jordanian court case involving an alleged Hezbollah-linked equestrian-club cover operation in Aqaba",
+        "firstReportedAt": "2026-11-26",
+        "sourceUrls": [
+          "https://www.wireisrael.com/news/jordan-hezbollah-terror-plot-26",
+          "https://www.jpost.com/middle-east/article-916622"
+        ],
+        "status": "not_new_since_morning_scan",
+        "reason": "The Jerusalem Post published a new article at 16:43 Jerusalem time on Nov. 30, but the underlying Aqaba case and conviction were already reported on Nov. 26. The new article describes a sentence imposed last week; no new post-morning operational development was identified. Do not present this as a newly uncovered Nov. 30 plot."
+      },
+      {
+        "id": "black-friday-israel-card-spending-2026",
+        "topic": "Israeli Black Friday card spending exceeded NIS 1.649 billion, with online purchases near half of the total",
+        "firstReportedAt": "2026-11-29T15:37:00+02:00",
+        "sourceUrls": [
+          "https://www.israelnationalnews.com/news/437371",
+          "https://www.jpost.com/business-and-innovation/all-news/article-916619",
+          "https://israel.fm/economy/israelis-spent-more-than-nis-1-649b-black-friday/"
+        ],
+        "status": "pre_morning_data_recirculated_after_morning_scan",
+        "reason": "The underlying SHVA figures were already reported on Nov. 29, before the morning scan. The Jerusalem Post republished the same data at 16:50 on Nov. 30; this is not a new post-morning spending development."
+      },
+      {
+        "id": "hrw-white-phosphorus-claims-2026-11-30",
+        "topic": "Secondary reports on Nov. 30 repeat Human Rights Watch criticism of Israeli white-phosphorus use",
+        "firstReportedAt": "2026-09-09",
+        "sourceUrls": [
+          "https://www.hrw.org/news/2026/09/09/white-phosphorus-recent-use-inhumane-effects-require-new-law",
+          "https://www.hrw.org/news/2026/03/09/lebanon-israel-unlawfully-using-white-phosphorus"
+        ],
+        "status": "old_primary_reports_recirculated",
+        "reason": "The underlying HRW report and Lebanon news release date to Sept. 9 and Mar. 9, 2026. No new HRW primary report dated Nov. 30 was found; do not label the recycled coverage a new report."
+      },
+      {
+        "id": "terra-drone-japan-interceptor-delivery",
+        "topic": "Terra Drone completed delivery of its Terra B1 autonomous interceptor system to Japan's defense procurement agency",
+        "firstReportedAt": "2026-11-30T12:44:53+02:00",
+        "sourceUrls": [
+          "https://www.israeldefense.co.il/en/node/73412"
+        ],
+        "status": "not_israel_related",
+        "reason": "The article identifies Terra Drone as a Tokyo-based Japanese company and the system as manufactured in Japan for Japan's Ministry of Defense. The Israel Defense page is sponsored content; no Israeli company or Israeli procurement link was identified."
+      },
+      {
+        "id": "gaza-attacks-anadolu-2026-11-30",
+        "topic": "Anadolu reports one Palestinian killed and two injured in Israeli attacks across Gaza on Nov. 30",
+        "firstReportedAt": "2026-11-30",
+        "sourceUrls": [
+          "https://www.aa.com.tr/en/middle-east/palestinian-killed-2-injured-in-israeli-attacks-across-gaza/4142933",
+          "https://www.idf.il/en/mini-sites/israel-hamas-war-gaza/articles-israel-hamas-war-gaza/a-broken-record-on-repeat-major-ceasefire-violations/"
+        ],
+        "status": "monitor_pending_additional_confirmation",
+        "reason": "Anadolu attributes the reported death and injuries to medical and local sources. No matching Nov. 30 IDF statement or independent second-source confirmation of these specific incidents was found in this scan. Existing site coverage already addresses Gaza ceasefire incidents; do not create a new standalone article without stronger corroboration."
+      },
+      {
+        "id": "ukmto-november-hormuz-ship-attack-total",
+        "topic": "AP reports that UKMTO said 20 ships were attacked in the Strait of Hormuz during November",
+        "firstReportedAt": "2026-11-30T16:26:00+02:00",
+        "sourceUrls": [
+          "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3",
+          "https://www.ukmto.org/recent-incidents"
+        ],
+        "status": "monitor_due_to_source_count_discrepancy",
+        "reason": "The AP page versions retrieved in this scan differed: one reported 19 ships and a later search result reported 20. The UKMTO recent-incidents page did not expose a consolidated November total. Do not add a numeric total to the existing Hormuz article until the underlying UKMTO advisory or a consistent AP update is confirmed."
+      }
+    ],
+    "watchlistUpdates": [
+      {
+        "id": "cbs-services-exports-september-2026",
+        "statusAtEveningScan": "official_release_visible_in_CBS_press_release_index; pre_morning_release_not_a_new_candidate",
+        "sourceUrls": [
+          "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx",
+          "https://www.cbs.gov.il/en/Pages/Release-Calendar.aspx"
+        ],
+        "verifiedData": "CBS index lists Sept. 2026 seasonally adjusted services exports excluding start-ups up 5.4%, and high-tech services exports excluding start-ups up 7.2%.",
+        "note": "The release is dated Nov. 29, before the morning scan. The underlying values are now visible in the official CBS index, but this is not a new afternoon trend."
+      },
+      {
+        "id": "cbs-social-survey-population-tax-authority-2025",
+        "statusAtEveningScan": "official_release_visible_in_CBS_press_release_index; pre_morning_release_not_a_new_candidate",
+        "sourceUrls": [
+          "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx"
+        ],
+        "verifiedData": "CBS index says 38% of adults who sought service (about 2.4 million people) used Population and Immigration Authority services in the past year; 26% (about 1.6 million) used Tax Authority services in the past 12 months.",
+        "note": "Both extracts are dated Nov. 29, before the morning scan. They are verified watchlist completions, not new afternoon candidates."
+      },
+      {
+        "id": "cbs-credit-card-purchases-aug-oct-2026",
+        "statusAtEveningScan": "not_visible_in_official_press_release_index_at_17_12_jerusalem; release_calendar_still_lists_nov_30_13_00",
+        "sourceUrls": [
+          "https://www.cbs.gov.il/en/Pages/Release-Calendar.aspx",
+          "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx"
+        ],
+        "note": "The official calendar still lists the release for Nov. 30 at 13:00, but the current press-release index shows items through Nov. 29 and does not yet expose the credit-card release. A direct request to the CBS search page timed out. Do not infer a spending trend or publish figures until the actual release is accessible."
+      }
+    ],
+    "sectorCoverageNotes": {
+      "domesticAffairsAndPolitics": "The strongest fresh political/security signal is Trump's on-record position on renewed Iran strikes, which directly intersects with the Netanyahu-Eisenkot rotation talks. No new signed coalition agreement or confirmed government change was found after the morning scan.",
+      "securityAndDiplomacy": "Fresh updates include Hamas spokesperson remarks after Israel's Nov. 29 ISF pilot announcement and the Saudi-led coalition's Nov. 30 official report of Houthi missile/UAV interceptions and a separate response operation.",
+      "economy": "The clearest new primary-source disclosure is Ormat's $340 million Coso acquisition agreement. Black Friday card-spending figures were already public before the morning scan; the CBS credit-card release was not visible in the official index.",
+      "technologyBusiness": "Zoomd's Q3 results are a fresh issuer disclosure. The reported McDonald's Israel franchise signing is a current business lead but remains unsigned and unconfirmed by the parties.",
+      "society": "No new high-confidence nationwide social development passed the threshold. The reported Nov. 30 Gaza casualty incident remains monitor-only pending additional corroboration.",
+      "regionalEvents": "Saudi coalition statements add a new Nov. 30 Houthi-related regional security development. Jordan's Aqaba court case was already reported on Nov. 26 and was not promoted as new."
+    },
+    "publicTrendSignalAssessment": {
+      "checked": [
+        "Fresh Israeli newsroom coverage from Globes, The Jerusalem Post, Times of Israel, Israel Hayom and Israel National News",
+        "AP and Reuters regional reporting",
+        "Official Israeli MFA and IDF releases",
+        "Saudi Press Agency releases carrying the coalition spokesperson's statements",
+        "Official CBS press-release index and release calendar",
+        "Issuer disclosures from Ormat Technologies and Zoomd",
+        "Indexed public Bluesky-related searches"
+      ],
+      "result": "The clearest post-morning signals came from issuer disclosures, an on-record Trump interview, AP's Hamas-spokesperson report, and official Saudi coalition statements. Public newsroom prominence was used as a discovery signal; no reliable platform-level Bluesky trend counts, engagement velocity or Israel-topic surge data were available.",
+      "rule": "Social chatter and repeated headlines are discovery signals only, never confirmation of an event or claim."
+    },
+    "limitations": [
+      "Direct Bluesky trend metrics/API data were not accessible; no engagement or velocity figures are claimed.",
+      "The McDonald's franchise story is credible media reporting, but no official confirmation from McDonald's or the investor group was retrieved and the agreement was still unsigned at scan time.",
+      "AP's versions of the UKMTO November ship-attack total differed between 19 and 20; the accessible UKMTO page did not provide a matching consolidated total.",
+      "The specific Nov. 30 Gaza casualty reports were attributed by Anadolu to medical and local sources; no matching IDF statement or independent corroboration was found.",
+      "The CBS credit-card release remained on the official calendar but was not visible in the current press-release index at scan time; the direct CBS page request timed out.",
+      "The prior ten-article main-branch commit's Vercel production deployment attempt is in ERROR with lint_or_type_error; the live sitemap still contains 203 article URLs. This scan did not attempt to repair or deploy article content."
+    ],
+    "publishingStatus": "No articles were published. Only the dated trend-queue JSON was updated; no article data or article pages were modified.",
+    "queueConsumption": "All morning candidates, updates, watchlist records and prior exclusions are preserved unchanged. This second scan appends new records only."
+  }
 }
