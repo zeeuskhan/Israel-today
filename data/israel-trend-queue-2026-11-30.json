@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "runDate": "2026-11-30",
+  "timezone": "Asia/Jerusalem",
+  "scanType": "morning",
+  "scanTimestamp": "2026-11-30T08:54:37+02:00",
+  "scanWindowStart": "2026-11-29T15:21:54+02:00",
+  "site": "https://todayisrael.vercel.app/",
+  "repository": "zeeuskhan/Israel-today",
+  "branch": "main",
+  "publishing": "none",
+  "repositoryState": {
+    "mainHead": "c91df5b9b5606473715575ffeb6273988a5ab1a5",
+    "latestProductionDeployment": "dpl_GzUkWaBbr3X5sN3aryKxumHWwHzy",
+    "latestProductionDeploymentStatus": "READY",
+    "deploymentCommit": "c91df5b9b5606473715575ffeb6273988a5ab1a5",
+    "buildStatus": "READY; deployment events show successful build",
+    "productionHttpChecks": [
+      {
+        "url": "https://todayisrael.vercel.app/",
+        "status": 200,
+        "note": "Hebrew default and RTL confirmed"
+      },
+      {
+        "url": "https://todayisrael.vercel.app/sitemap.xml",
+        "status": 200,
+        "note": "203 article URLs"
+      },
+      {
+        "url": "https://todayisrael.vercel.app/news-sitemap.xml",
+        "status": 200
+      },
+      {
+        "url": "https://todayisrael.vercel.app/rss.xml",
+        "status": 200
+      },
+      {
+        "url": "https://todayisrael.vercel.app/category/politics",
+        "status": 200
+      },
+      {
+        "url": "https://todayisrael.vercel.app/articles/herzog-renews-mediation-offer-netanyahu-trial-november-29-2026",
+        "status": 200
+      }
+    ]
+  },
+  "priorRecordsPreserved": [
+    {
+      "path": "data/israel-trend-queue-2026-11-29.json",
+      "status": "preserved_unchanged",
+      "note": "The Nov. 29 afternoon queue remains intact; its two new candidates and update notes have not been marked consumed or deleted."
+    },
+    {
+      "path": "data/editorial-log-2026-11-29.json",
+      "status": "preserved_unchanged",
+      "articleCount": 10,
+      "note": "All ten logged article slugs were checked for duplication."
+    },
+    {
+      "path": "data/editorial-log-2026-11-29-extra.json",
+      "status": "preserved_unchanged",
+      "articleCount": 3,
+      "note": "All three supplemental article slugs were checked for duplication."
+    }
+  ],
+  "existingSiteCheck": {
+    "checkedAt": "2026-11-30T06:59:27Z",
+    "sitemapArticleCount": 203,
+    "homepageLeadSlug": "herzog-renews-mediation-offer-netanyahu-trial-november-29-2026",
+    "homepageLatestSlugs": [
+      "pakistan-deploys-troops-saudi-defense-houthi-threat-november-29-2026",
+      "madama-west-bank-fatal-raid-idf-officer-wounded-november-29-2026",
+      "netanyahu-eisenkot-rotation-talks-israel-government-november-29-2026",
+      "msf-gaza-clinic-strike-two-watchmen-disputed-claims-november-2026"
+    ],
+    "relatedExistingSlugs": [
+      "gaza-ceasefire-board-peace-collapse-warning",
+      "gaza-hamas-governance-disarmament-roadmap",
+      "gaza-technocratic-administration-transition",
+      "west-bank-mughayir-electricity-workers-attack-nine-arrests-november-2026",
+      "madama-west-bank-fatal-raid-idf-officer-wounded-november-29-2026",
+      "houthi-saudi-missile-yemen-strikes-regional-escalation-november-2026",
+      "saudi-houthi-missile-riyadh-regional-security",
+      "netanyahu-eisenkot-rotation-talks-israel-government-november-29-2026",
+      "herzog-renews-mediation-offer-netanyahu-trial-november-29-2026"
+    ],
+    "duplicateCheck": "All proposed new slugs were absent from the live sitemap. Related existing articles are flagged below for update-vs-new-story decisions."
+  },
+  "newCandidates": [
+    {
+      "id": "gaza-isf-pilot-deployment-2026-11-30",
+      "category": "security_diplomacy",
+      "geography": "Gaza Strip / Israel",
+      "headline": "Israel authorizes an initial pilot entry of the International Stabilization Force into Gaza",
+      "suggestedSlug": "israel-approves-initial-isf-pilot-gaza-november-2026",
+      "firstReportedAt": "2026-11-29T22:21:00+02:00",
+      "timestampNotes": [
+        "The Times of Israel live update is timestamped 22:21 on Nov. 29, Jerusalem time.",
+        "Reuters and AAP reported the cabinet decision on Nov. 29; the Israeli Foreign Ministry statement was posted that evening."
+      ],
+      "sourceUrls": [
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/after-weeks-of-us-pressure-israel-to-allow-international-force-into-gaza-to-disarm-hamas/",
+          "publisher": "The Times of Israel",
+          "role": "Reports the cabinet decision and Israeli official's stated pilot mission."
+        },
+        {
+          "url": "https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29/",
+          "publisher": "Reuters",
+          "role": "Independent wire report; distinguishes Israel's stated pilot mission from the broader UN mandate and notes missing deployment details."
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/29/israel-to-allow-pilot-of-international-stabilisation-force-in-gaza/",
+          "publisher": "The National",
+          "role": "Reproduces the Israeli Foreign Ministry statement posted by @IsraelMFA and the Board of Peace response."
+        },
+        {
+          "url": "https://palestine.un.org/en/305520-un-security-council-authorizes-temporary-international-force-gaza",
+          "publisher": "United Nations",
+          "role": "Primary UN summary of Security Council Resolution 2803 (2025) and the force's wider framework."
+        },
+        {
+          "url": "https://www.un.org/unispal/document/implementation-of-united-nations-security-council-resolution-2803-2025-report-of-the-board-of-peace-through-the-office-of-the-high-representative-for-gaza-s-2026-418/",
+          "publisher": "United Nations",
+          "role": "Primary Board of Peace report describing ISF planning, command and intended roles as of May 2026."
+        }
+      ],
+      "verificationStatus": "cabinet_decision_and_foreign_ministry_statement_confirmed; operational_details_incomplete",
+      "verificationNotes": "The cabinet decision and Israel's stated goal of disarming Hamas are corroborated by Reuters and the Foreign Ministry statement reproduced by The National. The formal statement did not give a deployment date, troop count or participating-country list. Reports of hundreds of Moroccan and Ugandan troops and a January deployment need separate confirmation before use. The UN Security Council resolution authorizes a broader role than the single mission emphasized in Israel's announcement.",
+      "suggestedArticleAngle": "Explain exactly what Israel approved, compare the Israeli-stated pilot mission with the broader responsibilities in Resolution 2803, and identify the unresolved questions: troop contributors, command, deployment timing, coordination with the Palestinian technocratic administration and police, and how demilitarization would be verified.",
+      "editorialGuardrails": [
+        "Do not say the force has already entered Gaza.",
+        "Do not publish troop numbers or a January start date without a primary confirmation.",
+        "Attribute Israel's claim that Hamas is the sole obstacle to progress; do not present it as an independently established finding.",
+        "Do not imply the UN mandate has been formally narrowed by Israel's statement."
+      ],
+      "relatedExistingSlugs": [
+        "gaza-ceasefire-board-peace-collapse-warning",
+        "gaza-hamas-governance-disarmament-roadmap",
+        "gaza-technocratic-administration-transition"
+      ],
+      "distinctness": "A new cabinet authorization and its specific pilot mission; avoid repeating the existing general explainers on the ceasefire roadmap and postwar governance.",
+      "priority": "high",
+      "trendSignal": "A fresh security-cabinet decision was carried by Israeli outlets and international wires, with a formal Foreign Ministry statement and an immediate response from the Board of Peace."
+    },
+    {
+      "id": "spain-election-israel-relations-2026-11-30",
+      "category": "diplomacy",
+      "geography": "Israel / Spain",
+      "headline": "Spain's election opens a possible path to renewed Israel ties, but a new government is not yet in place",
+      "suggestedSlug": "spain-election-israel-relations-saar-november-2026",
+      "firstReportedAt": "2026-11-30T00:14:00+02:00",
+      "timestampNotes": [
+        "The Times of Israel diplomatic update quoting Foreign Minister Gideon Sa'ar is timestamped 00:14 on Nov. 30, Jerusalem time.",
+        "Reuters and AP reported the Spanish election result on Nov. 29; AP's later report said 99.8% of votes had been counted."
+      ],
+      "sourceUrls": [
+        {
+          "url": "https://www.reuters.com/world/europe/spains-pm-sanchez-concedes-defeat-election-efe-reports-2026-11-29/",
+          "publisher": "Reuters",
+          "role": "Reports Pedro Sánchez's concession and the emerging parliamentary majority."
+        },
+        {
+          "url": "https://apnews.com/article/d441ffe5114eb065d18a2a90a4b3a19c",
+          "publisher": "Associated Press",
+          "role": "Later vote-count update; reports PP and Vox's combined majority with 99.8% counted."
+        },
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/saar-says-israel-spain-ties-can-be-restored-following-election-loss-of-left-wing-pm/",
+          "publisher": "The Times of Israel",
+          "role": "Quotes Sa'ar's statement that Israel and Spain could work to restore relations."
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+          "publisher": "The Guardian",
+          "role": "Independent context on the result, coalition arithmetic and pending government formation."
+        }
+      ],
+      "verificationStatus": "election_result_independently_reported; final_official_certification_not_retrieved; israeli_minister_statement_quoted_by_reputable_outlet",
+      "verificationNotes": "AP and Reuters agree that the conservative PP and far-right Vox bloc secured a parliamentary majority, but their early seat counts differ. Use AP's later count or avoid exact seat totals until the official Spanish results are confirmed. Sa'ar's statement is quoted by The Times of Israel; the exact original social-post URL was not retrieved. A change in parliamentary balance does not itself restore diplomatic ties or establish a new Spanish government.",
+      "suggestedArticleAngle": "Explain why the Spanish vote matters to Israel after years of diplomatic strain, what Sa'ar actually proposed, which diplomatic steps would be needed to restore ties, and why the outcome remains conditional on coalition and government formation.",
+      "editorialGuardrails": [
+        "Do not state that bilateral relations have already been restored.",
+        "Do not describe Feijóo as prime minister before a government is formed.",
+        "Avoid conflicting preliminary seat totals; use a verified final count or clearly label the count as provisional.",
+        "Separate Israeli political reactions from Spanish policy decisions."
+      ],
+      "priority": "high",
+      "trendSignal": "A national election result was followed within hours by a direct Israeli foreign-minister response; Reuters, AP and Israeli diplomatic reporting all carried the development."
+    },
+    {
+      "id": "unfccc-review-israel-climate-2026-11-30",
+      "category": "environment_government",
+      "geography": "Jerusalem / Israel",
+      "headline": "UN climate experts begin a four-day review of Israel's emissions and adaptation reporting",
+      "suggestedSlug": "un-climate-experts-review-israel-transparency-report-2026",
+      "firstReportedAt": "2026-11-29T11:41:00+02:00",
+      "timestampNotes": [
+        "The Times of Israel reported the delegation's arrival at 11:41 on Nov. 29, Jerusalem time.",
+        "The UN event record lists the in-country review from Nov. 29 through Dec. 3, 2026."
+      ],
+      "sourceUrls": [
+        {
+          "url": "https://indico.un.org/event/1025779/",
+          "publisher": "United Nations Indico",
+          "role": "Primary event record confirming the in-country technical review dates and location."
+        },
+        {
+          "url": "https://www.gov.il/BlobFolder/reports/btr-report/he/news_files_2025_btr-report-2025.pdf",
+          "publisher": "Israel Ministry of Environmental Protection",
+          "role": "Israel's primary Biennial Transparency Report under the Paris Agreement."
+        },
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/un-climate-delegation-in-israel-to-examine-progress-on-cutting-global-warming-emissions/",
+          "publisher": "The Times of Israel",
+          "role": "Reports the delegation's arrival, participating countries and expected preliminary findings."
+        },
+        {
+          "url": "https://www.gov.il/he/pages/cop_31",
+          "publisher": "Israel Ministry of Environmental Protection",
+          "role": "Official context on Israel's climate commitments and COP process."
+        }
+      ],
+      "verificationStatus": "review_dates_and_official_report_confirmed; ministry_arrival_statement_reported_by_media",
+      "verificationNotes": "The UN event record confirms a technical expert review in Jerusalem from Nov. 29 to Dec. 3. Israel's BTR is a primary government document. No final review findings were available at scan time; the Times of Israel said initial findings were expected Wednesday. Do not imply that the delegation has already judged Israel compliant or non-compliant.",
+      "suggestedArticleAngle": "Explain what a Paris Agreement technical expert review examines, what Israel disclosed in its first BTR, which emissions and adaptation policies are being assessed, and when any preliminary findings are expected.",
+      "editorialGuardrails": [
+        "Do not invent a pass/fail verdict.",
+        "Distinguish Israel's targets, projections and implemented measures.",
+        "Use the government report for emissions data rather than repeating figures from commentary."
+      ],
+      "priority": "medium",
+      "trendSignal": "A fresh in-country UN review began and was reported by an Israeli environment correspondent, with the UN schedule and Israel's official BTR available as primary documents."
+    },
+    {
+      "id": "israel-services-exports-september-2026",
+      "category": "economy_technology",
+      "geography": "Israel",
+      "headline": "Israel's services exports rose in September, led by stronger high-tech services",
+      "suggestedSlug": "israel-services-exports-high-tech-september-2026",
+      "firstReportedAt": "2026-11-29T13:00:00+02:00",
+      "timestampNotes": [
+        "The CBS release calendar lists the September services-export release for Nov. 29; the CBS says ordinary press releases are published at 13:00.",
+        "The official CBS search listing reports seasonally adjusted growth of 5.4% in total services exports excluding start-ups and 7.2% in high-tech services excluding start-ups."
+      ],
+      "sourceUrls": [
+        {
+          "url": "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx",
+          "publisher": "Israel Central Bureau of Statistics",
+          "role": "Official release listing with the September 2026 services-export figures."
+        },
+        {
+          "url": "https://www.cbs.gov.il/he/Pages/%D7%AA%D7%97%D7%96%D7%99%D7%AA-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.aspx",
+          "publisher": "Israel Central Bureau of Statistics",
+          "role": "Official publication calendar confirming the release date and normal publication time."
+        },
+        {
+          "url": "https://www.c14.co.il/article/1368554",
+          "publisher": "Channel 14",
+          "role": "Israeli coverage of the latest CBS figures; secondary source only."
+        }
+      ],
+      "verificationStatus": "official_cbs_summary_confirms_growth_rates; detailed_table_not_independently_retrieved",
+      "verificationNotes": "The CBS listing reports +5.4% in total services exports excluding start-ups and +7.2% in high-tech services excluding start-ups, seasonally adjusted, after +4% in total services exports in the prior month. Use the CBS methodology and tables for comparisons; do not conflate services exports with goods exports or startup-company sales.",
+      "suggestedArticleAngle": "Translate the new CBS data into a clear explanation of what is growing in Israel's services and high-tech exports, how the figures compare with the previous month, and what the exclusion of start-ups means for interpreting the headline.",
+      "editorialGuardrails": [
+        "Keep seasonally adjusted data separate from original data.",
+        "Do not add a dollar total unless it is verified in the CBS tables.",
+        "Do not treat one monthly increase as proof of a long-term trend."
+      ],
+      "priority": "medium",
+      "trendSignal": "A new official monthly dataset was released and quickly picked up by Israeli business coverage; the data itself, not social chatter, is the trend signal."
+    },
+    {
+      "id": "el-al-israel-argentina-direct-route-2026",
+      "category": "business_transport_diplomacy",
+      "geography": "Tel Aviv / Buenos Aires",
+      "headline": "El Al launches the first regular nonstop route between Israel and Argentina",
+      "suggestedSlug": "el-al-first-direct-tel-aviv-buenos-aires-flight-2026",
+      "firstReportedAt": "2026-11-29T23:56:00+02:00",
+      "timestampNotes": [
+        "The inaugural departure was scheduled for 23:55 on Nov. 29 and was reported as departed shortly before midnight Israel time.",
+        "Aviationline reported the aircraft's departure at approximately 00:15 on Nov. 30; the Jerusalem Post reported 23:56 on Nov. 29. Verify the precise departure time before publication."
+      ],
+      "sourceUrls": [
+        {
+          "url": "https://www.argentina.gob.ar/node/500454",
+          "publisher": "Government of Argentina / ANAC",
+          "role": "Primary confirmation that ANAC approved the nonstop route, two weekly frequencies and inaugural date."
+        },
+        {
+          "url": "https://eisra.cancilleria.gob.ar/en/flight-bringing-argentina-and-israel-closer-together",
+          "publisher": "Argentine Embassy in Israel",
+          "role": "Official embassy explanation of the route, aircraft, frequency and bilateral rationale."
+        },
+        {
+          "url": "https://www.jpost.com/business-and-innovation/article-916531",
+          "publisher": "The Jerusalem Post",
+          "role": "Reports the inaugural departure and joint Israeli foreign and transport ministers' statement."
+        },
+        {
+          "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/argentina/first-el-al-flight-to-buenos-aires-takes-off-from-tel-aviv_a6b0ca4bca63a795cadadb03e",
+          "publisher": "Aviacionline",
+          "role": "Aviation specialist report on departure, aircraft and schedule."
+        }
+      ],
+      "verificationStatus": "route_and_schedule_officially_confirmed; inaugural_departure_reported_by_multiple_outlets",
+      "verificationNotes": "ANAC and the Argentine Embassy confirm the regular nonstop route and two weekly frequencies. The inaugural flight was reported as departing around midnight between Nov. 29 and 30; sources differ slightly on the exact time. The route is a connectivity milestone, not proof that tourism or trade will immediately rise.",
+      "suggestedArticleAngle": "Explain the route's practical value for travel, tourism and community ties, the weekly schedule and aircraft, and the bilateral Open Skies framework that enabled it.",
+      "editorialGuardrails": [
+        "Verify the precise departure and arrival times before publishing.",
+        "Do not claim immediate increases in tourism or trade.",
+        "Use official sources for the route schedule and avoid invented ticket prices."
+      ],
+      "priority": "medium",
+      "trendSignal": "A long-awaited first direct route began operating, confirmed by Argentina's aviation authority and embassy and covered by Israeli and specialist aviation outlets."
+    },
+    {
+      "id": "ramle-daycare-safety-incident-2026",
+      "category": "society_local",
+      "geography": "Ramle, Israel",
+      "headline": "Five toddlers leave a Ramle daycare through an open emergency gate; city closes the facility",
+      "suggestedSlug": "ramle-daycare-five-toddlers-safety-incident-2026",
+      "firstReportedAt": "2026-11-30T02:37:00+02:00",
+      "timestampNotes": [
+        "The Times of Israel article is timestamped 02:37 on Nov. 30, Jerusalem time.",
+        "The reported incident itself occurred at about 11:00 on Nov. 29."
+      ],
+      "sourceUrls": [
+        {
+          "url": "https://www.timesofisrael.com/5-toddlers-wander-out-of-ramle-day-care-returned-by-passersby/amp/",
+          "publisher": "The Times of Israel",
+          "role": "Reports the incident and quotes the municipality's closure and safety-failure statement."
+        },
+        {
+          "url": "https://www.ynetnews.com/",
+          "publisher": "Ynet",
+          "role": "Israeli reporting on five children found outside the daycare and the city's closure order; locate the specific Hebrew report before publication."
+        },
+        {
+          "url": "https://www.n12.co.il/",
+          "publisher": "N12",
+          "role": "Israeli reporting with parent account and municipal response; locate the specific report before publication."
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/article-9165XX",
+          "publisher": "The Jerusalem Post",
+          "role": "Additional Israeli coverage; exact article URL must be retrieved before use."
+        }
+      ],
+      "verificationStatus": "incident_and_municipal_closure_reported_by_multiple_outlets; precise_age_and_cause_require_care",
+      "verificationNotes": "The municipality's statement, quoted by The Times of Israel, says five children left through an emergency gate that had been left open and that the facility would remain closed pending review. Reports differ on the children's precise ages. The claim that staff were on a cigarette break is attributed to Channel 13 and is not established by the municipal statement; do not state it as fact.",
+      "suggestedArticleAngle": "Focus on the confirmed safety failure, how the children were returned, the municipality's closure and review, and the safeguards required before reopening. Include parents' concerns only with attribution.",
+      "editorialGuardrails": [
+        "Do not state the cigarette-break allegation as fact.",
+        "Avoid a precise age if sources conflict; 'five toddlers' is sufficient.",
+        "Do not identify children or parents.",
+        "Make clear that no child was reported injured."
+      ],
+      "priority": "medium",
+      "trendSignal": "The incident moved across several Israeli newsrooms overnight and reached the Times of Israel's Nov. 30 homepage; this is a prominent local safety story, not evidence of a national childcare trend."
+    },
+    {
+      "id": "german-journalists-jericho-police-probe-2026",
+      "category": "society_security_press_freedom",
+      "geography": "Near Jericho, West Bank",
+      "headline": "Police investigate report that two German journalists were attacked and robbed near Jericho",
+      "suggestedSlug": "german-journalists-jericho-police-investigation-2026",
+      "firstReportedAt": "2026-11-29T22:53:00+02:00",
+      "timestampNotes": [
+        "The Times of Israel live update is timestamped 22:53 on Nov. 29, Jerusalem time."
+      ],
+      "sourceUrls": [
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/investigation-opened-as-two-journalists-said-attacked-robbed-near-jericho-police/",
+          "publisher": "The Times of Israel",
+          "role": "Reports the police statement confirming an investigation and testimony from the two journalists."
+        }
+      ],
+      "verificationStatus": "police_investigation_confirmed; attack_details_and_perpetrator_identity_not_independently_verified",
+      "verificationNotes": "Police confirmed opening an investigation and taking testimony. The alleged attack, equipment theft and attribution to Israeli settlers are reported as claims; no second independent report or direct police release was located in this scan.",
+      "suggestedArticleAngle": "A short, carefully attributed report on the police investigation, the journalists' safety and the status of the inquiry. Seek a second independent source or the journalists' employer before expanding beyond the police-confirmed facts.",
+      "editorialGuardrails": [
+        "Do not identify perpetrators as settlers unless investigators or independent evidence establish it.",
+        "Do not claim an arrest or confirmed motive.",
+        "Separate the police-confirmed investigation from the journalists' reported account."
+      ],
+      "priority": "medium_low",
+      "trendSignal": "A same-evening police investigation was reported in the Times of Israel liveblog; public trend metrics or independent corroboration were not found."
+    },
+    {
+      "id": "rabbi-dov-lando-home-intrusion-2026",
+      "category": "politics_society",
+      "geography": "Bnei Brak, Israel",
+      "headline": "Suspect in alleged intrusion at Rabbi Dov Lando's home is released under conditions after court hearing",
+      "suggestedSlug": "rabbi-dov-lando-home-intrusion-court-release-2026",
+      "firstReportedAt": "2026-11-29T09:30:00+02:00",
+      "timestampNotes": [
+        "Israel National News reported the detention at 09:30 on Nov. 29, Jerusalem time.",
+        "JFeed reported the court's conditional release at 12:42 on Nov. 29."
+      ],
+      "sourceUrls": [
+        {
+          "url": "https://www.israelnationalnews.com/news/437342",
+          "publisher": "Israel National News",
+          "role": "Reports the police detention and the police account of alleged trespass and threats."
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/crime-in-israel/article-916430",
+          "publisher": "The Jerusalem Post",
+          "role": "Reports the arrest and Netanyahu's public condemnation of violence."
+        },
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/club-wielding-netanyahu-supporter-breaks-into-home-of-senior-utj-rabbi-suspect-arrested/",
+          "publisher": "The Times of Israel",
+          "role": "Reports the incident and attributes the club and political statements to sources close to the rabbi."
+        },
+        {
+          "url": "https://www.jfeed.com/hareidim/rabbi-dov-landau-suspect-released",
+          "publisher": "JFeed",
+          "role": "Reports the court's conditional release and the suspect's denial; court document not retrieved."
+        }
+      ],
+      "verificationStatus": "police_detention_confirmed_by_multiple_outlets; court_release_reported; political_motive_disputed",
+      "verificationNotes": "Police said a Jerusalem resident in his 50s was detained on suspicion of trespass and threats. A court reportedly released him under restrictions and ordered a psychiatric evaluation. The suspect denied making threats and said he had come to deliver a letter. Claims that he was a Netanyahu supporter or that he intended political intimidation are not established facts.",
+      "suggestedArticleAngle": "Explain the police allegations, the court's release conditions and the suspect's denial, then place the incident in the context of coalition negotiations without asserting a proven partisan motive.",
+      "editorialGuardrails": [
+        "Use 'suspect' and 'alleged' throughout.",
+        "Do not label the suspect a Netanyahu supporter as fact.",
+        "Do not omit the court's release decision or the suspect's denial.",
+        "Do not imply that the incident was ordered by a political party."
+      ],
+      "priority": "low",
+      "trendSignal": "The incident was covered by several Israeli outlets and is linked in reporting to coalition tensions, but the court's release and disputed motive make it a lower-priority story."
+    },
+    {
+      "id": "cbs-public-service-use-survey-2025-2026",
+      "category": "society_public_services",
+      "geography": "Israel",
+      "headline": "CBS survey measures how Israelis use Population Authority and Tax Authority services",
+      "suggestedSlug": "israel-cbs-survey-population-tax-authority-services-2025",
+      "firstReportedAt": "2026-11-29T13:00:00+02:00",
+      "timestampNotes": [
+        "The CBS press-release listing dates both Social Survey 2025 extracts to Nov. 29, 2026.",
+        "The CBS publication calendar states ordinary press releases are normally published at 13:00."
+      ],
+      "sourceUrls": [
+        {
+          "url": "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx",
+          "publisher": "Israel Central Bureau of Statistics",
+          "role": "Official listing with the population and tax authority survey summaries."
+        },
+        {
+          "url": "https://www.cbs.gov.il/he/Pages/SubjectPressReleases.aspx",
+          "publisher": "Israel Central Bureau of Statistics",
+          "role": "Official subject index for the Social Survey 2025 releases."
+        }
+      ],
+      "verificationStatus": "official_cbs_summary_confirmed; full_questionnaire_and_tables_not_retrieved",
+      "verificationNotes": "The CBS summary says 38% of people aged 20+ (about 2.4 million) used Population and Immigration Authority services in the previous year; 26% (about 1.6 million) used Tax Authority services. Among employed respondents, the tax-service figure was 32%, including 26% of salaried workers and 63% of self-employed workers. Verify denominators and definitions in the full release before detailed comparisons.",
+      "suggestedArticleAngle": "A data-led explainer on which public services Israelis actually use, how usage differs between salaried and self-employed people, and what the survey can and cannot say about service quality.",
+      "editorialGuardrails": [
+        "Do not interpret usage rates as satisfaction rates.",
+        "Check the exact survey population and denominator in the full tables.",
+        "Do not infer digital-service adoption unless the survey explicitly measures it."
+      ],
+      "priority": "low",
+      "trendSignal": "A fresh official CBS dataset was published; this is a useful data story rather than a measured social-media trend."
+    }
+  ],
+  "updatesToExistingArticles": [
+    {
+      "existingSlug": "west-bank-mughayir-electricity-workers-attack-nine-arrests-november-2026",
+      "topic": "IDF Chief of Staff's response to settler violence and reported rise in nationalist crime",
+      "reason": "The IDF's official remarks and follow-up directives are new, but they are directly connected to the Mughayir incident already covered on the site. Prefer a substantive update to the existing article or a standalone policy analysis only if it adds a clearly distinct angle.",
+      "firstReportedAt": "2026-11-29T21:22:00+02:00",
+      "sourceUrls": [
+        "https://www.timesofisrael.com/idf-chief-settler-attacks-a-breakdown-in-state-governance-soldiers-involved-to-be-discharged/",
+        "https://www.jpost.com/israel-news/defense-news/article-916511",
+        "https://www.jns.org/news/israel-news/idf-chief-orders-suspension-of-soldiers-involved-in-nationalist-violence"
+      ],
+      "verificationStatus": "IDF remarks_and_directives_confirmed_in_official_wording_reproduced_by_multiple_outlets; statistics_attributed_to_security_establishment",
+      "verificationNotes": "The IDF said soldiers involved in nationalist crime should be immediately suspended from combat duties and have their weapons confiscated pending inquiry; prosecution and possible discharge depend on findings. The reported 42% rise compares an incomplete 2026 period with all of 2025, and the approximately 1,200 vs. 867 incident counts are not final. Do not describe discharge as automatic.",
+      "suggestedUpdate": "Add Zamir's official remarks, the immediate suspension/weapon-confiscation directive, the court's remand decisions for suspects in the Mughayir attack, and carefully caveated security-establishment figures. Do not repeat the incident narrative."
+    },
+    {
+      "existingSlug": "netanyahu-eisenkot-rotation-talks-israel-government-november-29-2026",
+      "topic": "Coalition talks ended without agreement; UTJ and Yashar remain apart",
+      "reason": "The site already has the opening-talks story. The new development is the end of the five-hour Yashar-UTJ meeting without an agreement and the parties' stated positions; update the existing coalition article rather than publish a near-duplicate.",
+      "firstReportedAt": "2026-11-29T23:15:00+02:00",
+      "sourceUrls": [
+        "https://www.timesofisrael.com/liveblog-november-29-2026/",
+        "https://apnews.com/article/ab7a16233495af365228392d626d5dfb"
+      ],
+      "verificationStatus": "meeting_end_and_no_agreement_reported_by_multiple_outlets; negotiations_remain_fluid",
+      "verificationNotes": "The Times of Israel liveblog says the Yashar-UTJ talks ended after five hours without agreement. Avoid claiming the coalition route is closed; talks with other parties and the Haredi parties' position may continue."
+    },
+    {
+      "existingSlug": "houthi-saudi-missile-yemen-strikes-regional-escalation-november-2026",
+      "topic": "New Houthi claims about attacks on Jeddah and Saudi gas facilities; Saudi response not confirmed",
+      "reason": "The site already has a Houthi-Saudi escalation article. This is a material update to that same regional event, not a separate new story.",
+      "firstReportedAt": "2026-11-29",
+      "sourceUrls": [
+        "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
+        "https://www.dawn.com/news/2047895/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation"
+      ],
+      "verificationStatus": "houthi_claim_reported_by_reuters; saudi_authorities_had_not_confirmed_the_claimed_attacks",
+      "verificationNotes": "Reuters reports Houthi claims of attacks on Jeddah port and two gas facilities, but says Saudi authorities had not confirmed them. The Saudi-led coalition's evacuation warning for Ras Isa is a separate reported action. Keep claims and confirmed events distinct."
+    }
+  ],
+  "alreadyCoveredOrMonitorOnly": [
+    {
+      "existingSlug": "herzog-renews-mediation-offer-netanyahu-trial-november-29-2026",
+      "reason": "The homepage lead already covers Herzog's invitation, the defense team's acceptance and the prosecution's willingness to talk after reviewing the judges' comments. No new separate story should be created unless a formal meeting, prosecutor decision or court ruling changes the position.",
+      "sourceUrls": [
+        "https://www.timesofisrael.com/herzog-invites-netanyahu-prosecution-for-talks-on-potential-deal-to-end-trial/",
+        "https://www.reuters.com/legal/government/israeli-judges-recommend-prosecutors-drop-one-bribery-case-against-netanyahu-2026-11-25/"
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "id": "cbs-credit-card-purchases-aug-oct-2026",
+      "topic": "CBS private-consumer credit-card purchases for August-October 2026",
+      "scheduledReleaseAt": "2026-11-30T13:00:00+02:00",
+      "statusAtScan": "not_yet_published",
+      "sourceUrls": [
+        "https://www.cbs.gov.il/he/Pages/%D7%AA%D7%97%D7%96%D7%99%D7%AA-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.aspx"
+      ],
+      "instruction": "Recheck after 13:00 Jerusalem time. Do not publish figures or infer consumer spending direction before the CBS release is live."
+    }
+  ],
+  "sectorCoverageNotes": {
+    "technologyBusiness": "No new, independently verified Israeli tech-company funding, product, acquisition or regulatory announcement with a Nov. 29-30 publication time passed the threshold in this scan. The CBS high-tech services-export figures are the strongest fresh technology-adjacent economic candidate. Older layoff and funding stories and the Nov. 29 defense-tech opinion piece were not promoted as breaking news.",
+    "securityAndDiplomacy": "Strongest fresh items are the Gaza ISF pilot decision and Spain's election-related diplomatic opening.",
+    "society": "Fresh local safety and press-freedom stories are qualified only with careful attribution; they are not evidence of a nationwide trend."
+  },
+  "publicTrendSignalAssessment": {
+    "checked": [
+      "Current Times of Israel live updates and homepage",
+      "Reuters, AP, AFP-syndicated and other reputable international reporting",
+      "Israeli outlets including Ynet, N12, Jerusalem Post, Globes and Channel 14",
+      "Official Israeli government, IDF, CBS, UN and Argentine government sources",
+      "Indexed public Bluesky-related search results"
+    ],
+    "result": "Newsroom prominence and fresh official releases provide the clearest current signals. No reliable platform-level Bluesky trend count or same-day Israel-topic surge was available in the accessible public results. The only indexed Bluesky trend-feed reference found was dated Nov. 28 and was not treated as evidence of a Nov. 30 trend.",
+    "rule": "Trend signals are used only for discovery and prioritization, never as proof of a factual claim."
+  },
+  "limitations": [
+    "Direct Bluesky trend metrics/API data were not accessible in this scan; no engagement or velocity figures are claimed.",
+    "Some official statements are quoted by reputable outlets rather than linked as standalone government press releases; those items are marked accordingly.",
+    "The Israeli Police investigation into the reported attack on German journalists is confirmed, but details and perpetrator identity remain unverified.",
+    "The Ramle daycare story contains an unverified allegation about staff conduct; it is explicitly excluded from the factual headline and suggested angle.",
+    "Spanish election seat totals differed between early Reuters and later AP updates; final official certification was not retrieved.",
+    "No qualifying same-day standalone Israeli tech-company announcement was found."
+  ],
+  "publishingStatus": "no_articles_published; no_article_data_or_site_pages_modified; only_this_research_queue_file_is_to_be_committed",
+  "queueConsumption": "none; preserve all prior queue files and entries until the evening publishing run explicitly consumes them"
+}
