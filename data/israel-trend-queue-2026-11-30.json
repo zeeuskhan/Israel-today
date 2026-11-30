@@ -848,5 +848,78 @@
     ],
     "publishingStatus": "No articles were published. Only the dated trend-queue JSON was updated; no article data or article pages were modified.",
     "queueConsumption": "All morning candidates, updates, watchlist records and prior exclusions are preserved unchanged. This second scan appends new records only."
+  },
+  "lateEveningPublishingUpdate": {
+    "scanTimestamp": "2026-11-30T23:26:00+02:00",
+    "note": "Appended after the afternoon/evening scan. All earlier morning and evening records remain unchanged. Four original Hebrew articles were added to app/articles.ts; no pre-existing article was duplicated.",
+    "publishedCommit": "814246035844907b125fbcea3c0b74b61c7baf8c",
+    "publishedArticles": [
+      {
+        "id": "nvidia-israel-ai-factories-200000-gpus-2030",
+        "firstReportedAt": "2026-11-30",
+        "publishedAt": "2026-11-30T21:05:00+02:00",
+        "sourceUrls": [
+          "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+          "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
+        ],
+        "verificationStatus": "company_primary_announcement_and_Reuters_corrobation",
+        "suggestedArticleAngle": "Explain the phased 200,000+ GPU AI infrastructure buildout, named partners, expected 2030 horizon, and constraints such as power, cooling and access.",
+        "priority": "high",
+        "status": "published_hebrew_article"
+      },
+      {
+        "id": "iran-threatens-us-ai-data-centers-middle-east-israel-2026",
+        "firstReportedAt": "2026-11-30",
+        "publishedAt": "2026-11-30T21:20:00+02:00",
+        "sourceUrls": [
+          "https://www.aa.com.tr/en/middle-east/iran-threatens-to-target-us-data-centers-in-middle-east-if-war-resumes/4142658",
+          "https://www.timesofisrael.com/liveblog_entry/iran-threatens-to-target-us-data-centers-across-the-middle-east-if-attacked/",
+          "https://www.iranintl.com/en/202611302939"
+        ],
+        "verificationStatus": "statement_attributed_to_Iranian_security_official_in_CNN_interview_and_multiple_reports; no_attack_reported",
+        "suggestedArticleAngle": "Attribute conditional threat to Mohsen Rezaei; explain strategic importance of data centres without claiming an attack or verified operational plan.",
+        "priority": "high",
+        "status": "published_hebrew_article"
+      },
+      {
+        "id": "ai-risk-one-million-israeli-jobs-labor-ministry-report-2026",
+        "firstReportedAt": "2026-11-29",
+        "publishedAt": "2026-11-30T21:35:00+02:00",
+        "sourceUrls": [
+          "https://www.timesofisrael.com/ai-puts-one-million-israeli-jobs-at-risk-led-by-high-tech-ministry-report-finds/"
+        ],
+        "verificationStatus": "report_findings_reported_by_Times_of_Israel; distinguish_exposure_from_actual_job_losses",
+        "suggestedArticleAngle": "Explain exposure estimates, 290,000 high-tech roles, sectors affected and retraining recommendations; do not claim one million confirmed layoffs.",
+        "priority": "medium_high",
+        "status": "published_hebrew_article"
+      },
+      {
+        "id": "bennett-uae-consultations-israel-coalition-talks-2026",
+        "firstReportedAt": "2026-11-29",
+        "publishedAt": "2026-11-30T21:50:00+02:00",
+        "sourceUrls": [
+          "https://www.timesofisrael.com/bennett-flew-to-uae-to-consult-with-emirati-leadership-on-potential-unity-government-sources/"
+        ],
+        "verificationStatus": "Times_of_Israel_report_based_on_three_anonymous_sources; Bennett_office_did_not_confirm_meeting",
+        "suggestedArticleAngle": "Report the alleged UAE consultations with explicit attribution, include Bennett office response, and explain coalition context without claiming UAE official endorsement.",
+        "priority": "medium",
+        "status": "published_hebrew_article"
+      }
+    ],
+    "duplicateCheck": "All four slugs were checked against the main-branch articles file before insertion. They were absent; four unique records appended. Existing site coverage on NVIDIA's earlier networking business, general AI policy, and previous UAE-Israel relations was not reused as a duplicate.",
+    "productionDeployment": {
+      "id": "dpl_HpTAAr8F4TNDJ3noxQq77uKJTBKw",
+      "commit": "814246035844907b125fbcea3c0b74b61c7baf8c",
+      "status": "READY",
+      "buildErrors": 0,
+      "staticPagesGenerated": 243,
+      "alias": "https://todayisrael.vercel.app/"
+    },
+    "limitations": [
+      "No reliable Bluesky engagement-velocity or platform trend-count data was available; discovery used current newsroom prominence and primary announcements.",
+      "The Iran item is a conditional threat attributed to an Iranian official, not evidence of an attack or verified target list.",
+      "The labor-market estimate measures exposure to AI-driven change, not one million confirmed job losses.",
+      "The Bennett-UAE report relies on anonymous sources; Bennett's office did not confirm the meeting or internal political discussions."
+    ]
   }
 }
