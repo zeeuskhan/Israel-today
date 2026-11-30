@@ -10,7 +10,6 @@
   "branch": "main",
   "publishing": "none",
   "repositoryState": {
-    "mainHead": "c91df5b9b5606473715575ffeb6273988a5ab1a5",
     "latestProductionDeployment": "dpl_GzUkWaBbr3X5sN3aryKxumHWwHzy",
     "latestProductionDeploymentStatus": "READY",
     "deploymentCommit": "c91df5b9b5606473715575ffeb6273988a5ab1a5",
@@ -42,7 +41,8 @@
         "url": "https://todayisrael.vercel.app/articles/herzog-renews-mediation-offer-netanyahu-trial-november-29-2026",
         "status": 200
       }
-    ]
+    ],
+    "mainHeadBeforeQueueCommit": "c91df5b9b5606473715575ffeb6273988a5ab1a5"
   },
   "priorRecordsPreserved": [
     {
@@ -253,11 +253,6 @@
           "url": "https://www.cbs.gov.il/he/Pages/%D7%AA%D7%97%D7%96%D7%99%D7%AA-%D7%A4%D7%A8%D7%A1%D7%95%D7%9D.aspx",
           "publisher": "Israel Central Bureau of Statistics",
           "role": "Official publication calendar confirming the release date and normal publication time."
-        },
-        {
-          "url": "https://www.c14.co.il/article/1368554",
-          "publisher": "Channel 14",
-          "role": "Israeli coverage of the latest CBS figures; secondary source only."
         }
       ],
       "verificationStatus": "official_cbs_summary_confirms_growth_rates; detailed_table_not_independently_retrieved",
@@ -321,35 +316,35 @@
       "geography": "Ramle, Israel",
       "headline": "Five toddlers leave a Ramle daycare through an open emergency gate; city closes the facility",
       "suggestedSlug": "ramle-daycare-five-toddlers-safety-incident-2026",
-      "firstReportedAt": "2026-11-30T02:37:00+02:00",
+      "firstReportedAt": "2026-11-29T11:03:00+02:00",
       "timestampNotes": [
-        "The Times of Israel article is timestamped 02:37 on Nov. 30, Jerusalem time.",
-        "The reported incident itself occurred at about 11:00 on Nov. 29."
+        "Ynet's first report is timestamped 11:03 on Nov. 29, Jerusalem time; N12 published at 11:40.",
+        "The Times of Israel published a later follow-up at 02:37 on Nov. 30."
       ],
       "sourceUrls": [
         {
+          "url": "https://www.ynet.co.il/news/article/rkhcskkkxe",
+          "publisher": "Ynet",
+          "role": "Early Israeli report on five children leaving through the emergency gate and being found by passersby."
+        },
+        {
+          "url": "https://www.mako.co.il/news-israel/2026_q3/Article-b3db868241722a1027.htm",
+          "publisher": "N12",
+          "role": "Israeli report quoting the municipality's safety-failure statement and closure order."
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/article-916464",
+          "publisher": "The Jerusalem Post",
+          "role": "Independent Israeli coverage quoting the municipality's commitment not to reopen before safety conditions are met."
+        },
+        {
           "url": "https://www.timesofisrael.com/5-toddlers-wander-out-of-ramle-day-care-returned-by-passersby/amp/",
           "publisher": "The Times of Israel",
-          "role": "Reports the incident and quotes the municipality's closure and safety-failure statement."
-        },
-        {
-          "url": "https://www.ynetnews.com/",
-          "publisher": "Ynet",
-          "role": "Israeli reporting on five children found outside the daycare and the city's closure order; locate the specific Hebrew report before publication."
-        },
-        {
-          "url": "https://www.n12.co.il/",
-          "publisher": "N12",
-          "role": "Israeli reporting with parent account and municipal response; locate the specific report before publication."
-        },
-        {
-          "url": "https://www.jpost.com/israel-news/article-9165XX",
-          "publisher": "The Jerusalem Post",
-          "role": "Additional Israeli coverage; exact article URL must be retrieved before use."
+          "role": "Later follow-up with municipal statement and parent account."
         }
       ],
       "verificationStatus": "incident_and_municipal_closure_reported_by_multiple_outlets; precise_age_and_cause_require_care",
-      "verificationNotes": "The municipality's statement, quoted by The Times of Israel, says five children left through an emergency gate that had been left open and that the facility would remain closed pending review. Reports differ on the children's precise ages. The claim that staff were on a cigarette break is attributed to Channel 13 and is not established by the municipal statement; do not state it as fact.",
+      "verificationNotes": "The municipality's statement, quoted by Ynet, N12, The Jerusalem Post and The Times of Israel, says five children left through an emergency gate that had been left open and that the facility would remain closed pending review. Reports differ on the children's precise ages. The claim that staff were on a cigarette break is attributed to Channel 13 and is not established by the municipal statement; do not state it as fact.",
       "suggestedArticleAngle": "Focus on the confirmed safety failure, how the children were returned, the municipality's closure and review, and the safeguards required before reopening. Include parents' concerns only with attribution.",
       "editorialGuardrails": [
         "Do not state the cigarette-break allegation as fact.",
