@@ -217,7 +217,7 @@
         }
       ],
       "verificationStatus": "review_dates_and_official_report_confirmed; ministry_arrival_statement_reported_by_media",
-      "verificationNotes": "The UN event record confirms a technical expert review in Jerusalem from Nov. 29 to Dec. 3. Israel's BTR is a primary government document. No final review findings were available at scan time; the Times of Israel said initial findings were expected Wednesday. Do not imply that the delegation has already judged Israel compliant or non-compliant.",
+      "verificationNotes": "The UN event record confirms a technical expert review in Jerusalem from Nov. 29 to Dec. 3. Israel's BTR is a primary government document. No final review findings were available at scan time; the Times of Israel said initial findings were expected Wednesday. Do not imply that the delegation has already judged Israel compliant or non-compliant. The linked government BTR PDF returned HTTP 403 to automated retrieval in this scan, so its tables were not inspected; the UN event page remains the primary confirmation of the review dates. The evening writer should open an accessible official copy before quoting emissions figures.",
       "suggestedArticleAngle": "Explain what a Paris Agreement technical expert review examines, what Israel disclosed in its first BTR, which emissions and adaptation policies are being assessed, and when any preliminary findings are expected.",
       "editorialGuardrails": [
         "Do not invent a pass/fail verdict.",
@@ -240,9 +240,9 @@
       ],
       "sourceUrls": [
         {
-          "url": "https://www.argentina.gob.ar/node/500454",
+          "url": "https://www.argentina.gob.ar/noticias/se-confirma-el-primer-vuelo-directo-entre-argentina-e-israel",
           "publisher": "Government of Argentina / ANAC",
-          "role": "Primary confirmation that ANAC approved the nonstop route, two weekly frequencies and inaugural date."
+          "role": "Primary confirmation of the nonstop route, two weekly frequencies and planned inaugural date."
         },
         {
           "url": "https://eisra.cancilleria.gob.ar/en/flight-bringing-argentina-and-israel-closer-together",
@@ -500,7 +500,6 @@
     "No qualifying same-day standalone Israeli tech-company announcement was found.",
     "The CBS calendar confirms three Nov. 29 releases, but the underlying services-export and Social Survey tables were not retrieved; any secondary percentages or growth rates remain unverified and are excluded from qualified candidates."
   ],
-  "publishingStatus": "no_articles_published; no_article_data_or_site_pages_modified; only_this_research_queue_file_is_to_be_committed",
-  "queueConsumption": "none; preserve all prior queue files and entries until the evening publishing run explicitly consumes them",
-  "limits": []
+  "publishingStatus": "no_articles_published; no_article_data_or_site_pages_modified; only_the_research_queue_file_was_committed",
+  "queueConsumption": "none; preserve all prior queue files and entries until the evening publishing run explicitly consumes them"
 }
