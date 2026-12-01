@@ -42,7 +42,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "NewsArticle",
+    "@type": article.contentType === "news" || !article.contentType ? "NewsArticle" : "Article",
     headline: article.title,
     description: article.description,
     datePublished: article.publishedAt,
@@ -99,7 +99,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <nav className="nav" aria-label="ניווט ראשי"><Link href="/">{isEnglish ? "Home" : "ראשי"}</Link><Link href="/#latest">{isEnglish ? "All articles" : "כל הכתבות"}</Link><Link href="/search">{isEnglish ? "Search" : "חיפוש"}</Link><a className="language-toggle" href={`https://translate.google.com/translate?sl=iw&tl=en&u=${encodeURIComponent(`${baseUrl}/articles/${article.slug}`)}`} hrefLang="en">English (automatic translation)</a></nav>
       </div></header>
       <main className="container">
-        <article className="article" itemScope itemType="https://schema.org/NewsArticle">
+        <article className="article" itemScope itemType={article.contentType === "news" || !article.contentType ? "https://schema.org/NewsArticle" : "https://schema.org/Article"}>
           <nav className="breadcrumbs" aria-label={isEnglish ? "Breadcrumbs" : "פירורי לחם"}><Link href="/">{isEnglish ? "Home" : "ראשי"}</Link>　/　<Link href={categoryPath(article.category)}>{article.category}</Link></nav>
           <div className="article-category">{article.category}</div>
           <h1 itemProp="headline">{article.title}</h1>
