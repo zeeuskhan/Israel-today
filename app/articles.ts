@@ -9948,7 +9948,7 @@ sourceNote: "הטענה על הביקור והשיחות מבוססת על של�
   "sources": [
     {
       "label": "Associated Press — Netanyahu backed off from striking Iran this week after failing to get US support",
-      "url": "https://apnews.com/article/israel-iran-us-netanyahu-trump-strike-war-28df857a8d51388d7fc00c06fbdd1bd7"
+      "url": "https://apnews.com/article/28df857a8d51388d7fc00c06fbdd1bd7"
     }
   ],
   "sourceNote": "הדיווח מבוסס על AP ועל מקורות אזוריים אנונימיים שצוטטו בה. לשכת ראש הממשלה והבית הלבן לא מסרו תגובה בעת פרסום הידיעה; אין להציג את המהלך כתקיפה שאושרה או בוצעה."
@@ -10668,11 +10668,11 @@ sourceNote: "הטענה על הביקור והשיחות מבוססת על של�
   "sources": [
     {
       "label": "רשות המסים — Small Business Owner",
-      "url": "https://www.gov.il/en/departments/topics/income-tax-small-business-owner-24"
+      "url": "https://www.gov.il/he/departments/topics/income-tax-small-business-owner-24/govil-landing-page"
     },
     {
       "label": "רשות המסים — VAT amounts and rates, 2026",
-      "url": "https://www.gov.il/en/pages/vat-rate-amount-new"
+      "url": "https://www.gov.il/he/pages/faq-small-business-owner"
     },
     {
       "label": "רשות המסים — Application to open an exempt dealer file online",
@@ -10724,7 +10724,7 @@ sourceNote: "הטענה על הביקור והשיחות מבוססת על של�
   "sources": [
     {
       "label": "רשות המסים — VAT amounts and rates",
-      "url": "https://www.gov.il/en/pages/vat-rate-amount-new"
+      "url": "https://www.gov.il/he/pages/faq-small-business-owner"
     },
     {
       "label": "רשות המסים — Register as an Exempt Dealer online",
@@ -10828,7 +10828,7 @@ sourceNote: "הטענה על הביקור והשיחות מבוססת על של�
   "sources": [
     {
       "label": "רשות המסים — Small Business Owner",
-      "url": "https://www.gov.il/en/departments/topics/income-tax-small-business-owner-24"
+      "url": "https://www.gov.il/he/departments/topics/income-tax-small-business-owner-24/govil-landing-page"
     },
     {
       "label": "ביטוח לאומי — Self-Employed Person",
@@ -10880,7 +10880,7 @@ sourceNote: "הטענה על הביקור והשיחות מבוססת על של�
   "sources": [
     {
       "label": "רשות המסים — Income Tax and small business owner guidance",
-      "url": "https://www.gov.il/en/departments/topics/income-tax-small-business-owner-24"
+      "url": "https://www.gov.il/he/departments/topics/income-tax-small-business-owner-24/govil-landing-page"
     },
     {
       "label": "רשות המסים — Register as an Exempt Dealer online",
