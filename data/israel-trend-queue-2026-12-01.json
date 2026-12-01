@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "runDate": "2026-12-01",
+  "timezone": "Asia/Jerusalem",
+  "scanType": "second_daily_afternoon_scan",
+  "scanTimestamp": "2026-12-01T15:22:42+02:00",
+  "scanWindowStart": null,
+  "scanWindowEnd": "2026-12-01T15:22:42+02:00",
+  "comparisonBasis": {
+    "todayMorningQueueStatus": "not_found_on_main",
+    "expectedPath": "data/israel-trend-queue-2026-12-01.json",
+    "note": "No Dec. 1 dated queue existed on main when this scan began. The Dec. 1 morning entries therefore could not be copied or directly deduplicated. The last recorded morning scan in the prior dated queue ran at 08:54:37 Asia/Jerusalem on Nov. 30; that time is used only as a provisional comparison cutoff, not asserted as today's actual morning scan time.",
+    "provisionalCutoff": "2026-12-01T08:54:37+02:00"
+  },
+  "site": "https://todayisrael.vercel.app/",
+  "repository": "zeeuskhan/Israel-today",
+  "branch": "main",
+  "publishing": {
+    "articlesPublished": 0,
+    "socialPostsPublished": 0,
+    "siteContentChanged": false,
+    "onlyDurableQueueWritten": true
+  },
+  "repositoryState": {
+    "checkedAt": "2026-12-01T15:22:42+02:00",
+    "priorDatedQueueFound": "data/israel-trend-queue-2026-11-30.json",
+    "priorDatedQueueLeftUnchanged": true,
+    "currentDatedQueueExistedBeforeScan": false,
+    "currentDatedQueueCreatedByThisScan": true
+  },
+  "priorRecordsPreserved": {
+    "preservedFile": "data/israel-trend-queue-2026-11-30.json",
+    "preservedWithoutModification": true,
+    "note": "The Nov. 30 queue, including its morning entries and evening-scan additions, was read for deduplication and left unchanged. No Dec. 1 morning queue was present on main to preserve."
+  },
+  "existingSiteCheck": {
+    "checkedAt": "2026-12-01T15:22:42+02:00",
+    "sitemapUrl": "https://todayisrael.vercel.app/sitemap.xml",
+    "sitemapUrlCount": 231,
+    "homepageUrl": "https://todayisrael.vercel.app/",
+    "exactNewStoryDuplicatesFound": [],
+    "relatedExistingSlugs": {
+      "westBankChurchAttacks": [
+        "police-investigate-mosque-arson-kafr-dahi",
+        "west-bank-mughayir-electricity-workers-attack-nine-arrests-november-2026",
+        "israel-police-shin-bet-arrest-eight-hilltop-news-incitement-2026"
+      ],
+      "lebanonAssessment": [
+        "unifil-lebanon-mandate-december-2026-israel-security",
+        "unifil-lebanon-mandate-december-2026-security-council",
+        "unifil-future-south-lebanon-mandate-extension-debate-2026"
+      ],
+      "coalition": [
+        "netanyahu-eisenkot-unity-talks-no-deal-december-2026",
+        "eisenkot-democrats-coalition-agreement-november-2026",
+        "liberman-yisrael-beytenu-coalition-agreement"
+      ],
+      "yellowLine": [
+        "idf-operation-gaza-yellow-line-nov-2026",
+        "israel-international-stabilization-force-gaza-pilot-december-2026"
+      ],
+      "judicialLegislation": [
+        "knesset-advances-repeal-judicial-overhaul-media-laws-nov-2026"
+      ]
+    },
+    "homepageAlreadyCovers": [
+      "Netanyahu-Eisenkot unity talks ending without agreement",
+      "Israel's reported decision on an initial International Stabilization Force pilot in Gaza",
+      "NVIDIA's Israeli AI infrastructure plan",
+      "Iran-related threats to US data centers",
+      "AI exposure in the Israeli labor market",
+      "Israeli HiSKY satellite technology reporting",
+      "December 2026 gasoline-price change"
+    ],
+    "deduplicationNotes": "The live sitemap and the relevant existing article pages were checked. The current coalition story is an update to the existing no-deal article, not a duplicate standalone article. The Lebanon report and the expanded three-site church attacks have no exact matching article slug."
+  },
+  "newCandidates": [
+    {
+      "id": "west-bank-three-christian-sites-attacked-2026-12-01",
+      "category": "society_security",
+      "geography": "Taybeh, Aboud and Faran Monastery area, West Bank",
+      "headline": "Attacks on three Christian religious sites in the West Bank prompt Israeli condemnation and restoration commitments",
+      "suggestedSlug": "west-bank-settlers-attacks-three-christian-sites-december-1-2026",
+      "firstReportedAt": "2026-12-01T03:43:00+02:00",
+      "materiallyChangedAt": "2026-12-01T09:02:00+02:00",
+      "timestampNotes": [
+        "JNS reproduced an IDF statement at 03:43 Jerusalem time describing searches and an investigation after reports of attempted arson and graffiti in Taybeh and Aboud.",
+        "The Times of Israel liveblog had a three-site update at 08:54 Jerusalem time.",
+        "Reuters published its expanded report at 07:02 UTC (09:02 Jerusalem time), adding the attempted arson at the fourth-century Faran Monastery, the absence of arrests, a COGAT repair response and a NIS 1 million restoration commitment for the Taybeh church.",
+        "The original overnight incident predates the provisional comparison cutoff; this is retained only because the scope and official response materially expanded in the later reporting. Today's morning queue was not available for direct deduplication."
+      ],
+      "sourceTimestamps": [
+        {
+          "source": "IDF statement reproduced by JNS",
+          "publishedAt": "2026-12-01T03:43:00+02:00",
+          "url": "https://www.jns.org/live/breaking-news"
+        },
+        {
+          "source": "The Times of Israel liveblog",
+          "publishedAt": "2026-12-01T08:54:00+02:00",
+          "url": "https://www.timesofisrael.com/liveblog-december-1-2026/"
+        },
+        {
+          "source": "Reuters",
+          "publishedAt": "2026-12-01T07:02:00Z",
+          "localTime": "2026-12-01T09:02:00+02:00",
+          "url": "https://www.reuters.com/world/middle-east/israeli-settlers-set-fire-church-palestinian-christian-village-2026-12-01/"
+        },
+        {
+          "source": "Latin Patriarchate of Jerusalem",
+          "publishedAt": "2026-12-01",
+          "localTime": "time not stated",
+          "url": "https://www.lpj.org/en/news/initial-statement-on-the-attacks-in-aboud-and-taybeh"
+        },
+        {
+          "source": "Associated Press",
+          "publishedAt": "2026-12-01",
+          "localTime": "time not stated",
+          "url": "https://apnews.com/article/cc674d27b102be4d9707105a774afc06"
+        }
+      ],
+      "sourceUrls": [
+        {
+          "url": "https://www.lpj.org/en/news/initial-statement-on-the-attacks-in-aboud-and-taybeh",
+          "publisher": "Latin Patriarchate of Jerusalem",
+          "role": "Primary church authority statement describing the attacks on the Taybeh and Aboud churches and the damage assessment."
+        },
+        {
+          "url": "https://www.reuters.com/world/middle-east/israeli-settlers-set-fire-church-palestinian-christian-village-2026-12-01/",
+          "publisher": "Reuters",
+          "role": "Independent report confirming the expanded three-site scope, Israeli official responses, restoration pledge and that no arrests had been made at publication."
+        },
+        {
+          "url": "https://apnews.com/article/cc674d27b102be4d9707105a774afc06",
+          "publisher": "Associated Press",
+          "role": "Independent reporting on the Taybeh and Aboud church attacks and the Latin Patriarchate's attribution."
+        },
+        {
+          "url": "https://www.jns.org/live/breaking-news",
+          "publisher": "JNS",
+          "role": "Reproduces the IDF statement about the investigation, searches and suspects having fled before soldiers arrived."
+        },
+        {
+          "url": "https://www.timesofisrael.com/liveblog-december-1-2026/",
+          "publisher": "The Times of Israel",
+          "role": "Israeli live coverage of the third site and public responses from Israeli officials and local leaders."
+        }
+      ],
+      "verificationStatus": "church_authority_statement_and_IDF_investigation_statement_verified; expanded_three_site_scope_and_state_response_independently_reported_by_Reuters_and_AP; no_arrests_confirmed_as_of_Reuters_publication",
+      "verificationNotes": "The Latin Patriarchate says settlers attacked the churches in Taybeh and Aboud. The IDF statement confirms an investigation and searches, but does not itself identify suspects as settlers. Reuters reports a third attempted arson at the Faran Monastery, a NIS 1 million restoration commitment and repair work by COGAT. Do not present any suspect identity or arrest as confirmed.",
+      "suggestedArticleAngle": "Report the expanded attacks on three Christian religious sites, distinguish the damage at each location, explain the IDF investigation and COGAT repair response, and assess the significance of the attacks during Advent without turning attribution or motive into an unverified conclusion.",
+      "editorialGuardrails": [
+        "Attribute the identification of the attackers as settlers to the Latin Patriarchate, church officials and the reporting sources; the IDF statement confirms an investigation but not suspect identities.",
+        "Distinguish the Taybeh church fire, the attempted arson and vehicle fire in Aboud, and the attempted arson at the Faran Monastery.",
+        "Do not say anyone has been arrested; Reuters reported no arrests at publication.",
+        "Do not use social-media video or graffiti alone as proof of who carried out the attacks.",
+        "Include the Israeli condemnation and restoration response, not only the accusations."
+      ],
+      "relatedExistingSlugs": [
+        "police-investigate-mosque-arson-kafr-dahi",
+        "west-bank-mughayir-electricity-workers-attack-nine-arrests-november-2026",
+        "israel-police-shin-bet-arrest-eight-hilltop-news-incitement-2026"
+      ],
+      "distinctness": "No existing article in the 231-URL live sitemap covers these three Christian sites or the December 1 restoration response. Existing mosque-arson and settler-violence articles are related background, not duplicates.",
+      "priority": "high",
+      "trendSignal": "The story received same-day reporting from Reuters and AP, an official Latin Patriarchate statement, an IDF investigation statement and public responses from Israeli leaders. The strongest new afternoon signal is the expanded third-site scope and state restoration response, not social-media volume."
+    },
+    {
+      "id": "ohchr-lebanon-assessment-report-2026-12-01",
+      "category": "security_diplomacy",
+      "geography": "Southern Lebanon and northern Israel",
+      "headline": "UN Human Rights Office publishes Lebanon assessment finding reasonable grounds to believe that Israel and Hezbollah committed war crimes",
+      "suggestedSlug": "un-ohchr-lebanon-assessment-report-israel-hezbollah-december-2026",
+      "firstReportedAt": "2026-12-01T11:02:00+02:00",
+      "timestampNotes": [
+        "The official UN Geneva newsroom published OHCHR material dated 1 December 2026; the page does not provide a publication time.",
+        "Reuters published its report at 09:02 UTC (11:02 Jerusalem time), after the provisional morning cutoff.",
+        "The 188-page OHCHR assessment covers 2 March to 15 June 2026 and continuing Israeli attacks and destruction in southern Lebanon. It draws on more than 350 interviews and forensic and weapons analysis."
+      ],
+      "sourceTimestamps": [
+        {
+          "source": "UN Geneva / OHCHR",
+          "publishedAt": "2026-12-01",
+          "localTime": "time not stated",
+          "url": "https://www.unognewsroom.org/story/en/3340/ohchr-lebanon-assessment-mission-report-residential-area-attacks"
+        },
+        {
+          "source": "Reuters",
+          "publishedAt": "2026-12-01T09:02:00Z",
+          "localTime": "2026-12-01T11:02:00+02:00",
+          "url": "https://www.reuters.com/world/middle-east/israel-committed-war-crimes-murder-forcible-transfer-lebanon-un-investigation-2026-12-01/"
+        },
+        {
+          "source": "Associated Press",
+          "publishedAt": "2026-12-01",
+          "localTime": "time not stated",
+          "url": "https://apnews.com/article/d0929ea4a3ae6535abea25f3bd1d3b8c"
+        }
+      ],
+      "sourceUrls": [
+        {
+          "url": "https://www.unognewsroom.org/story/en/3340/ohchr-lebanon-assessment-mission-report-residential-area-attacks",
+          "publisher": "United Nations Office at Geneva / OHCHR",
+          "role": "Official UN summary of the assessment and its findings concerning both Israel and Hezbollah."
+        },
+        {
+          "url": "https://www.unognewsroom.org/story/en/3344/ohchr-lebanon-assessment-mission-report-displacement",
+          "publisher": "United Nations Office at Geneva / OHCHR",
+          "role": "Official UN material on displacement and destruction in southern Lebanon."
+        },
+        {
+          "url": "https://www.unognewsroom.org/story/en/3343/ohchr-lebanon-assessment-mission-report-journalists-attacks",
+          "publisher": "United Nations Office at Geneva / OHCHR",
+          "role": "Official UN material on alleged attacks against journalists."
+        },
+        {
+          "url": "https://www.rte.ie/documents/news/2026/12/ohchr-lebanon-assessment-mission-report-2026.pdf",
+          "publisher": "RTÉ-hosted copy of the United Nations OHCHR report",
+          "role": "Full 188-page primary report; the PDF identifies OHCHR as issuer and 1 December 2026 as its issue date."
+        },
+        {
+          "url": "https://www.reuters.com/world/middle-east/israel-committed-war-crimes-murder-forcible-transfer-lebanon-un-investigation-2026-12-01/",
+          "publisher": "Reuters",
+          "role": "Independent report on the findings, Israel's rejection and the UN's account of attempts to contact Israeli authorities."
+        },
+        {
+          "url": "https://apnews.com/article/d0929ea4a3ae6535abea25f3bd1d3b8c",
+          "publisher": "Associated Press",
+          "role": "Independent report that also details potential war crimes by Hezbollah against civilians in northern Israel and explains the report is not legally binding."
+        }
+      ],
+      "verificationStatus": "official_OHCHR_assessment_and_UN_Geneva_release_verified; Reuters_and_AP_independent_coverage; legal_findings_are_assessment_conclusions_not_court_judgments",
+      "verificationNotes": "OHCHR says there are reasonable grounds to believe that Israel committed war crimes and that some conduct may amount to crimes against humanity. The report also documents Hezbollah attacks on civilians in northern Israel that may amount to war crimes. It recommends further criminal investigations and is not a court judgment. Keep displacement figures tied to their different reference dates: the report records more than 1.2 million displaced at the peak in April and more than 300,000 still displaced at the time of writing; Reuters separately reports about 200,000 indefinitely displaced from the south.",
+      "suggestedArticleAngle": "Explain what the 188-page UN assessment actually found about both Israel and Hezbollah, the incidents and evidence it examined, the distinction between war-crimes findings and a court verdict, Israel's rejection of the report, and the possible diplomatic and accountability implications.",
+      "editorialGuardrails": [
+        "Use the exact UN formulation 'reasonable grounds to believe'; do not describe the report as a court conviction or final legal ruling.",
+        "Include the report's findings on Hezbollah attacks against civilians in northern Israel.",
+        "Attribute casualty and displacement figures to their source and reference date; do not mix peak displacement with people still displaced.",
+        "Separate OHCHR's assessment from Israel's rejection and from any future prosecutorial decision.",
+        "Do not imply the report itself creates an arrest warrant, sanctions or a binding legal order."
+      ],
+      "relatedExistingSlugs": [
+        "unifil-lebanon-mandate-december-2026-israel-security",
+        "unifil-lebanon-mandate-december-2026-security-council",
+        "unifil-future-south-lebanon-mandate-extension-debate-2026",
+        "israel-strike-hezbollah-beqaa-weapons-site"
+      ],
+      "distinctness": "The site has background coverage of UNIFIL and the Lebanon security situation, but no article on the newly released OHCHR assessment or its findings. The report is a distinct, high-impact legal and diplomatic development.",
+      "priority": "high",
+      "trendSignal": "An official OHCHR assessment was released on December 1 and received same-day coverage from Reuters and AP. The UN Geneva newsroom provides primary material and the full report is available for verification."
+    }
+  ],
+  "updatesToExistingArticles": [
+    {
+      "existingSlug": "netanyahu-eisenkot-unity-talks-no-deal-december-2026",
+      "relatedExistingSlugs": [
+        "eisenkot-democrats-coalition-agreement-november-2026",
+        "liberman-yisrael-beytenu-coalition-agreement"
+      ],
+      "topic": "Eisenkot's Yashar party reaches a coalition agreement with Naftali Bennett's B'Yachad",
+      "reason": "A new coalition agreement was announced at 14:29 Jerusalem time, materially changing the coalition arithmetic after the separate Netanyahu-Eisenkot unity talks ended without agreement. The existing article should be updated rather than creating another broad coalition-talks article.",
+      "firstReportedAt": "2026-12-01T14:29:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "Reuters",
+          "publishedAt": "2026-12-01T12:29:00Z",
+          "localTime": "2026-12-01T14:29:00+02:00",
+          "url": "https://www.reuters.com/world/israels-eisenkot-reaches-coalition-agreement-with-centre-right-political-party-2026-12-01/"
+        },
+        {
+          "source": "El País",
+          "publishedAt": "2026-12-01",
+          "localTime": "time not stated",
+          "url": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.reuters.com/world/israels-eisenkot-reaches-coalition-agreement-with-centre-right-political-party-2026-12-01/",
+        "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html"
+      ],
+      "verificationStatus": "Yashar_party_announcement_reported_by_Reuters_and_independently_carried_by_El_Pais; full_agreement_text_not_located",
+      "verificationNotes": "Reuters reports that Yashar announced an agreement with B'Yachad, led by former prime minister Naftali Bennett. It says Eisenkot has agreements with three parties including B'Yachad but remains short of a parliamentary majority. Do not say a government has been formed or that 61 votes are secured. The first Trump-Eisenkot call took place Monday night and predates this afternoon's coalition agreement; do not present it as a new afternoon event.",
+      "suggestedUpdate": "Add a dated update stating that Yashar and B'Yachad have reached a coalition agreement, identify Bennett's party and explain that the agreement still leaves Eisenkot short of a majority. Keep the failed Netanyahu unity talks as a separate track and update the next procedural deadline only after confirming it from an official source.",
+      "editorialGuardrails": [
+        "Do not describe the coalition agreement as formation of a government.",
+        "Do not claim a parliamentary majority has been secured.",
+        "Distinguish the B'Yachad agreement from the failed unity negotiations with Likud.",
+        "Do not treat the previous-night Trump call as a new development in this afternoon scan.",
+        "Do not invent the agreement's portfolio allocation or full text."
+      ],
+      "priority": "high",
+      "trendSignal": "A fresh Reuters dispatch at 12:29 UTC and same-day international coverage report the new agreement; this is a material coalition-building milestone."
+    }
+  ],
+  "alreadyCoveredOrMonitorOnly": [
+    {
+      "id": "gaza-hospital-fuel-warning-follow-up-2026-12-01",
+      "topic": "Gaza Health Ministry warns that fuel reserves at some health facilities may last only until December 2",
+      "status": "monitor_only_update_not_promoted_as_new_standalone_candidate",
+      "firstReportedAt": "2026-11-30T18:13:00+02:00",
+      "materiallyChangedAt": "2026-12-01T12:23:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "WAFA, initial warning",
+          "publishedAt": "2026-11-30T18:13:00+02:00",
+          "url": "https://english.wafa.ps/Pages/Details/177445"
+        },
+        {
+          "source": "WAFA, updated Ministry of Health warning",
+          "publishedAt": "2026-12-01T12:23:00+02:00",
+          "url": "https://english.wafa.ps/Pages/Details/177484"
+        },
+        {
+          "source": "Associated Press",
+          "publishedAt": "2026-12-01",
+          "localTime": "time not stated",
+          "url": "https://apnews.com/article/cc674d27b102be4d9707105a774afc06"
+        }
+      ],
+      "verificationStatus": "Gaza_Health_Ministry_warning_reported_by_WAFA_and_AP; WHO_response_reported_by_AP_only; direct_WHO_statement_not_located",
+      "verificationNotes": "The original warning was reported on Nov. 30, before the provisional morning cutoff. The Dec. 1 update says today's delivery is the last for certain facilities and remaining reserves may last only until Dec. 2. AP reports that WHO said it was working to ensure fuel would continue to reach health facilities. No independent WHO confirmation of a complete cutoff or actual hospital power loss was found.",
+      "suggestedFollowUp": "Monitor for a direct WHO or OCHA statement, confirmed delivery figures, and any actual hospital power interruption. If the morning queue already contains the warning, update that entry rather than creating a duplicate.",
+      "priority": "medium"
+    },
+    {
+      "id": "israel-food-waste-report-2025",
+      "topic": "Leket Israel and BDO report estimates 2.7 million tonnes of food waste worth NIS 26.6 billion in 2025",
+      "status": "pre_morning_item_not_added_to_second_scan_candidates",
+      "firstReportedAt": "2026-12-01T06:21:00+02:00",
+      "sourceUrls": [
+        "https://www.leket.org/en/food-waste-and-rescue-report",
+        "https://www.timesofisrael.com/israel-wastes-nearly-40-percent-of-its-food-costing-some-8-billion-report/"
+      ],
+      "verificationStatus": "Leket_primary_report_verified; Times_of_Israel_same_day_coverage",
+      "suggestedArticleAngle": "If the morning queue does not already contain it, examine the cost-of-living and food-insecurity implications of the report: 2.7 million tonnes, NIS 26.6 billion, 39% of food produced and estimated annual savings of NIS 6.1 billion through food rescue.",
+      "reasonNotPromoted": "The report was already public at 06:21 Jerusalem time, before the provisional comparison cutoff. The Dec. 1 morning queue is missing, so its inclusion there cannot be confirmed; retain as a check item, not an afternoon duplicate."
+    },
+    {
+      "id": "knesset-judicial-repeal-bills-first-readings-2026-12-01",
+      "topic": "Knesset advances bills to repeal changes to judicial appointments and attorney-general powers in first readings",
+      "status": "pre_morning_update_to_existing_article_not_promoted",
+      "firstReportedAt": "2026-12-01T06:21:00+02:00",
+      "sourceUrls": [
+        "https://www.timesofisrael.com/knesset-advances-bills-repealing-legislation-weakening-ag-politicizing-judicial-selection/",
+        "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916668"
+      ],
+      "existingSlug": "knesset-advances-repeal-judicial-overhaul-media-laws-nov-2026",
+      "verificationStatus": "reported_by_Times_of_Israel_and_Jerusalem_Post; first_reading_status_confirmed_in_reporting",
+      "suggestedUpdate": "If not handled in the morning scan, update the existing article's status from preliminary approval to first-reading passage, explain that further readings and committee work remain, and avoid saying the laws have been repealed.",
+      "reasonNotPromoted": "The vote occurred overnight and the same-day coverage was published before the provisional morning cutoff. It is an update to an existing article, not a new afternoon candidate."
+    },
+    {
+      "id": "idf-yellow-line-barrier-completion-2026-12-01",
+      "topic": "IDF says it completed a defensive barrier along the Yellow Line in southern Gaza",
+      "status": "pre_morning_security_update_not_promoted",
+      "firstReportedAt": "2026-12-01T08:54:00+02:00",
+      "sourceUrls": [
+        "https://www.idf.il/356353",
+        "https://www.timesofisrael.com/liveblog-december-1-2026/",
+        "https://www.jns.org/live/breaking-news"
+      ],
+      "verificationStatus": "IDF_statement_reproduced_by_multiple_outlets; direct_IDF_page_not_accessible_to_this_scan",
+      "suggestedUpdate": "If the morning queue did not capture it, update the existing Yellow Line article with the completed trench-and-earth-embankment barrier and the IDF's tunnel-checking claim, clearly attributed to the military.",
+      "existingSlug": "idf-operation-gaza-yellow-line-nov-2026",
+      "reasonNotPromoted": "The report was already in the Israeli morning news cycle at 08:54 Jerusalem time, before or at the provisional cutoff, and is closely related to existing Yellow Line coverage."
+    }
+  ],
+  "watchlist": [
+    {
+      "id": "unverified-houthi-yemen-claims-2026-12-01",
+      "topic": "Reports by Houthi-linked outlets of strikes in Sanaa and Saudi military claims about intercepted missiles and drones",
+      "status": "not_added_unverified",
+      "reason": "The claims in the current reporting are attributed to Houthi-run media and unnamed sources, with no adequate independent corroboration located in this scan. Do not convert the reported targets, drone interceptions or casualty figures into confirmed facts."
+    },
+    {
+      "id": "israel-tech-business-december-1-2026",
+      "topic": "Fresh Israeli technology and business developments",
+      "status": "no_new_high_confidence_post_cutoff_candidate_found",
+      "reason": "The current homepage already covers the NVIDIA infrastructure plan, AI labour-market exposure, the HiSKY satellite-technology report and the fuel-price update. Search results did not reveal a distinct, sufficiently verified Israeli technology or business development first reported after the provisional cutoff."
+    }
+  ],
+  "sectorCoverageNotes": {
+    "domesticAffairsAndPolitics": "New B'Yachad coalition agreement recorded as an update to the existing coalition story. Knesset first-reading progress on judicial repeal bills occurred before the provisional cutoff and is listed only as a morning-check item.",
+    "security": "The expanded three-site church attack is a new candidate because later reporting added the Faran Monastery and Israeli restoration and investigation responses. Yellow Line barrier completion was already in the morning news cycle and is not promoted again.",
+    "diplomacy": "The new OHCHR Lebanon assessment is a high-priority candidate with official UN material and independent Reuters/AP reporting.",
+    "economy": "The food-waste report is a useful same-day social/economic item but predates the provisional cutoff; it is retained as a morning-queue check. No distinct post-cutoff macroeconomic release was verified.",
+    "technologyBusiness": "No new high-confidence post-cutoff Israeli technology or business candidate was found; current homepage coverage already includes the main recent technology themes.",
+    "society": "The church attacks and food-waste report are the strongest social-interest signals; the latter is pre-cutoff.",
+    "regionalEvents": "The Lebanon assessment is new. The Gaza hospital fuel warning has a same-day update but its original warning predates the cutoff, so it remains monitor-only. Houthi claims were not promoted without independent corroboration."
+  },
+  "publicTrendSignalAssessment": "The strongest verified afternoon signals are the OHCHR Lebanon assessment, the expanded reporting and official response to attacks on three Christian sites in the West Bank, and the new Yashar-B'Yachad coalition agreement. These signals are supported by official statements or documents and same-day coverage from multiple established outlets. This scan did not have platform-level trend-volume data; priority reflects editorial prominence and source corroboration, not a quantified social trend score.",
+  "limitations": [
+    "No Dec. 1 morning queue file was present on main, so its exact entries and scan time could not be preserved or directly deduplicated. The Nov. 30 queue was left unchanged.",
+    "The 08:54:37 Jerusalem comparison cutoff is provisional, copied from the last recorded morning scan on Nov. 30; it is not confirmed as the Dec. 1 morning scan time.",
+    "The IDF's direct X post was not fetchable, and the IDF page linked for the Yellow Line update was inaccessible to the browser. The statement was reproduced by JNS and The Times of Israel.",
+    "A direct WHO statement on the Gaza fuel warning was not located. The Ministry warning is attributed to Gaza health officials through WAFA and AP; AP reports WHO's response.",
+    "The full OHCHR report was available as a UN-issued PDF hosted by RTÉ, while the UN Geneva newsroom provided official summaries and extracts.",
+    "No reliable platform trend-volume metrics were available; social-media chatter was not treated as confirmation."
+  ],
+  "publishingStatus": "No articles were published during this scan. Only the dated trend-queue JSON was added to the repository.",
+  "queueConsumption": {
+    "status": "queue_only",
+    "articlesPublished": 0,
+    "siteArticleFilesModified": 0,
+    "nextStep": "Use the two new candidates for editorial review and apply the coalition update to the existing article; first check whether the missing Dec. 1 morning queue already contains any of the watchlist items."
+  }
+}
