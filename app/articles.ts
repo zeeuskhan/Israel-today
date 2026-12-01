@@ -9905,7 +9905,6 @@ sources: [
 sourceNote: "הטענה על הביקור והשיחות מבוססת על שלושה מקורות אנונימיים שצוטטו ב־The Times of Israel. לשכת בנט לא אישרה את פרטי הפגישה; אין לייחס לאיחוד האמירויות עמדה רשמית."
 },
 
-,
 {
   "slug": "netanyahu-iran-strike-us-support-december-2026",
   "contentType": "news",
