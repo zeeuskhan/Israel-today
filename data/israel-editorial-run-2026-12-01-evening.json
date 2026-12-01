@@ -1,0 +1,141 @@
+{
+  "runDate": "2026-12-01",
+  "runWindow": "evening",
+  "timezone": "Asia/Jerusalem",
+  "site": "https://todayisrael.vercel.app",
+  "repository": "zeeuskhan/Israel-today",
+  "branch": "main",
+  "language": "he",
+  "researchCandidatesReviewed": 17,
+  "targetNewArticles": 20,
+  "newArticlesPublished": 8,
+  "existingArticlesUpdated": 4,
+  "skippedCandidates": [
+    {
+      "id": "gaza-hospital-fuel-warning-follow-up-2026-12-01",
+      "reason": "Direct WHO/OCHA confirmation of a complete cutoff or actual hospital power loss was not located; retained as monitor-only."
+    },
+    {
+      "id": "houthi-claimed-yemeni-casualties",
+      "reason": "The reported Houthi death toll was not independently corroborated."
+    },
+    {
+      "id": "saudi-intercepted-missiles-and-drones",
+      "reason": "Saudi official claim found, but no independent same-day corroboration located."
+    },
+    {
+      "id": "european-gaza-medical-evacuation-pledge",
+      "reason": "Several media reports described the pledge, but a direct primary statement or official document was not located in this run."
+    },
+    {
+      "id": "fresh-israeli-tech-business",
+      "reason": "No new high-confidence Israel-specific technology or business development passed the verification threshold."
+    }
+  ],
+  "newArticleShortfall": 12,
+  "preflight": {
+    "mainHeadBefore": "844ac528f0d498d20978dec38e3d1b72de59f8d2",
+    "currentProductionDeployment": "dpl_BTwfho8ord7KBkNDuTyab9iMuo5E",
+    "currentProductionStatus": "READY",
+    "currentBuild": "Vercel production build completed; lint and type checks passed; 265 static pages generated.",
+    "previousBuildFailure": "An earlier build failed because of a missing comma before the sources property in app/articles.ts. Commit 844ac528f0d498d20978dec38e3d1b72de59f8d2 fixed that syntax error and the current production deployment is READY.",
+    "homepageAndFeeds": "Homepage, sitemap.xml, news-sitemap.xml and politics category page were fetched successfully before editing; no fetch errors were returned.",
+    "localBuild": "Not run locally; use the new Vercel production build as the authoritative post-commit validation."
+  },
+  "queues": {
+    "afternoonQueue": "data/israel-trend-queue-2026-12-01.json",
+    "morningQueueStatus": "not_found_on_main",
+    "consumedQueueEntries": [
+      "ohchr-lebanon-report-2026-12-01",
+      "west-bank-church-attacks-three-sites-2026-12-01",
+      "israel-food-waste-report-2025",
+      "knesset-judicial-repeal-bills-first-readings-2026-12-01",
+      "idf-yellow-line-barrier-completion-2026-12-01",
+      "coalition-update-2026-12-01"
+    ],
+    "retainedQueueEntries": [
+      "gaza-hospital-fuel-warning-follow-up-2026-12-01"
+    ],
+    "priorDatedQueue": "data/israel-trend-queue-2026-11-30.json",
+    "priorDatedQueueModified": false
+  },
+  "publishedArticles": [
+    {
+      "slug": "un-ohchr-lebanon-war-crimes-assessment-israel-hezbollah-december-1-2026",
+      "title": "דו״ח האו״ם על לבנון: חשד לפשעי מלחמה מצד ישראל וחיזבאללה",
+      "url": "https://todayisrael.vercel.app/articles/un-ohchr-lebanon-war-crimes-assessment-israel-hezbollah-december-1-2026",
+      "category": "ביטחון ודיפלומטיה"
+    },
+    {
+      "slug": "west-bank-churches-attacks-taybeh-aboud-faran-december-1-2026",
+      "title": "שלושה אתרים נוצריים הותקפו בגדה; צה״ל מחפש חשודים והובטח מימון לשיקום",
+      "url": "https://todayisrael.vercel.app/articles/west-bank-churches-attacks-taybeh-aboud-faran-december-1-2026",
+      "category": "ביטחון"
+    },
+    {
+      "slug": "lebanon-cabinet-hezbollah-explosives-case-judicial-council-december-1-2026",
+      "title": "ממשלת לבנון העבירה את תיק חומרי הנפץ למועצה המשפטית; תומכי חיזבאללה חסמו כבישים",
+      "url": "https://todayisrael.vercel.app/articles/lebanon-cabinet-hezbollah-explosives-case-judicial-council-december-1-2026",
+      "category": "ביטחון ודיפלומטיה"
+    },
+    {
+      "slug": "israel-food-waste-2025-2-7-million-tonnes-26-6-billion-report-december-1-2026",
+      "title": "דוח לקט ישראל: 2.7 מיליון טונות מזון אבדו ב־2025 בשווי 26.6 מיליארד שקל",
+      "url": "https://todayisrael.vercel.app/articles/israel-food-waste-2025-2-7-million-tonnes-26-6-billion-report-december-1-2026",
+      "category": "כלכלה"
+    },
+    {
+      "slug": "gaza-meningitis-surge-infants-who-533-cases-december-1-2026",
+      "title": "WHO מדווח על יותר מ־530 מקרי דלקת קרום המוח בעזה; רוב החולים תינוקות",
+      "url": "https://todayisrael.vercel.app/articles/gaza-meningitis-surge-infants-who-533-cases-december-1-2026",
+      "category": "בריאות הציבור"
+    },
+    {
+      "slug": "btselem-gaza-education-system-schools-damaged-report-december-1-2026",
+      "title": "בצלם: כ־98% מבתי הספר בעזה נפגעו; הדוח מתאר קריסה ממושכת של מערכת החינוך",
+      "url": "https://todayisrael.vercel.app/articles/btselem-gaza-education-system-schools-damaged-report-december-1-2026",
+      "category": "חברה"
+    },
+    {
+      "slug": "gaza-israeli-fire-five-killed-december-1-2026-ceasefire",
+      "title": "Reuters ו־Anadolu: לפחות חמישה פלסטינים נהרגו בתקיפות בעזה במהלך הפסקת האש",
+      "url": "https://todayisrael.vercel.app/articles/gaza-israeli-fire-five-killed-december-1-2026-ceasefire",
+      "category": "ביטחון"
+    },
+    {
+      "slug": "iran-irgc-navy-us-blockade-response-warning-december-1-2026",
+      "title": "בכיר בחיל הים של משמרות המהפכה: לאיראן תוכניות תגובה למצור האמריקאי",
+      "url": "https://todayisrael.vercel.app/articles/iran-irgc-navy-us-blockade-response-warning-december-1-2026",
+      "category": "ביטחון ודיפלומטיה"
+    }
+  ],
+  "updatedArticles": [
+    {
+      "slug": "netanyahu-eisenkot-unity-talks-no-deal-december-2026",
+      "title": "איזנקוט חתם על הסכם עם ב׳יחד; הדרך להרכבת ממשלה עדיין תלויה בתמיכה מבחוץ",
+      "url": "https://todayisrael.vercel.app/articles/netanyahu-eisenkot-unity-talks-no-deal-december-2026"
+    },
+    {
+      "slug": "knesset-advances-repeal-judicial-overhaul-media-laws-nov-2026",
+      "title": "הכנסת אישרה בקריאה ראשונה את ביטול שינויי הוועדה לבחירת שופטים ומעמד היועמ״שית",
+      "url": "https://todayisrael.vercel.app/articles/knesset-advances-repeal-judicial-overhaul-media-laws-nov-2026"
+    },
+    {
+      "slug": "idf-operation-gaza-yellow-line-nov-2026",
+      "title": "צה״ל הודיע על השלמת מחסום תעלה וסוללת עפר לאורך הקו הצהוב בדרום עזה",
+      "url": "https://todayisrael.vercel.app/articles/idf-operation-gaza-yellow-line-nov-2026"
+    },
+    {
+      "slug": "israel-dollar-shekel-market-volatility-november-2026",
+      "title": "הבורסה בתל אביב התחזקה ביום ההסכם הקואליציוני; השקל עלה מול הדולר",
+      "url": "https://todayisrael.vercel.app/articles/israel-dollar-shekel-market-volatility-november-2026"
+    }
+  ],
+  "editorialNotes": [
+    "No English-first articles were added. New article titles, descriptions, intros, headings, body text, keywords and source notes are Hebrew.",
+    "No image assets or image URLs were invented.",
+    "The existing English automatic-translation toggle and Hebrew RTL site structure were not modified.",
+    "Homepage, sitemap, news sitemap, RSS and category listings are data-driven and update from app/articles.ts; no manual duplicate entries were added."
+  ],
+  "deploymentVerification": "Pending at commit time; final deployment and live-page checks are recorded in the run report."
+}
