@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "runDate": "2026-12-02",
+  "timezone": "Asia/Jerusalem",
+  "scanType": "second_daily_afternoon_scan",
+  "scanTimestamp": "2026-12-02T15:22:00+02:00",
+  "scanWindowStart": null,
+  "scanWindowEnd": "2026-12-02T15:22:00+02:00",
+  "comparisonBasis": {
+    "todayMorningQueueStatus": "not_found_on_main",
+    "expectedPath": "data/israel-trend-queue-2026-12-02.json",
+    "note": "No Dec. 2 dated trend queue or other Dec. 2 morning-scan file exists on main. Morning entries therefore could not be copied, preserved, or directly deduplicated. No morning cutoff has been invented. This file records only the candidates and updates found in this afternoon scan.",
+    "provisionalCutoff": null,
+    "deduplicationFallback": "Checked app/articles.ts on main, the Dec. 1 queue, and all repository paths containing the Dec. 2 date. The Dec. 1 queue was left unchanged."
+  },
+  "site": "https://todayisrael.vercel.app/",
+  "repository": "zeeuskhan/Israel-today",
+  "branch": "main",
+  "repositoryState": {
+    "checkedAt": "2026-12-02T15:22:00+02:00",
+    "articleIndexPath": "app/articles.ts",
+    "articleIndexChecked": true,
+    "currentDatedQueueExistedBeforeScan": false,
+    "currentDatedQueueCreatedByThisScan": true,
+    "priorDatedQueueFound": "data/israel-trend-queue-2026-12-01.json",
+    "priorDatedQueueLeftUnchanged": true,
+    "noOtherDec2ScanFilesFound": true
+  },
+  "priorRecordsPreserved": {
+    "preservedFile": "data/israel-trend-queue-2026-12-01.json",
+    "preservedWithoutModification": true,
+    "note": "The Dec. 1 queue was read for context and left unchanged. There was no Dec. 2 morning queue on main to merge or preserve."
+  },
+  "existingSiteCheck": {
+    "checkedAt": "2026-12-02T15:22:00+02:00",
+    "repositoryIndexPath": "app/articles.ts",
+    "exactNewStoryDuplicatesFound": [],
+    "relatedExistingSlugs": {
+      "stateComptrollerNomination": [
+        "yosef-elron-state-comptroller-nomination-israel-nov-2026"
+      ],
+      "westBankChurchAttacks": [
+        "west-bank-church-attacks-taybeh-aboud-december-2-2026"
+      ],
+      "IranStrikeAndUSPosition": [
+        "netanyahu-iran-strike-us-support-december-2-2026"
+      ],
+      "winterStormAndFloodRisk": [
+        "israel-winter-storm-gaza-displacement-camps-flood-risk-december-2-2026"
+      ],
+      "coalitionFormation": [
+        "eisenkot-bennett-coalition-government-december-2-2026"
+      ],
+      "WestBankOutpostRaid": [
+        "israel-demolishes-six-unauthorized-west-bank-outposts-december-2-2026"
+      ]
+    },
+    "exactDuplicateCheckForNewCandidates": {
+      "arrow4FirstFlightTest": "No matching Arrow 4 flight-test article found in app/articles.ts.",
+      "nscHanukkahWarning": "No matching Hanukkah travel-warning article found in app/articles.ts.",
+      "idfSpaceAndAIReorganization": "No matching Space Command or Unmanned Systems and AI Branch article found in app/articles.ts.",
+      "defenseExportsProjection": "No matching $100 billion defense-export projection article found in app/articles.ts."
+    },
+    "liveSiteCheck": {
+      "homepageUrl": "https://todayisrael.vercel.app/",
+      "sitemapUrl": "https://todayisrael.vercel.app/sitemap.xml",
+      "homepageAccessibleToBrowser": false,
+      "sitemapAccessibleToBrowser": false,
+      "note": "Both live URLs returned browser internal errors during this scan. Duplicate checking therefore used the main-branch article index; production contents could not be independently confirmed."
+    },
+    "deduplicationNotes": "The State Comptroller result is an update to the existing nomination article, not a new standalone story. The Pope's reaction belongs in the existing West Bank church-attacks story. Rubio's statement belongs in the existing Iran/US-position story. Flood closures belong in the existing winter-storm story. The outpost raid, coalition negotiations, church attacks, and Iran-strike report are already represented in current site articles."
+  },
+  "publishing": {
+    "articlesPublished": 0,
+    "existingArticlesUpdated": 0,
+    "socialPostsPublished": 0,
+    "siteContentChanged": false,
+    "onlyDurableQueueWritten": true
+  },
+  "newCandidates": [
+    {
+      "id": "arrow-4-first-flight-test-2026-12-02",
+      "topic": "Israel and Israel Aerospace Industries report the first flight test of the Arrow 4 interceptor was successful; preparations for serial production are being accelerated.",
+      "category": "security_and_defense_technology",
+      "firstReportedAt": "2026-12-02T10:53:00+02:00",
+      "materiallyReportedAt": "2026-12-02T12:32:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "Israel National News",
+          "publishedAt": "2026-12-02T10:53:00+02:00",
+          "url": "https://www.israelnationalnews.com/news/437652",
+          "role": "Reports the Ministry of Defense and IAI announcement at DefenseTech Week."
+        },
+        {
+          "source": "The Times of Israel",
+          "publishedAt": "2026-12-02T12:32:00+02:00",
+          "url": "https://www.timesofisrael.com/in-major-technological-leap-israel-conducts-flight-test-for-arrow-4-system/",
+          "role": "Reports the first flight test, quotes senior Ministry officials, and embeds footage identified as published by the Defense Ministry."
+        },
+        {
+          "source": "Reuters",
+          "publishedAt": "2026-12-02",
+          "localTime": "not stated in retrieved result",
+          "url": "https://www.reuters.com/world/middle-east/israel-says-tests-new-arrow-4-missile-defence-system-success-2026-12-02/",
+          "role": "Independent international report attributing the successful test and production acceleration to the Defense Ministry."
+        }
+      ],
+      "verificationStatus": "high_confidence_official_announcement_reported_by_multiple_established_outlets",
+      "verificationNotes": "The Times of Israel reports that the Defense Ministry and IAI revealed the first flight test and embeds Defense Ministry footage. Reuters independently reports the Ministry's statement that the test was successful. The public reporting does not disclose the test date, location, target, or whether a live intercept was attempted. Arrow 4 remains under development; do not describe it as operational or as having intercepted an Iranian missile.",
+      "suggestedArticleAngle": "Explain what a first flight test establishes, how Arrow 4 is intended to fit into Israel's layered missile-defense system, its planned replacement role for Arrow 2, and the production timeline. Clearly separate a development milestone from operational deployment or a combat intercept.",
+      "priority": "high",
+      "trendSignal": "Same-day reporting by Reuters and major Israeli outlets, plus a Defense Ministry video release reported by The Times of Israel.",
+      "existingSiteDuplicateCheck": "No matching Arrow 4 flight-test story found in app/articles.ts."
+    },
+    {
+      "id": "nsc-hanukkah-events-abroad-warning-2026-12-02",
+      "topic": "Israel's National Security Council warns that Hanukkah gatherings abroad could be targeted by Iran-linked groups or local actors and advises Israelis to attend only closed, secured events.",
+      "category": "security_and_public_safety",
+      "firstReportedAt": "2026-12-02T10:02:00+02:00",
+      "materiallyReportedAt": "2026-12-02T11:17:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "Walla",
+          "publishedAt": "2026-12-02T10:02:00+02:00",
+          "url": "https://www.walla.co.il/news/breaking-news/383964125",
+          "role": "Reports the NSC warning and its practical advice."
+        },
+        {
+          "source": "Israel Hayom",
+          "publishedAt": "2026-12-02T10:05:00+02:00",
+          "url": "https://www.israelhayom.com/2026/12/02/israel-warns-of-possible-terror-attacks-targeting-hanukkah-events-worldwide/",
+          "role": "Reports the warning, the holiday travel context, and the distinction between directed and local threats."
+        },
+        {
+          "source": "The Times of Israel",
+          "publishedAt": "2026-12-02T11:17:00+02:00",
+          "url": "https://www.timesofisrael.com/liveblog_entry/israel-warns-that-hanukkah-events-abroad-may-be-terror-targets-a-year-after-bondi-massacre/",
+          "role": "Quotes the NSC warning and says Israelis should attend only events in closed, secured venues."
+        },
+        {
+          "source": "Jewish News Syndicate",
+          "publishedAt": "2026-12-02",
+          "localTime": "not stated in retrieved result",
+          "url": "https://www.jns.org/news/israel-news/israels-national-security-council-says-terrorist-elements-may-target-chanukah-events",
+          "role": "Additional same-day coverage of the NSC warning."
+        }
+      ],
+      "verificationStatus": "multi_outlet_attribution_to_official_nsc_warning_direct_gov_il_release_not_located",
+      "verificationNotes": "Multiple Israeli outlets attribute the warning to the NSC and reproduce its advice. A direct gov.il publication for this specific Dec. 2 warning was not located. The warning describes a general threat environment; no specific imminent plot, city, event, or identified attacker was announced.",
+      "suggestedArticleAngle": "A practical explainer of what the NSC actually advised: check destination travel warnings, attend only secured indoor events, avoid nearby demonstrations where violence could occur, and avoid real-time location disclosure. Make clear that this is a general risk warning, not confirmation of a specific planned attack.",
+      "priority": "high",
+      "trendSignal": "Same-day coverage by Walla, Israel Hayom, The Times of Israel and JNS ahead of the Hanukkah travel period.",
+      "existingSiteDuplicateCheck": "No matching Hanukkah travel-warning article found in app/articles.ts."
+    },
+    {
+      "id": "idf-space-command-unmanned-ai-branch-2026-12-02",
+      "topic": "IDF Chief of Staff Eyal Zamir says the military is establishing an Unmanned Systems and AI Branch with Robotics and AI divisions, while the Space Division is intended eventually to grow into a Space Command.",
+      "category": "security_technology_and_military_organization",
+      "firstReportedAt": "2026-12-02T15:09:00+02:00",
+      "materiallyReportedAt": "2026-12-02T15:09:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Times of Israel",
+          "publishedAt": "2026-12-02T15:09:00+02:00",
+          "url": "https://www.timesofisrael.com/liveblog_entry/zamir-says-idf-advancing-new-space-command-robotics-and-ai-branch/",
+          "role": "Reports direct remarks by IDF Chief of Staff Eyal Zamir at the DefenseTech Week conference; image credited to the IDF."
+        }
+      ],
+      "verificationStatus": "official_chief_of_staff_remarks_reported_by_reputable_outlet_official_transcript_not_located",
+      "verificationNotes": "The remarks are attributed directly to IDF Chief of Staff Lt. Gen. Eyal Zamir. The report says commanders have already been selected for the Robotics and Space divisions. A full IDF transcript or standalone official announcement was not located. The Space Division is described as eventually developing into a Space Command; do not write that a full Space Command is already operational.",
+      "suggestedArticleAngle": "Explain the proposed organizational changes, the difference between a new branch and a future Space Command, the stated roles of the Robotics and AI divisions, and the questions still unanswered about command structure, budget, timetable, human oversight and deployment.",
+      "priority": "medium",
+      "trendSignal": "Fresh same-day statement by the IDF Chief of Staff at the DefenseTech Week conference.",
+      "existingSiteDuplicateCheck": "No matching Space Command or Unmanned Systems and AI Branch story found in app/articles.ts."
+    },
+    {
+      "id": "defense-exports-100-billion-five-year-projection-2026-12-02",
+      "topic": "A senior Defense Ministry official says Israel is on track for more than $100 billion in defense exports over the next five years.",
+      "category": "economy_and_defense_business",
+      "firstReportedAt": "2026-12-02T15:05:00+02:00",
+      "materiallyReportedAt": "2026-12-02T15:05:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Times of Israel",
+          "publishedAt": "2026-12-02T15:05:00+02:00",
+          "url": "https://www.timesofisrael.com/liveblog_entry/senior-defense-ministry-official-israel-on-track-to-reach-100-billion-in-defense-exports-over-the-next-5-years/",
+          "role": "Quotes Brig. Gen. Nir Weingold, head of the Defense Ministry's Budgeting Directorate, speaking at DefenseTech Week."
+        },
+        {
+          "source": "The Times of Israel, reporting Defense Ministry SIBAT figures",
+          "publishedAt": "2026-06-02T12:00:00+03:00",
+          "url": "https://www.timesofisrael.com/israeli-arms-sales-break-record-for-5th-year-in-row-reaching-19-2-billion-in-2025/",
+          "role": "Provides the Ministry's reported 2025 export baseline of approximately $19.2 billion."
+        }
+      ],
+      "verificationStatus": "official_senior_official_quote_reported_by_toi_projection_not_independently_modelled",
+      "verificationNotes": "The $100 billion figure is a forward-looking statement by a senior Defense Ministry official, not a published list of signed contracts or a guaranteed revenue figure. The Ministry's reported 2025 export baseline was approximately $19.2 billion. A written forecast methodology or direct conference transcript was not located.",
+      "suggestedArticleAngle": "Test the $100 billion projection against the 2025 record baseline, regional and European demand, export restrictions, competition, production capacity and currency pressure. Label it as an official projection, not confirmed future sales.",
+      "priority": "medium",
+      "trendSignal": "Fresh statement by the head of the Defense Ministry's Budgeting Directorate at the same-day DefenseTech Week conference.",
+      "existingSiteDuplicateCheck": "No matching $100 billion defense-export projection article found in app/articles.ts."
+    }
+  ],
+  "updatesToExistingArticles": [
+    {
+      "id": "yosef-elron-elected-state-comptroller-2026-12-02",
+      "topic": "Yosef Elron is elected State Comptroller with 106 votes in favor, six against, four abstentions and four non-participating lawmakers, then takes the oath of office.",
+      "targetSlug": "yosef-elron-state-comptroller-nomination-israel-nov-2026",
+      "status": "update_existing_article",
+      "materiallyChangedAt": "2026-12-02T14:34:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Times of Israel",
+          "publishedAt": "2026-12-02T14:34:00+02:00",
+          "url": "https://www.timesofisrael.com/knesset-elects-ex-judge-elron-as-state-comptroller-filling-post-after-5-months/",
+          "role": "Reports the final vote tally and that Elron took the oath of office."
+        },
+        {
+          "source": "Knesset Channel 99, verified official channel",
+          "publishedAt": "2026-12-02",
+          "localTime": "not stated",
+          "url": "https://www.youtube.com/watch?v=ZQz69BbGGR0",
+          "role": "Official Knesset-channel video titled with the result: 106 in favor and six against."
+        }
+      ],
+      "verificationStatus": "high_confidence_official_knesset_video_and_same_day_reporting",
+      "suggestedUpdate": "Change the older article from a nomination story to a completed election result. Include the tally, oath of office, five-month vacancy, and the previous vote's annulment. Do not create a second standalone article."
+    },
+    {
+      "id": "pope-leo-response-to-west-bank-church-attacks-2026-12-02",
+      "topic": "Pope Leo says he is close to Palestinian Christians after the church attacks and urges religious freedom and peaceful life for Palestinians.",
+      "targetSlug": "west-bank-church-attacks-taybeh-aboud-december-2-2026",
+      "status": "update_existing_article",
+      "materiallyChangedAt": "2026-12-02T12:14:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Times of Israel, citing Reuters",
+          "publishedAt": "2026-12-02T12:14:00+02:00",
+          "url": "https://www.timesofisrael.com/liveblog_entry/pope-leo-urges-religious-freedom-for-palestinian-christians-after-church-attacks/",
+          "role": "Reports the Pope's remarks at his weekly audience."
+        }
+      ],
+      "verificationStatus": "reported_reuters_and_toi_vatican_transcript_not_located",
+      "suggestedUpdate": "Add the Pope's remarks as an international religious and diplomatic reaction. Attribute the wording carefully and avoid describing it as a formal Vatican sanction or a new diplomatic measure."
+    },
+    {
+      "id": "rubio-reiterates-no-immediate-iran-strike-2026-12-02",
+      "topic": "Secretary of State Marco Rubio says President Trump sees no immediate need for military action against Iran while the US economic campaign is having a severe impact.",
+      "targetSlug": "netanyahu-iran-strike-us-support-december-2-2026",
+      "status": "update_existing_article",
+      "materiallyChangedAt": "2026-12-02T13:26:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Times of Israel",
+          "publishedAt": "2026-12-02T13:26:00+02:00",
+          "url": "https://www.timesofisrael.com/liveblog_entry/rubio-trump-sees-no-reason-to-attack-iran-right-now/",
+          "role": "Reports Rubio's remarks to reporters on the sidelines of the NATO foreign ministers' meeting."
+        }
+      ],
+      "verificationStatus": "direct_quote_attributed_to_us_secretary_of_state_by_toi_official_transcript_not_located",
+      "suggestedUpdate": "Add Rubio's same-day remarks as a reaffirmation of the administration's current preference for economic pressure. Do not frame the quote as a new strike decision, an agreement with Israel, or a formal change in US policy."
+    },
+    {
+      "id": "southern-israel-flood-road-closures-2026-12-02",
+      "topic": "Police-reported flood closures affect Route 90 near Ashosh River, Route 40 in the Ein Avdat area, and the Tzeelim Bridge on Route 234.",
+      "targetSlug": "israel-winter-storm-gaza-displacement-camps-flood-risk-december-2-2026",
+      "status": "time_sensitive_update_existing_article",
+      "materiallyChangedAt": "2026-12-02T15:01:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Times of Israel",
+          "publishedAt": "2026-12-02T15:01:00+02:00",
+          "url": "https://www.timesofisrael.com/liveblog_entry/roads-close-in-south-due-to-floods-as-heavy-rainfall-is-seen-nationwide/",
+          "role": "Reports that police announced the closures and gives the affected routes."
+        }
+      ],
+      "verificationStatus": "police_closures_attributed_by_toi_direct_police_bulletin_not_located",
+      "suggestedUpdate": "Add the road names and directions only after checking a current police notice. Include the timestamp of the last verification because flood closures can change quickly; do not present this list as still current without rechecking."
+    }
+  ],
+  "alreadyCoveredOrMonitorOnly": [
+    {
+      "id": "west-bank-six-outposts-raid-2026-12-02",
+      "topic": "Security forces raid six West Bank outposts and arrest 13 people.",
+      "status": "already_covered_do_not_create_new_story",
+      "reason": "A same-day article is already present in app/articles.ts under israel-demolishes-six-unauthorized-west-bank-outposts-december-2-2026."
+    },
+    {
+      "id": "eisenkot-coalition-formation-2026-12-02",
+      "topic": "Eisenkot's bloc reaches agreements with its four parties and explores a government without UTJ.",
+      "status": "existing_story_monitor_for_material_change",
+      "reason": "The site's Dec. 2 coalition article already covers the agreements and the unresolved need for outside support. New reports about a Sunday swearing-in plan and Knesset Speaker Matan Kahana's reported reluctance remain unconfirmed and should not be promoted as established fact."
+    },
+    {
+      "id": "idf-west-bank-22-suspects-2026-12-02",
+      "topic": "The IDF says it detained at least 22 Palestinian terror suspects in two days of West Bank operations, including more than 10 in Jalazone and 12 in Beit Ummar.",
+      "status": "monitor_only_not_promoted_as_trend_candidate",
+      "firstReportedAt": "2026-12-02T12:37:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Times of Israel",
+          "publishedAt": "2026-12-02T12:37:00+02:00",
+          "url": "https://www.timesofisrael.com/liveblog_entry/idf-detains-at-least-22-palestinian-terror-suspects-in-2-days-of-west-bank-operations/",
+          "role": "Attributes the arrest figures and operation details to the IDF."
+        }
+      ],
+      "verificationStatus": "idf_claim_reported_by_toi_direct_idf_statement_not_located",
+      "reason": "The figures are attributed to the military, but a direct IDF release was not located. This appears to be a routine operational update rather than a distinct accelerating trend. Do not infer guilt from detention."
+    }
+  ],
+  "watchlist": [
+    {
+      "id": "kahana-joint-list-coalition-reluctance-2026-12-02",
+      "topic": "Knesset Speaker Matan Kahana reportedly expressed reluctance to back a government dependent on the Arab-led Joint List.",
+      "status": "unverified_report_monitor_only",
+      "firstReportedAt": "2026-12-02T14:37:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Times of Israel, summarizing a Ynet report",
+          "publishedAt": "2026-12-02T14:37:00+02:00",
+          "url": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-kahana-said-averse-to-backing-coalition-reliant-on-arab-led-joint-list/",
+          "role": "Says Ynet cited private conversations but did not name sources."
+        }
+      ],
+      "reason": "The underlying Ynet report is described as unsourced; Kahana has not been shown publicly confirming the reported position. Do not state it as a confirmed veto or a formal coalition decision."
+    },
+    {
+      "id": "eisenkot-sunday-government-plan-2026-12-02",
+      "topic": "A Channel 12 report says Eisenkot aims to swear in a government before his mandate expires on Sunday, even without UTJ.",
+      "status": "reported_plan_monitor_only",
+      "firstReportedAt": "2026-12-02T13:25:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Times of Israel, citing Channel 12",
+          "publishedAt": "2026-12-02T13:25:00+02:00",
+          "url": "https://www.timesofisrael.com/liveblog-december-02-2026/",
+          "role": "Summarizes the Channel 12 report and outstanding coalition arithmetic."
+        }
+      ],
+      "reason": "This is a reported negotiating plan, not an official announcement that a government has been formed or that a confidence vote is secured."
+    }
+  ],
+  "preMorningItemsNotPromoted": [
+    {
+      "id": "eon-250m-funding-2026-12-01",
+      "topic": "Israeli-founded Eon announces a $250 million round at a $7 billion valuation.",
+      "status": "pre_december_2_afternoon_window_not_added_as_new_candidate",
+      "firstReportedAt": "2026-12-01",
+      "sourceUrls": [
+        "https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era",
+        "https://en.globes.co.il/en/article-cloud-backup-co-eon-raises-250m-at-7b-valuation-1001565782",
+        "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+      ],
+      "reason": "The announcement was published on Dec. 1, before this Dec. 2 afternoon scan. It may be relevant to a morning queue, but the missing morning queue prevents confirming whether it was already selected."
+    },
+    {
+      "id": "biolojic-lilly-ai-biotech-deal-2026-12-01",
+      "topic": "Israeli biotech Biolojic Design announces a multi-target AI antibody collaboration with Eli Lilly, with potential milestone payments exceeding $1 billion.",
+      "status": "pre_december_2_afternoon_window_not_added_as_new_candidate",
+      "firstReportedAt": "2026-12-01T07:00:00-05:00",
+      "sourceUrls": [
+        "https://www.globenewswire.com/news-release/2026/12/01/3412738/0/en/biolojic-design-announces-multi-target-collaboration-with-lilly-to-discover-and-develop-multibody-therapeutics-using-biolojic-s-ai-driven-design-platform.html",
+        "https://finance.yahoo.com/healthcare/articles/biolojic-design-announces-multi-target-120000287.html"
+      ],
+      "reason": "The company announcement was published on Dec. 1. The potential $1 billion is milestone value, not an upfront payment or guaranteed revenue. It is not treated as a new post-morning development."
+    },
+    {
+      "id": "mint-security-and-dots-funding-2026-12-01",
+      "topic": "Dec. 1 Israeli technology coverage includes Mint Security's $35 million funding and Dots' $7 million funding.",
+      "status": "pre_december_2_afternoon_window_not_added_as_new_candidate",
+      "firstReportedAt": "2026-12-01",
+      "sourceUrls": [
+        "https://www.calcalistech.com/ctechnews/article/rq8lzbs4c",
+        "https://www.calcalistech.com/ctechnews/category/5214"
+      ],
+      "reason": "These were reported in the Dec. 1 funding cycle, not as new developments during this Dec. 2 afternoon scan."
+    }
+  ],
+  "sectorCoverageNotes": {
+    "domesticAffairsAndPolitics": "The State Comptroller election is a material update to the existing nomination article. Coalition negotiations remain a major reader-interest theme, but the reported Kahana position and Sunday swearing-in plan require corroboration.",
+    "security": "Arrow 4's first flight test is the strongest new defense development. The NSC Hanukkah warning is a new public-safety item. The six-outpost raid is already covered; the 22-detainee update remains monitor-only.",
+    "diplomacy": "Rubio's comments reaffirm the current US preference for economic pressure on Iran rather than an immediate strike; Pope Leo's remarks add an international religious response to the church attacks. Both belong in existing stories.",
+    "economy": "No new macroeconomic release with adequate same-day verification was found. The $100 billion defense-export figure is a senior official's forward-looking projection, not confirmed sales.",
+    "technologyBusiness": "The IDF's proposed AI, robotics and Space structures are a fresh institutional technology development. Dec. 1 startup funding announcements by Eon, Biolojic Design and Mint Security were noted but not promoted as post-morning developments.",
+    "society": "The NSC warning is the clearest new public-facing social-safety item. No separate new society/culture story with comparable post-morning evidence was identified.",
+    "regionalEvents": "The most important regional updates are reactions to the existing West Bank church attacks and the continuing Iran diplomacy story; no distinct new regional military event was promoted in this scan."
+  },
+  "publicTrendSignalAssessment": "The Times of Israel's current liveblog added same-day items on Arrow 4, the NSC Hanukkah warning, IDF AI/robotics/space reorganization and the defense-export projection. Its Most Popular list continues to feature the coalition fight, Knesset protest, West Bank church attacks and Iran-strike debate. These are qualitative publisher prominence and reader-interest signals, not measured Google Trends or social-platform volumes. No social chatter was treated as confirmation.",
+  "limitations": [
+    "No Dec. 2 morning queue or dated scan file was present on main, so morning entries and the exact comparison cutoff could not be preserved or directly deduplicated.",
+    "The live homepage and sitemap could not be opened by the browser; repository article-index deduplication was used instead.",
+    "A direct gov.il page for the Dec. 2 NSC Hanukkah warning was not located, although multiple Israeli outlets attribute the warning to the NSC.",
+    "A full IDF transcript for Zamir's DefenseTech Week remarks and a direct written Ministry source for the $100 billion export projection were not located.",
+    "Direct Vatican and US State Department transcripts for the Pope's and Rubio's remarks were not located in this scan; the updates remain attributed to the reporting outlets.",
+    "A direct police bulletin for the flood closures was not located; the route list is time-sensitive and requires a current police check before republication.",
+    "No reliable platform-level trend-volume metrics were available. The scan used current publisher prominence and reputable reporting rather than treating social posts as verified facts."
+  ],
+  "publishingStatus": "No articles were published, no existing articles were edited, and no social posts were sent. Only the dated trend-queue file was created.",
+  "queueConsumption": {
+    "status": "not_consumed",
+    "articlesPublished": 0,
+    "existingArticlesUpdated": 0,
+    "consumedQueueEntries": [],
+    "unconsumedQueueEntries": [
+      "arrow-4-first-flight-test-2026-12-02",
+      "nsc-hanukkah-events-abroad-warning-2026-12-02",
+      "idf-space-command-unmanned-ai-branch-2026-12-02",
+      "defense-exports-100-billion-five-year-projection-2026-12-02"
+    ],
+    "morningQueueStatus": "not_found_on_main",
+    "nextStep": "Before any publishing run, merge or reconcile the missing morning queue if it becomes available; then recheck each candidate's latest status and the live site for duplicates."
+  }
+}
