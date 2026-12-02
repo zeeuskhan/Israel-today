@@ -117,7 +117,7 @@
       "topic": "Israel's National Security Council warns that Hanukkah gatherings abroad could be targeted by Iran-linked groups or local actors and advises Israelis to attend only closed, secured events.",
       "category": "security_and_public_safety",
       "firstReportedAt": "2026-12-02T10:02:00+02:00",
-      "materiallyReportedAt": "2026-12-02T11:17:00+02:00",
+      "materiallyReportedAt": "2026-12-02T14:03:00+02:00",
       "sourceTimestamps": [
         {
           "source": "Walla",
@@ -143,6 +143,12 @@
           "localTime": "not stated in retrieved result",
           "url": "https://www.jns.org/news/israel-news/israels-national-security-council-says-terrorist-elements-may-target-chanukah-events",
           "role": "Additional same-day coverage of the NSC warning."
+        },
+        {
+          "source": "The Times of Israel, full report",
+          "publishedAt": "2026-12-02T14:03:00+02:00",
+          "url": "https://www.timesofisrael.com/israel-warns-hanukkah-events-abroad-may-be-terror-targets-1-year-after-bondi-massacre/",
+          "role": "Publishes the NSC's quoted warning: directed terror by Iran and proxies or local initiatives, possible exploitation of nearby demonstrations, and advice to attend only closed, secured venues."
         }
       ],
       "verificationStatus": "multi_outlet_attribution_to_official_nsc_warning_direct_gov_il_release_not_located",
@@ -333,8 +339,8 @@
         {
           "source": "The Times of Israel, citing Channel 12",
           "publishedAt": "2026-12-02T13:25:00+02:00",
-          "url": "https://www.timesofisrael.com/liveblog-december-02-2026/",
-          "role": "Summarizes the Channel 12 report and outstanding coalition arithmetic."
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/",
+          "role": "Cites a Channel 12 report that Eisenkot is seeking to swear in a government before his mandate expires Sunday, even without an agreement with UTJ."
         }
       ],
       "reason": "This is a reported negotiating plan, not an official announcement that a government has been formed or that a confidence vote is secured."
