@@ -7,13 +7,13 @@ function escapeXml(value: string) {
 }
 
 export async function GET() {
-  const items = [...articles].sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)).map((article) => `
+  const items = [...articles].sort((a, b) => Date.parse(b.updatedAt ?? b.publishedAt) - Date.parse(a.updatedAt ?? a.publishedAt)).map((article) => `
     <item>
       <title>${escapeXml(article.title)}</title>
       <link>${baseUrl}/articles/${article.slug}</link>
       <guid>${baseUrl}/articles/${article.slug}</guid>
       <description>${escapeXml(article.description)}</description>
-      <pubDate>${new Date(article.publishedAt).toUTCString()}</pubDate>
+      <pubDate>${new Date(article.updatedAt ?? article.publishedAt).toUTCString()}</pubDate>
       <category>${escapeXml(article.category)}</category>
     </item>`).join("");
   const xml = `<?xml version="1.0" encoding="UTF-8"?>

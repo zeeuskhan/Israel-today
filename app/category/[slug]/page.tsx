@@ -14,7 +14,7 @@ function formatPublishedDate(value: string) {
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return Object.values(categorySlugs).map((slug) => ({ slug }));
+  return [...new Set(articles.map((article) => article.category))].map((category) => ({ slug: categorySlugs[category] ?? category }));
 }
 
 export async function generateMetadata({ params, searchParams }: { params: Promise<{ slug: string }>; searchParams: Promise<{ page?: string }> }): Promise<Metadata> {
@@ -47,7 +47,7 @@ export default async function CategoryPage({ params, searchParams }: { params: P
 
   const items = articles
     .filter((article) => article.category === category || (category === "ביטחון" && article.category === "ביטחון ודיפלומטיה"))
-    .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
+    .sort((a, b) => Date.parse(b.updatedAt ?? b.publishedAt) - Date.parse(a.updatedAt ?? a.publishedAt));
 
   const pageSize = 10;
   const requestedPage = Math.max(1, Number.parseInt(query.page || "1", 10) || 1);

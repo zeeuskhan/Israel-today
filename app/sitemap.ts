@@ -6,7 +6,7 @@ const baseUrl = "https://todayisrael.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const latestArticleDate = articles.reduce(
-    (latest, article) => Math.max(latest, new Date(article.publishedAt).getTime()),
+    (latest, article) => Math.max(latest, new Date(article.updatedAt ?? article.publishedAt).getTime()),
     0
   );
 
@@ -30,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...articles.map((article) => ({
       url: `${baseUrl}/articles/${article.slug}`,
+      lastModified: new Date(article.updatedAt ?? article.publishedAt),
       changeFrequency: "daily" as const,
       priority: 0.8
     }))

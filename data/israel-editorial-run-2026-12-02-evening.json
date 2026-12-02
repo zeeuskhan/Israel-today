@@ -6,7 +6,7 @@
   "site": "https://todayisrael.vercel.app/",
   "repository": "zeeuskhan/Israel-today",
   "branch": "main",
-  "status": "awaiting_full_batch_preview_and_production_verification",
+  "status": "published_production_ready_category_routes_enhancement_pending",
   "research": {
     "stagedDraftsReviewed": 15,
     "stagedDraftsQualified": 14,
@@ -19,7 +19,7 @@
     "morningQueue": "not found on main"
   },
   "articlesPrepared": 20,
-  "articlesPublished": 0,
+  "articlesPublished": 20,
   "articlesSkipped": 1,
   "existingArticlesUpdated": 3,
   "publishedArticles": [
@@ -288,8 +288,17 @@
     "canonicalOpenGraphTwitterAndNewsArticleJsonLd": "existing page implementation retained and dateModified added for updated articles",
     "localNpmRunBuild": "not run; no local checkout available",
     "fixOnlyVercelPreview": "READY",
-    "fullBatchPreview": "pending",
-    "productionHttpChecks": "pending"
+    "fullBatchPreview": "READY",
+    "productionHttpChecks": {
+      "homepage": "Fetched successfully; Hebrew page metadata returned.",
+      "articlePages": "20 of 20 article URLs fetched successfully; each returned Hebrew title, canonical URL, index/follow robots, Open Graph and Twitter metadata.",
+      "sitemap": "Fetched successfully.",
+      "rss": "Fetched successfully.",
+      "newsSitemap": "Fetched successfully; all 20 new article URLs appeared in the news sitemap.",
+      "existingCategory": "/category/security fetched successfully.",
+      "newCategoryRoutes": "Pending dynamic category route correction and final deployment verification."
+    },
+    "productionBuild": "READY"
   },
   "limitations": [
     "No dated 2 December morning trend-queue file was present on main; the afternoon queue and a fresh final trend check were used.",
@@ -301,7 +310,20 @@
   "deployment": {
     "fixPreviewDeployment": "dpl_Q6BBVGYGUxCB71MYmQJW2wMUnKBt",
     "fixPreviewStatus": "READY",
-    "fullBatchPreviewStatus": "pending",
-    "productionStatus": "pending"
-  }
+    "fullBatchPreviewDeployment": "dpl_GyyEKA7MYcdLX6hbxvmFcZjZeZCZ",
+    "fullBatchPreviewStatus": "READY",
+    "productionDeploymentId": "dpl_GbuRFTPLg1tYvppx3kw12CtmUEVa",
+    "productionStatus": "READY",
+    "productionAlias": "https://todayisrael.vercel.app"
+  },
+  "commitSha": "4befa2571fea54e4f0acb95736d931c721585845",
+  "queueEntriesConsumed": [
+    "arrow-4-first-flight-test-2026-12-02",
+    "nsc-hanukkah-events-abroad-warning-2026-12-02",
+    "idf-space-command-unmanned-ai-branch-2026-12-02",
+    "defense-exports-100-billion-five-year-projection-2026-12-02",
+    "yosef-elron-elected-state-comptroller-2026-12-02",
+    "pope-leo-response-to-west-bank-church-attacks-2026-12-02",
+    "rubio-reiterates-no-immediate-iran-strike-2026-12-02"
+  ]
 }
