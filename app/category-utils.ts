@@ -1,3 +1,5 @@
+import { articles } from "./articles";
+
 export const categorySlugs: Record<string, string> = {
   "פוליטיקה": "politics",
   "חדשות מקומיות": "local-news",
@@ -13,10 +15,14 @@ export const categorySlugs: Record<string, string> = {
 };
 
 export function categoryPath(category: string): string {
-  const slug = categorySlugs[category];
-  return slug ? `/category/${slug}` : "/";
+  const slug = categorySlugs[category] ?? encodeURIComponent(category);
+  return `/category/${slug}`;
 }
 
 export function categoryFromSlug(slug: string): string | undefined {
-  return Object.entries(categorySlugs).find(([, value]) => value === slug)?.[0];
+  const mapped = Object.entries(categorySlugs).find(([, value]) => value === slug)?.[0];
+  if (mapped) return mapped;
+  let decoded = slug;
+  try { decoded = decodeURIComponent(slug); } catch {}
+  return articles.some((article) => article.category === decoded) ? decoded : undefined;
 }
