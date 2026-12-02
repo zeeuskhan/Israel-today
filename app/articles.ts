@@ -12013,7 +12013,6 @@ sourceNote: "הטענה על הביקור והשיחות מבוססת על של�
   "sourceNote": "הפרטים על החלטת הממשלה, המחאה וההרוג מיוחסים לדיווח Jerusalem Post. הכתבה אינה קובעת אחריות פלילית לאירועים מעבר למידע שפורסם."
 }
 ,
-[
   {
     "slug": "israel-demolishes-six-unauthorized-west-bank-outposts-december-2-2026",
     "category": "הגדה המערבית",
@@ -12747,7 +12746,6 @@ sourceNote: "הטענה על הביקור והשיחות מבוססת על של�
     ],
     "sourceNote": "הטענות מיוחסות לתלונת ADL כפי שדווחה בתקשורת. לא מדובר בממצאים סופיים של רשות חקירה."
   }
-]
 ];
 export function getArticle(slug: string) {
 return articles.find((article) => article.slug === slug);
