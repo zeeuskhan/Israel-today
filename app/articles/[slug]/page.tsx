@@ -28,6 +28,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: article.title,
       description: article.description,
       publishedTime: article.publishedAt,
+      ...(article.updatedAt ? { modifiedTime: article.updatedAt } : {}),
+      url: `${baseUrl}/articles/${article.slug}`,
       siteName: "Israel Today"
     },
     twitter: { card: "summary", title: article.title, description: article.description }
@@ -46,6 +48,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     headline: article.title,
     description: article.description,
     datePublished: article.publishedAt,
+    dateModified: article.updatedAt ?? article.publishedAt,
     inLanguage: article.language === "en" ? "en-US" : "he-IL",
     articleSection: article.category,
     keywords: article.keywords.join(", "),
@@ -104,7 +107,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <div className="article-category">{article.category}</div>
           <h1 itemProp="headline">{article.title}</h1>
           <p className="article-lead" itemProp="description">{article.intro}</p>
-          <div className="article-meta"><time dateTime={article.publishedAt} itemProp="datePublished">{isEnglish ? "Published: " : "פורסם: "}{new Intl.DateTimeFormat(isEnglish ? "en-US" : "he-IL", { timeZone: "Asia/Jerusalem", dateStyle: "long" }).format(new Date(article.publishedAt))}</time>　•　{article.readTime}　•　<Link href="/authors/editorial-team">{isEnglish ? "Israel Today Editorial Team" : "מערכת Israel Today"}</Link></div>
+          <div className="article-meta"><time dateTime={article.publishedAt} itemProp="datePublished">{isEnglish ? "Published: " : "פורסם: "}{new Intl.DateTimeFormat(isEnglish ? "en-US" : "he-IL", { timeZone: "Asia/Jerusalem", dateStyle: "long" }).format(new Date(article.publishedAt))}</time>{article.updatedAt ? <span>　•　{isEnglish ? "Updated: " : "עודכן: "}{new Intl.DateTimeFormat(isEnglish ? "en-US" : "he-IL", { timeZone: "Asia/Jerusalem", dateStyle: "long" }).format(new Date(article.updatedAt))}</span> : null}　•　{article.readTime}　•　<Link href="/authors/editorial-team">{isEnglish ? "Israel Today Editorial Team" : "מערכת Israel Today"}</Link></div>
           <ArticleActions />
           <div className="article-body">
             {article.sections.map((section) => (

@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "runDate": "2026-12-02",
+  "timezone": "Asia/Jerusalem",
+  "runWindow": "evening",
+  "site": "https://todayisrael.vercel.app/",
+  "repository": "zeeuskhan/Israel-today",
+  "branch": "main",
+  "status": "awaiting_full_batch_preview_and_production_verification",
+  "research": {
+    "stagedDraftsReviewed": 15,
+    "stagedDraftsQualified": 14,
+    "stagedDraftsSkipped": 1,
+    "afternoonQueueNewCandidatesReviewed": 4,
+    "afternoonQueueNewCandidatesSelected": 4,
+    "freshAdditionalStoriesVerified": 2,
+    "existingQueueUpdatesApplied": 3,
+    "existingQueueUpdatesHeld": 1,
+    "morningQueue": "not found on main"
+  },
+  "articlesPrepared": 20,
+  "articlesPublished": 0,
+  "articlesSkipped": 1,
+  "existingArticlesUpdated": 3,
+  "publishedArticles": [
+    {
+      "slug": "israel-demolishes-six-unauthorized-west-bank-outposts-december-2-2026",
+      "title": "צה״ל הודיע על הריסת שישה מאחזים לא מורשים ליד רמאללה",
+      "category": "הגדה המערבית",
+      "url": "https://todayisrael.vercel.app/articles/israel-demolishes-six-unauthorized-west-bank-outposts-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.reuters.com/world/middle-east/israeli-troops-demolish-six-settler-outposts-military-says-rare-west-bank-2026-12-02/"
+      ]
+    },
+    {
+      "slug": "jerusalem-haredi-protest-draft-arrest-water-cannon-december-2-2026",
+      "title": "עימותים בירושלים: המשטרה פיזרה מפגינים חרדים במכת״זית וברימוני הלם",
+      "category": "חברה ומשפט",
+      "url": "https://todayisrael.vercel.app/articles/jerusalem-haredi-protest-draft-arrest-water-cannon-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.timesofisrael.com/police-use-water-cannon-stun-grenades-on-haredi-protesters-outside-jerusalems-old-city/"
+      ]
+    },
+    {
+      "slug": "israel-high-court-overturns-haaretz-government-boycott-december-1-2026",
+      "title": "בג״ץ ביטל את החלטות הממשלה להפסיק פרסום ומינויים בעיתון הארץ",
+      "category": "משפט ודמוקרטיה",
+      "url": "https://todayisrael.vercel.app/articles/israel-high-court-overturns-haaretz-government-boycott-december-1-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.timesofisrael.com/high-court-rules-government-ban-on-haaretz-subscriptions-and-advertising-unlawful/",
+        "https://www.bizportal.co.il/takdin/news/article/20051221"
+      ]
+    },
+    {
+      "slug": "netanyahu-allies-rally-against-arab-backed-eisenkot-coalition-december-2-2026",
+      "title": "מפגינים מחו מול הכנסת נגד ממשלה שתישען על תמיכת מפלגות ערביות",
+      "category": "פוליטיקה",
+      "url": "https://todayisrael.vercel.app/articles/netanyahu-allies-rally-against-arab-backed-eisenkot-coalition-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.timesofisrael.com/thousands-of-right-wingers-protest-at-knesset-netanyahu-coalition-with-arabs-would-destroy-israel/amp/",
+        "https://www.reuters.com/world/israels-eisenkot-reaches-coalition-agreement-with-centre-right-political-party-2026-12-01/"
+      ]
+    },
+    {
+      "slug": "unifil-withdrawal-south-lebanon-security-vacuum-december-2-2026",
+      "title": "יוניפי״ל תפסיק את פעילותה בסוף השנה; צרפת בוחנת הצעה להמשך משימות מוגבלות",
+      "category": "לבנון וביטחון אזורי",
+      "url": "https://todayisrael.vercel.app/articles/unifil-withdrawal-south-lebanon-security-vacuum-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://apnews.com/article/c758141bda52c64f6d2822048b1c400c",
+        "https://unifil.unmissions.org/en/news/security-council-extends-unifils-mandate-resolution-2790-2025",
+        "https://unifil.unmissions.org/en/node/137577"
+      ]
+    },
+    {
+      "slug": "bezeq-saudi-gulf-internet-links-amid-iran-war-december-2-2026",
+      "title": "בזק מאשרת קשרים ישירים עם מדינות במפרץ, ובהן סעודיה",
+      "category": "כלכלה וטכנולוגיה",
+      "url": "https://todayisrael.vercel.app/articles/bezeq-saudi-gulf-internet-links-amid-iran-war-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.al-monitor.com/originals/2026/12/israels-bezeq-reveals-saudi-telecom-ties-amid-iran-war",
+        "https://www.reuters.com/world/middle-east/bezeq-israel-telecom-quarterly-profit-rises-fibre-subscribers-hit-1-million-2026-05-13/"
+      ]
+    },
+    {
+      "slug": "iran-tanker-sea-mine-strait-hormuz-shipping-risk-december-2-2026",
+      "title": "איראן טוענת: מכלית עלתה באש לאחר שפגעה במוקש במצר הורמוז",
+      "category": "איראן וביטחון ימי",
+      "url": "https://todayisrael.vercel.app/articles/iran-tanker-sea-mine-strait-hormuz-shipping-risk-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.reuters.com/world/middle-east/iran-says-tanker-catches-fire-after-hitting-sea-mine-strait-hormuz-2026-12-02/"
+      ]
+    },
+    {
+      "slug": "un-secretary-general-hopes-new-israeli-government-peace-talks-december-2-2026",
+      "title": "מזכ״ל האו״ם מקווה שהממשלה הבאה בישראל תאפשר חידוש שיחות שלום",
+      "category": "דיפלומטיה",
+      "url": "https://todayisrael.vercel.app/articles/un-secretary-general-hopes-new-israeli-government-peace-talks-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.reuters.com/world/middle-east/un-chief-says-he-hopes-peace-talks-with-new-israeli-government-2026-12-01/"
+      ]
+    },
+    {
+      "slug": "israel-winter-storm-gaza-displacement-camps-flood-risk-december-2-2026",
+      "title": "הסערה בישראל ובעזה: גשמים עזים והצפות, ויותר מ־20 אלף אוהלים שנפגעו ברצועה לפי דיווח",
+      "category": "מזג אוויר והומניטרי",
+      "url": "https://todayisrael.vercel.app/articles/israel-winter-storm-gaza-displacement-camps-flood-risk-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.jpost.com/environment-and-climate-change/article-916849",
+        "https://www.reuters.com/business/environment/heavy-rain-floods-tents-hospitals-war-battered-gaza-2026-12-02/",
+        "https://www.gov.il/BlobFolder/reports/sea-shore-2024/he/files_publications_environment_sea-shore-2024.pdf"
+      ]
+    },
+    {
+      "slug": "israel-yellow-line-gaza-barrier-idf-december-2-2026",
+      "title": "צה״ל השלים הקמת מכשול תעלה וסוללת עפר לאורך הקו הצהוב בדרום עזה",
+      "category": "ביטחון ועזה",
+      "url": "https://todayisrael.vercel.app/articles/israel-yellow-line-gaza-barrier-idf-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.timesofisrael.com/liveblog_entry/idf-completes-construction-of-yellow-line-barrier-in-southern-gaza/",
+        "https://www.jns.org/news/israel-news/idf-completes-yellow-line-barrier-in-southern-gaza"
+      ]
+    },
+    {
+      "slug": "uk-charity-hebron-yeshiva-donations-investigation-december-2-2026",
+      "title": "עמותה בריטית שמימנה ישיבה בחברון חדלה לפעול לאחר תחקיר הגרדיאן",
+      "category": "חדשות מהעולם היהודי",
+      "url": "https://todayisrael.vercel.app/articles/uk-charity-hebron-yeshiva-donations-investigation-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.theguardian.com/world/2026/dec/01/uk-charity-shuts-friends-of-yeshivat-shavei-hevron-illegal-israeli-settlement-school",
+        "https://www.timesofisrael.com/uk-charity-that-donated-to-hebron-yeshiva-shuttered-after-uk-newspaper-investigation/"
+      ]
+    },
+    {
+      "slug": "nova-survivors-online-marketplace-art-books-december-2-2026",
+      "title": "שורדי מסיבת נובה מקימים חנות מקוונת ליצירות, ספרים וסיפורים אישיים",
+      "category": "חברה וקהילה",
+      "url": "https://todayisrael.vercel.app/articles/nova-survivors-online-marketplace-art-books-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.timesofisrael.com/nova-survivors-showcase-art-books-and-stories-in-online-shop/"
+      ]
+    },
+    {
+      "slug": "us-senate-schumer-retains-democratic-leadership-israel-debate-december-2-2026",
+      "title": "צ׳אק שומר נבחר מחדש למנהיג הדמוקרטים בסנאט בהצבעה של 38 מול 12",
+      "category": "ארצות הברית וישראל",
+      "url": "https://todayisrael.vercel.app/articles/us-senate-schumer-retains-democratic-leadership-israel-debate-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://apnews.com/article/cd7901af20eab71fd9a282c3a7d665c4"
+      ]
+    },
+    {
+      "slug": "us-schools-antisemitism-civil-rights-complaint-december-2-2026",
+      "title": "ה־ADL הגיש תלונות פדרליות נגד שני מחוזות בתי ספר במסצ׳וסטס",
+      "category": "ארצות הברית וקהילות יהודיות",
+      "url": "https://todayisrael.vercel.app/articles/us-schools-antisemitism-civil-rights-complaint-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.adl.org/resources/press-release/adl-files-title-vi-complaints-against-massachusetts-school-districts"
+      ]
+    },
+    {
+      "slug": "arrow-4-first-flight-test-development-production-december-2-2026",
+      "title": "משרד הביטחון חושף: מיירט חץ 4 השלים ניסוי טיסה ראשון",
+      "category": "ביטחון וטכנולוגיה",
+      "url": "https://todayisrael.vercel.app/articles/arrow-4-first-flight-test-development-production-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.reuters.com/world/middle-east/israel-says-tests-new-arrow-4-missile-defence-system-success-2026-12-02/",
+        "https://www.timesofisrael.com/liveblog_entry/in-major-technological-leap-israel-completes-successful-flight-test-for-arrow-4-air-defense-system/",
+        "https://www.jns.org/news/israel-news/israel-says-arrow-4-interceptor-passes-first-flight-test",
+        "https://www.gov.il/en/pages/international-defensetech-conference-opens-at-tel-aviv-university-2-dec-2026"
+      ]
+    },
+    {
+      "slug": "israel-nsc-hanukkah-travel-warning-december-2-2026",
+      "title": "המל״ל מזהיר: אירועי חנוכה בחו״ל עלולים להיות יעד לפיגועים",
+      "category": "חברה וביטחון אישי",
+      "url": "https://todayisrael.vercel.app/articles/israel-nsc-hanukkah-travel-warning-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.gov.il/he/pages/spoke-hannukah21226",
+        "https://www.gov.il/en/pages/hanukkah2026",
+        "https://www.timesofisrael.com/liveblog_entry/israel-warns-that-hanukkah-events-abroad-may-be-terror-targets-a-year-after-bondi-massacre/"
+      ]
+    },
+    {
+      "slug": "idf-unmanned-ai-branch-space-division-december-2-2026",
+      "title": "צה״ל מקדם זרוע למערכות בלתי מאוישות ובינה מלאכותית לצד פיקוד חלל",
+      "category": "ביטחון וטכנולוגיה",
+      "url": "https://todayisrael.vercel.app/articles/idf-unmanned-ai-branch-space-division-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.timesofisrael.com/liveblog_entry/zamir-says-idf-advancing-new-space-command-robotics-and-ai-branch/",
+        "https://www.gov.il/en/pages/international-defensetech-conference-opens-at-tel-aviv-university-2-dec-2026"
+      ]
+    },
+    {
+      "slug": "israel-defense-exports-100-billion-five-year-projection-december-2-2026",
+      "title": "בכיר במשרד הביטחון הציג תחזית: יצוא הביטחון עשוי לעבור 100 מיליארד דולר בחמש שנים",
+      "category": "כלכלה ותעשייה ביטחונית",
+      "url": "https://todayisrael.vercel.app/articles/israel-defense-exports-100-billion-five-year-projection-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.timesofisrael.com/liveblog_entry/senior-defense-ministry-official-israel-on-track-to-reach-100-billion-in-defense-exports-over-the-next-5-years/",
+        "https://www.mod.gov.il/en/press-releases/press-room/all-time-defense-export-record-israel-crosses-the-19-billion-threshold",
+        "https://www.gov.il/en/pages/international-defensetech-conference-opens-at-tel-aviv-university-2-dec-2026"
+      ]
+    },
+    {
+      "slug": "glilot-capital-ai-hedge-fund-200-million-december-2-2026",
+      "title": "גלילות קפיטל משיקה קרן גידור המתמקדת בבינה מלאכותית, סייבר ותוכנה",
+      "category": "כלכלה וטכנולוגיה",
+      "url": "https://todayisrael.vercel.app/articles/glilot-capital-ai-hedge-fund-200-million-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.reuters.com/technology/israeli-venture-capital-firm-glilot-capital-launches-ai-focused-hedge-fund-2026-12-02/",
+        "https://glilotcapital.com/glilot-ai/"
+      ]
+    },
+    {
+      "slug": "israel-death-penalty-law-first-indictment-high-court-petition-december-2-2026",
+      "title": "בג״ץ לא הקפיא את הליך עונש המוות לאחר כתב האישום הראשון לפי ההסדר החדש",
+      "category": "משפט וזכויות אדם",
+      "url": "https://todayisrael.vercel.app/articles/israel-death-penalty-law-first-indictment-high-court-petition-december-2-2026",
+      "publishedAt": "2026-12-02T19:50:00+02:00",
+      "sources": [
+        "https://www.jpost.com/israel-news/article-916856",
+        "https://www.adalah.org/en/content/view/11759"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "slug": "israel-court-orders-idf-police-action-against-west-bank-settler-violence-december-2-2026",
+      "title": "בג״ץ דורש מצה״ל ומהמשטרה לפרט כיצד יגנו על פלסטינים מפני אלימות מתנחלים",
+      "reason": "המקור המרכזי מתוארך ל־24 בנובמבר 2026 ולא נמצא עדכון חדש ל־2 בדצמבר; הכתבה לא קודמה כדי לא לפרסם סיפור ישן כאילו הוא חדש."
+    }
+  ],
+  "updatedExistingArticles": [
+    {
+      "slug": "yosef-elron-state-comptroller-nomination-israel-nov-2026",
+      "updatedAt": "2026-12-02T19:50:00+02:00",
+      "reason": "הבחירה הסופית וההשבעה בכנסת; 106 בעד, 6 נגד, 4 נמנעים ו־4 לא השתתפו."
+    },
+    {
+      "slug": "west-bank-church-attacks-taybeh-aboud-december-2-2026",
+      "updatedAt": "2026-12-02T19:50:00+02:00",
+      "reason": "נוספה תגובת האפיפיור ליאו, תוך ייחוס ל־The Times of Israel/Reuters."
+    },
+    {
+      "slug": "netanyahu-iran-strike-us-support-december-2-2026",
+      "updatedAt": "2026-12-02T19:50:00+02:00",
+      "reason": "נוספו דברי מרקו רוביו כפי שדווחו ב־The Times of Israel, ללא הצגתם כהחלטה חדשה של הממשל."
+    }
+  ],
+  "queueEntriesToConsumeAfterProductionVerification": [
+    "arrow-4-first-flight-test-2026-12-02",
+    "nsc-hanukkah-events-abroad-warning-2026-12-02",
+    "idf-space-command-unmanned-ai-branch-2026-12-02",
+    "defense-exports-100-billion-five-year-projection-2026-12-02",
+    "yosef-elron-elected-state-comptroller-2026-12-02",
+    "pope-leo-response-to-west-bank-church-attacks-2026-12-02",
+    "rubio-reiterates-no-immediate-iran-strike-2026-12-02"
+  ],
+  "queueEntriesHeld": [
+    "southern-israel-flood-road-closures-2026-12-02"
+  ],
+  "validation": {
+    "sourceSchemaInspected": true,
+    "requiredFieldsChecked": true,
+    "hebrewContentChecked": true,
+    "uniqueSlugsChecked": true,
+    "homepageAndFeedsDerivedFromArticlesArray": true,
+    "canonicalOpenGraphTwitterAndNewsArticleJsonLd": "existing page implementation retained and dateModified added for updated articles",
+    "localNpmRunBuild": "not run; no local checkout available",
+    "fixOnlyVercelPreview": "READY",
+    "fullBatchPreview": "pending",
+    "productionHttpChecks": "pending"
+  },
+  "limitations": [
+    "No dated 2 December morning trend-queue file was present on main; the afternoon queue and a fresh final trend check were used.",
+    "No direct official transcript was located for the IDF AI/space remarks or the $100 billion export projection; both are attributed to the reporting outlet, and the export projection is explicitly labelled as a forecast.",
+    "No direct Vatican transcript or full US State Department transcript was located for the Pope and Rubio updates; both are attributed to the reporting outlet.",
+    "The afternoon flood-road-closure update was not consumed because a current police bulletin was not located and the reported route status is time-sensitive.",
+    "No documentary images were added; no image URLs were invented."
+  ],
+  "deployment": {
+    "fixPreviewDeployment": "dpl_Q6BBVGYGUxCB71MYmQJW2wMUnKBt",
+    "fixPreviewStatus": "READY",
+    "fullBatchPreviewStatus": "pending",
+    "productionStatus": "pending"
+  }
+}
