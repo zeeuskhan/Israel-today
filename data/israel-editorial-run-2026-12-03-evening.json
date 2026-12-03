@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-03",
+  "run": "evening-editorial-publishing",
+  "site": "https://todayisrael.vercel.app/",
+  "repository": "zeeuskhan/Israel-today",
+  "branch": "main",
+  "status": "completed_with_shortfall",
+  "targetNewArticles": 20,
+  "counts": {
+    "durableQueueRecordsReviewed": 11,
+    "newCandidatesPublished": 2,
+    "existingArticlesUpdated": 2,
+    "watchlistItemsHeld": 2,
+    "alreadyCoveredItemsLeftUntouched": 5,
+    "targetShortfall": 18
+  },
+  "publishedArticles": [
+    {
+      "slug": "netanya-daycare-owner-convicted-eight-toddlers-december-2-2026",
+      "title": "בעלת פעוטון בנתניה הורשעה בתקיפת שמונה פעוטות; גזר הדין ייקבע בהמשך",
+      "url": "https://todayisrael.vercel.app/articles/netanya-daycare-owner-convicted-eight-toddlers-december-2-2026",
+      "sources": [
+        "The Jerusalem Post",
+        "וואלה",
+        "ynet",
+        "News1"
+      ],
+      "note": "הרשעה בעקבות הודאה בהסדר טיעון; גזר הדין טרם ניתן. פרטי הילדים הושמטו."
+    },
+    {
+      "slug": "zehut-feiglin-independent-knesset-faction-december-3-2026",
+      "title": "מפלגת זהות של משה פייגלין השלימה פרישה מסיעת הציונות הדתית בכנסת",
+      "url": "https://todayisrael.vercel.app/articles/zehut-feiglin-independent-knesset-faction-december-3-2026",
+      "sources": [
+        "The Jerusalem Post",
+        "הודעת וידאו של מפלגת זהות כפי שצוטטה בדיווח"
+      ],
+      "note": "לא אותר מסמך כנסת פומבי המאשר את כל ההשלכות הפרוצדורליות; לא נטען לשינוי במספר המושבים."
+    }
+  ],
+  "updatedArticles": [
+    {
+      "slug": "eisenkot-bennett-coalition-government-december-2-2026",
+      "title": "משבר בקואליציה: שישה מחברי בנט ממשיכים בשיחות עם איזנקוט בנפרד",
+      "url": "https://todayisrael.vercel.app/articles/eisenkot-bennett-coalition-government-december-2-2026",
+      "sources": [
+        "Reuters",
+        "The Washington Post",
+        "Financial Times",
+        "Associated Press"
+      ]
+    },
+    {
+      "slug": "knesset-karhi-record-filibuster-broadcasting-law-december-2-2026",
+      "title": "ועדת הכנסת אישרה את ביטול רפורמת השידורים לקראת הקריאות הסופיות",
+      "url": "https://todayisrael.vercel.app/articles/knesset-karhi-record-filibuster-broadcasting-law-december-2-2026",
+      "sources": [
+        "The Jerusalem Post",
+        "Calcalist",
+        "Walla"
+      ],
+      "note": "אישור ועדה בלבד; ההצעה עדיין דורשת הצבעות סופיות במליאה."
+    }
+  ],
+  "withheld": [
+    {
+      "id": "israel-lebanon-military-talks-next-week-2026-12-03",
+      "reason": "לוח הזמנים דווח אך לא אושר על ידי ישראל, לבנון או המתווך האמריקאי; קיימים דיווחים סותרים."
+    },
+    {
+      "id": "egypt-conditions-next-israeli-government-relations-2026-12-03",
+      "reason": "דיווח המבוסס על מקור אנונימי יחיד; לא אותרה הודעה רשמית מצרית או אימות עצמאי נוסף."
+    }
+  ],
+  "batchAssessment": {
+    "newArticlesPublished": 2,
+    "existingStoriesUpdated": 2,
+    "unfilledNewArticleSlots": 18,
+    "explanation": "המאגר העמיד שני מועמדים חדשים מובחנים שעברו את סף האימות ושתי התפתחויות שהתאימו לעדכון כתבות קיימות. יתר הרשומות היו פריטים שכבר כוסו או נושאים שלא אושרו דיים. לא נוצרו כתבות מילוי."
+  },
+  "validation": {
+    "previewBuild": "READY",
+    "productionBuild": "READY",
+    "command": "npm run build (Next.js 15.5.10)",
+    "lintAndTypeCheck": "passed",
+    "staticPagesGenerated": 420,
+    "duplicateSlugCheck": "passed; 252 article slugs in final article index"
+  },
+  "production": {
+    "deploymentId": "dpl_GVSrZodbRNMgZp6wByANujx5h1yL",
+    "deploymentStatus": "READY",
+    "commit": "095698deb397c329de26decda1734b4ea9861968",
+    "alias": "https://todayisrael.vercel.app/"
+  },
+  "httpVerification": {
+    "successfulFetches": 12,
+    "fetchErrors": 0,
+    "checked": [
+      "homepage",
+      "two new article pages",
+      "two updated article pages",
+      "sitemap.xml",
+      "news-sitemap.xml",
+      "rss.xml",
+      "politics category",
+      "society-and-law category",
+      "politics-and-knesset category",
+      "robots.txt"
+    ],
+    "numericStatusCodes": "The page-fetch connector returned page content with no errors but did not expose numeric HTTP status codes."
+  },
+  "languageAndEditorial": {
+    "primaryLanguage": "Hebrew",
+    "rtl": "preserved",
+    "automaticEnglishToggle": "preserved",
+    "images": "No fabricated image assets or image URLs added.",
+    "sourcing": "Material claims are attributed; court sentencing and faction-registration details are qualified where primary documents were not retrieved."
+  },
+  "commits": {
+    "contentAndUpdates": "8d23a3ab8a1204467362514825c820ab87819e06",
+    "homepageOrder": "095698deb397c329de26decda1734b4ea9861968"
+  },
+  "queueEntriesConsumed": [
+    "zehut-feiglin-independent-knesset-faction-2026-12-03",
+    "netanya-daycare-owner-convicted-eight-toddlers-2026-12-02",
+    "broadcasting-reform-repeal-committee-approval-2026-12-03",
+    "bennett-faction-six-mks-independent-eisenkot-talks-2026-12-03"
+  ],
+  "queueEntriesRetained": [
+    "israel-lebanon-military-talks-next-week-2026-12-03",
+    "egypt-conditions-next-israeli-government-relations-2026-12-03"
+  ]
+}
