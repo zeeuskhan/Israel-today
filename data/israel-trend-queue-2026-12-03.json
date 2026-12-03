@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "runDate": "2026-12-03",
+  "timezone": "Asia/Jerusalem",
+  "scanType": "second_daily_afternoon_scan",
+  "scanTimestamp": "2026-12-03T15:42:00+02:00",
+  "scanWindowStart": null,
+  "scanWindowEnd": "2026-12-03T15:42:00+02:00",
+  "comparisonBasis": {
+    "morningQueueStatus": "not_found_on_main",
+    "expectedPath": "data/israel-trend-queue-2026-12-03.json",
+    "note": "No Dec. 3 morning queue or other Dec. 3 morning-scan file was present in the data directory on main. There were therefore no morning entries available to merge. This file records only afternoon findings and explicitly preserves the prior dated queues by leaving them untouched.",
+    "deduplicationFallback": "Checked data directory, Dec. 2 trend queue, Dec. 2 evening editorial run, and app/articles.ts on main. Exact and related site coverage was separated into new candidates, existing-story updates, and watchlist items."
+  },
+  "site": "https://todayisrael.vercel.app/",
+  "repository": "zeeuskhan/Israel-today",
+  "branch": "main",
+  "repositoryState": {
+    "checkedAt": "2026-12-03T15:42:00+02:00",
+    "articleIndexPath": "app/articles.ts",
+    "articleIndexChecked": true,
+    "articleCountAtCheck": 250,
+    "currentDatedQueueExistedBeforeScan": false,
+    "priorDatedQueueFound": "data/israel-trend-queue-2026-12-02.json",
+    "priorDatedQueueLeftUnchanged": true,
+    "morningEntriesPreserved": false,
+    "reasonMorningEntriesPreserved": "No Dec. 3 morning queue was found on main; no entries were available to merge."
+  },
+  "scanCoverage": {
+    "categoriesReviewed": [
+      "domestic affairs",
+      "security",
+      "diplomacy",
+      "government and politics",
+      "economy",
+      "technology and business",
+      "society",
+      "regional events"
+    ],
+    "sourcesReviewed": [
+      "The Times of Israel",
+      "The Jerusalem Post",
+      "Associated Press",
+      "Reuters",
+      "Financial Times",
+      "Calcalist",
+      "Walla",
+      "Knesset public news releases"
+    ],
+    "trendSignals": "Cross-outlet prominence, recency, live-update placement and repeated coverage; social chatter was not used as confirmation.",
+    "limitations": [
+      "No Dec. 3 morning queue was found, so direct morning-to-afternoon comparison was impossible.",
+      "The site homepage and sitemap were not independently verified during this run; deduplication used the current main-branch article index.",
+      "No fresh primary court document was located for the Netanya conviction; the conviction is reported by The Jerusalem Post as a court outcome.",
+      "No official Israeli, Lebanese or US confirmation of next week's Israel-Lebanon military meeting was located; the item remains watchlist-only.",
+      "No clearly qualifying new economy or technology candidate emerged in the sources reviewed after excluding items already covered on the site or reported the previous day."
+    ]
+  },
+  "newCandidates": [
+    {
+      "id": "zehut-feiglin-independent-knesset-faction-2026-12-03",
+      "topic": "Moshe Feiglin's Zehut party completed its split from the Religious Zionist Party faction and will operate as an independent Knesset faction.",
+      "category": "government_and_politics",
+      "firstReportedAt": "2026-12-03T00:32:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Jerusalem Post",
+          "publishedAt": "2026-12-03T00:32:00+02:00",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916920",
+          "role": "Reports the formal completion of the split, Feiglin's statement and the political context."
+        }
+      ],
+      "verificationStatus": "reported_by_reputable_outlet; party_video_statement_embedded; formal_knesset_filing_not_independently_located",
+      "primarySourceStatus": "A video statement attributed to Feiglin/Zehut is embedded in the report; a direct Knesset faction-change filing was not located in this scan.",
+      "suggestedArticleAngle": "Explain what the split changes procedurally in the 26th Knesset, why Zehut ran on a joint slate with Smotrich, whether the move changes committee representation or coalition arithmetic, and distinguish Feiglin's own claims about October 7 from independently established facts.",
+      "priority": "high",
+      "deduplication": "No Feiglin/Zehut split article found in app/articles.ts; distinct from general coalition-formation coverage.",
+      "caution": "Do not imply the split changes the total number of Knesset seats or automatically changes coalition support."
+    },
+    {
+      "id": "netanya-daycare-owner-convicted-eight-toddlers-2026-12-02",
+      "topic": "A Netanya daycare owner was convicted after admitting repeated assaults against eight toddlers under a plea agreement.",
+      "category": "society_and_justice",
+      "firstReportedAt": "2026-12-02T18:57:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Jerusalem Post",
+          "publishedAt": "2026-12-02T18:57:00+02:00",
+          "url": "https://www.jpost.com/israel-news/crime-in-israel/article-916897",
+          "role": "Reports the Magistrate's Court conviction, guilty plea, eight child victims and prosecution sentencing position."
+        }
+      ],
+      "verificationStatus": "court_outcome_reported_by_reputable_israeli_outlet; primary_judgment_not_located",
+      "primarySourceStatus": "The report identifies the court and outcome, but the underlying judgment or official court docket was not retrieved.",
+      "suggestedArticleAngle": "A careful explainer on the plea agreement, the court's conviction, the prohibition on childcare work, what remains for sentencing, and the limits of what the public record currently establishes.",
+      "priority": "high",
+      "deduplication": "No article matching this Netanya case, defendant or eight-toddler conviction found in app/articles.ts. Existing daycare or child-safety stories concern different cases and must not be conflated.",
+      "caution": "Use 'convicted after admitting' rather than merely 'suspected'; do not add graphic detail or infer a sentence that has not yet been imposed."
+    }
+  ],
+  "updatesToExistingArticles": [
+    {
+      "id": "broadcasting-reform-repeal-committee-approval-2026-12-03",
+      "topic": "The Knesset special committee approved repeal of Shlomo Karhi's broadcasting reform for second and third readings, six votes to zero, after Karhi was removed from the room.",
+      "targetExistingCoverage": "Existing Karhi filibuster / broadcasting-reform coverage in app/articles.ts",
+      "materiallyChangedAt": "2026-12-03T03:54:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Jerusalem Post",
+          "publishedAt": "2026-12-03T03:54:00+02:00",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916926",
+          "role": "Reports committee approval for second and third readings, vote count and Karhi's removal."
+        },
+        {
+          "source": "Calcalist",
+          "publishedAt": "2026-12-02T19:10:00+02:00",
+          "url": "https://www.calcalist.co.il/local_news/article/bke0httjqg",
+          "role": "Independent Israeli business-news report of the committee vote and removal."
+        },
+        {
+          "source": "Walla",
+          "publishedAt": "2026-12-02T19:44:00+02:00",
+          "url": "https://www.walla.co.il/news/politics/383964301",
+          "role": "Additional report of the committee vote and removal."
+        }
+      ],
+      "verificationStatus": "corroborated_by_three_israeli_outlets; official_knesset_release_for_this_final_committee_stage_not_located",
+      "suggestedUpdate": "Update the existing Karhi/broadcasting article rather than creating a duplicate. Clarify that committee approval sends the repeal bill to final plenum readings; it does not mean the repeal has already become law."
+    },
+    {
+      "id": "bennett-faction-six-mks-independent-eisenkot-talks-2026-12-03",
+      "topic": "All six lawmakers in Naftali Bennett's faction said they would negotiate independently with Gadi Eisenkot's Yashar party despite Bennett's rejection of a minority government relying on the Joint List.",
+      "targetExistingCoverage": "Existing Eisenkot/Bennett coalition-formation coverage in app/articles.ts",
+      "materiallyChangedAt": "2026-12-03",
+      "sourceTimestamps": [
+        {
+          "source": "The Washington Post",
+          "publishedAt": "2026-12-03 (exact publication time not displayed in retrieved result)",
+          "url": "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
+          "role": "Reports the six lawmakers' decision to negotiate independently and its possible effect on Eisenkot's path to a majority."
+        },
+        {
+          "source": "Financial Times",
+          "publishedAt": "2026-12-03 (exact publication time not displayed in retrieved result)",
+          "url": "https://www.ft.com/content/621f35b6-3d47-4836-83d7-fb3abf1440d6",
+          "role": "Corroborates the internal split and Bennett's stated conditions."
+        },
+        {
+          "source": "Associated Press",
+          "publishedAt": "2026-12-02 (exact publication time not displayed in retrieved result)",
+          "url": "https://apnews.com/article/c4089e0adcd2e751120e7f21deadbf83",
+          "role": "Provides the coalition arithmetic and Bennett's public opposition to a Joint List-backed government."
+        }
+      ],
+      "verificationStatus": "reported_by_two_major_international_outlets; lawmakers_independent_negotiation_claim_not_individually_verified_by_primary_statement",
+      "suggestedUpdate": "Update the existing coalition article with the reported independent negotiating stance of the six MKs. Recalculate seat arithmetic only from confirmed party/faction numbers and clearly distinguish negotiations from signed agreements or a confidence vote.",
+      "priority": "high"
+    }
+  ],
+  "watchlist": [
+    {
+      "id": "israel-lebanon-military-talks-next-week-2026-12-03",
+      "topic": "Israeli and Lebanese military representatives are reportedly expected to hold another round of US-mediated talks next week, with Hezbollah disarmament and southern Lebanon pilot zones on the agenda.",
+      "status": "disputed_schedule_unconfirmed_monitor_only",
+      "sourceTimestamps": [
+        {
+          "source": "The Times of Israel",
+          "publishedAt": "2026-12-03T01:08:00+02:00",
+          "url": "https://www.timesofisrael.com/liveblog_entry/israeli-lebanese-military-officials-to-meet-next-week-amid-extended-lull-in-talks/",
+          "role": "Cites a source familiar with the matter for a new round next week."
+        },
+        {
+          "source": "The Jerusalem Post",
+          "publishedAt": "2026-12-02T23:33:00+02:00",
+          "updatedAt": "2026-12-03T04:18:00+02:00",
+          "url": "https://www.jpost.com/israel-news/article-916919",
+          "role": "Reports the planned virtual meeting and describes the US-mediated track and pilot-zone proposal."
+        }
+      ],
+      "verificationStatus": "two_israeli_outlets_report_schedule; no_on_record_confirmation_by_israel_lebanon_or_us_found; a separate monitor report says Lebanese officials denied receiving an invitation",
+      "suggestedArticleAngle": "Only promote if a government, military or US mediator confirms the date and format, or if reliable independent reporting resolves the conflicting accounts. If covered before then, frame explicitly as a reported plan whose scheduling is disputed.",
+      "priority": "medium",
+      "caution": "Do not state the meeting is confirmed. Do not treat the proposed pilot-zone framework as an agreed implementation plan."
+    },
+    {
+      "id": "egypt-conditions-next-israeli-government-relations-2026-12-03",
+      "topic": "An Egyptian source reportedly outlined conditions for improving ties with Israel's next government, including commitment to the peace treaty and Gaza-related obligations.",
+      "status": "single_anonymous_source_monitor_only",
+      "sourceTimestamps": [
+        {
+          "source": "The Jerusalem Post",
+          "publishedAt": "2026-12-03 (exact publication time not displayed in retrieved result)",
+          "url": "https://www.jpost.com/israel-news",
+          "role": "Latest-news index lists the report and attributes the conditions to an Egyptian source speaking to Kan News."
+        }
+      ],
+      "verificationStatus": "single_anonymous_source_as_reported_by_one_outlet; original_Kan_News_report_and_official_Egyptian_statement_not_located",
+      "suggestedArticleAngle": "Monitor for an official Egyptian statement or independent confirmation; do not frame the reported conditions as Cairo's formal diplomatic position.",
+      "priority": "low"
+    }
+  ],
+  "alreadyCoveredOrSkipped": [
+    {
+      "id": "arrow-4-first-flight-test-2026-12-02",
+      "status": "already_covered_skip",
+      "reason": "The site index contains the Arrow 4 first-flight-test article added on Dec. 2."
+    },
+    {
+      "id": "israeli-startup-ora-75m-2026-12-02",
+      "status": "already_covered_skip",
+      "reason": "The site index contains the Ora $75 million funding article added on Dec. 2."
+    },
+    {
+      "id": "playtika-15-percent-layoffs-2026-12-02",
+      "status": "already_covered_skip",
+      "reason": "The site index contains the Playtika workforce-reduction article added on Dec. 2; today's scan did not find a clearly distinct verified material update."
+    },
+    {
+      "id": "winter-weather-flooding-2026-12-03",
+      "status": "existing_story_update_or_skip",
+      "reason": "Weather and flooding coverage already exists in the site index and Dec. 2 editorial run. No independently verified new impact detail suitable for a distinct article was established in this scan."
+    },
+    {
+      "id": "west-bank-church-attacks-investigation-2026-12-03",
+      "status": "existing_story_update_or_skip",
+      "reason": "The site already has a Dec. 2 article on attacks against West Bank churches and associated official responses. Police investigation developments belong in that story, not a duplicate."
+    }
+  ],
+  "publishing": {
+    "articlesPublished": 0,
+    "articlesUpdated": 0,
+    "siteContentChanged": false,
+    "onlyDurableQueueWritten": true
+  }
+}
