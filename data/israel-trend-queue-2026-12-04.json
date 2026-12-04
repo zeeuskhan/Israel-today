@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "runDate": "2026-12-04",
+  "timezone": "Asia/Jerusalem",
+  "scanType": "second_daily_afternoon_scan",
+  "scanTimestamp": "2026-12-04T14:54:51+02:00",
+  "scanWindowStart": null,
+  "scanWindowEnd": "2026-12-04T14:54:51+02:00",
+  "comparisonBasis": {
+    "morningQueueStatus": "not_found_on_main",
+    "expectedPath": "data/israel-trend-queue-2026-12-04-morning.json",
+    "note": "No Dec 4 morning queue was present on main. The previous Dec 3 afternoon queue exists at data/israel-trend-queue-2026-12-03.json. This file is append-only and does not modify any prior queue.",
+    "deduplicationFallback": "Checked the existing Dec 3 queue and current app/articles.ts index; existing stories are separated into update candidates or skipped."
+  },
+  "site": "https://todayisrael.vercel.app/",
+  "repository": "zeeuskhan/Israel-today",
+  "branch": "main",
+  "repositoryState": {
+    "checkedAt": "2026-12-04T14:54:51+02:00",
+    "articleIndexPath": "app/articles.ts",
+    "articleIndexChecked": true,
+    "articleCountAtCheck": 252,
+    "priorDatedQueueFound": "data/israel-trend-queue-2026-12-03.json",
+    "priorDatedQueueLeftUnchanged": true,
+    "morningEntriesPreserved": false,
+    "reasonMorningEntriesPreserved": "No Dec 4 morning queue was found on main."
+  },
+  "scanCoverage": {
+    "categoriesReviewed": [
+      "domestic affairs",
+      "security",
+      "diplomacy",
+      "government and politics",
+      "economy",
+      "technology and business",
+      "society",
+      "regional events"
+    ],
+    "sourcesReviewed": [
+      "F5 corporate press release",
+      "SEC filing",
+      "Central Bureau of Statistics",
+      "The Times of Israel",
+      "The Jerusalem Post",
+      "Globes",
+      "Ynet",
+      "i24NEWS",
+      "Associated Press"
+    ],
+    "trendSignals": "Cross-outlet prominence, same-day publication, live-update placement, official corporate/statistical announcements and multi-outlet coverage. Social posts were not treated as confirmation.",
+    "limitations": [
+      "No Dec 4 morning queue was present, so a direct comparison with morning entries was impossible.",
+      "Live site homepage and sitemap were not independently verified; duplicate checking used app/articles.ts on main.",
+      "No primary indictment document was retrieved for the Kafr Qasim case; two reputable Israeli outlets report the filing and quote the indictment.",
+      "The Electricity Authority's specific Jan 2027 tariff notice was not located on its official site; the 2.17% increase is therefore excluded from new candidates.",
+      "No sufficiently corroborated new regional security/diplomacy development emerged in this scan beyond continuing coalition and Lebanon-watch items."
+    ]
+  },
+  "newCandidates": [
+    {
+      "id": "f5-acquires-zenity-ai-agent-security-700m-2026-12-03",
+      "topic": "US-listed F5 announced an agreement to acquire Tel Aviv-based AI security company Zenity for approximately $700 million, subject to customary approvals.",
+      "category": "technology_and_business",
+      "firstReportedAt": "2026-12-03T00:00:00Z",
+      "sourceTimestamps": [
+        {
+          "source": "F5 official press release",
+          "publishedAt": "2026-12-03",
+          "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity",
+          "role": "Primary corporate announcement; confirms approximate $700m consideration and transaction conditions."
+        },
+        {
+          "source": "US SEC filing",
+          "publishedAt": "2026-12-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/exhibit991-december2026.htm",
+          "role": "Regulatory filing reproducing the company's announcement."
+        },
+        {
+          "source": "Globes",
+          "publishedAt": "2026-12-04T08:18:00+02:00",
+          "url": "https://en.globes.co.il/en/mador.aspx?fid=2",
+          "role": "Israeli business coverage of the acquisition."
+        }
+      ],
+      "verificationStatus": "confirmed_by_company_press_release_and_SEC_filing; deal_not_yet_closed",
+      "suggestedArticleAngle": "Explain Zenity's Israeli origins, what AI-agent security means, why F5 is buying it, the $700m purchase consideration versus employee-retention equity, regulatory conditions and what the deal signals for Israeli cybersecurity exits.",
+      "priority": "high",
+      "deduplication": "No Zenity acquisition story found in app/articles.ts; distinct from general AI-agent and Ora funding coverage.",
+      "caution": "Do not describe the acquisition as completed. Use approximately $700m purchase consideration, not $900m."
+    },
+    {
+      "id": "jerusalem-light-rail-l4-gilo-commercial-service-launch-2026-12-04",
+      "topic": "Jerusalem's L4 light-rail line began commercial service, linking HaTurim/Jaffa Road with Gilo through a 10-kilometer route and 22 stations.",
+      "category": "domestic_affairs_and_infrastructure",
+      "firstReportedAt": "2026-12-04T09:12:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "i24NEWS",
+          "publishedAt": "2026-12-04T09:12:00+02:00",
+          "url": "https://www.i24news.co.il/news/news/local/jerusalem-light-rail",
+          "role": "Same-day report that commercial service began."
+        },
+        {
+          "source": "The Jerusalem Post",
+          "publishedAt": "2026-12-04T10:28:00+02:00",
+          "url": "https://www.jpost.com/israel-news/article-917096",
+          "role": "Confirms launch, route, 22 stations and 12 new stations."
+        },
+        {
+          "source": "The Times of Israel",
+          "publishedAt": "2026-12-03T19:55:00+02:00",
+          "url": "https://www.timesofisrael.com/jerusalem-opening-new-light-rail-line-connecting-gilo-neighborhood-to-city-center/",
+          "role": "Advance report on the scheduled launch and route."
+        }
+      ],
+      "verificationStatus": "commercial_launch_reported_by_three_reputable_outlets; transport_ministry_joint_announcement_cited_in_prelaunch_coverage",
+      "suggestedArticleAngle": "A practical commuter guide: route, interchange points, 12 new stations, who benefits in Gilo and south Jerusalem, how the opening fits the Green Line and what service gaps remain.",
+      "priority": "high",
+      "deduplication": "Existing site article covers planning/selection of a different Jerusalem light-rail route; it does not cover the L4 commercial opening. Treat as a distinct operational milestone, not a duplicate of the planning story.",
+      "caution": "Verify operating hours, frequency and fare integration before publishing; do not infer service frequency from the launch announcement."
+    },
+    {
+      "id": "kafr-qasim-ramming-terror-indictment-2026-12-04",
+      "topic": "The Central District Attorney's Office filed terrorism-related charges against a 52-year-old man accused of deliberately ramming five Arab pedestrians in Kafr Qasim; prosecutors allege an anti-Arab motive and cite statements about revenge for October 7.",
+      "category": "society_and_justice",
+      "firstReportedAt": "2026-12-04T10:24:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Jerusalem Post",
+          "publishedAt": "2026-12-04T10:24:00+02:00",
+          "url": "https://www.jpost.com/israel-news/crime-in-israel/article-917097",
+          "role": "Reports indictment filed at Central District Court in Lod and charges alleged by prosecutors."
+        },
+        {
+          "source": "The Times of Israel",
+          "publishedAt": "2026-12-04T10:25:00+02:00",
+          "url": "https://www.timesofisrael.com/liveblog_entry/jewish-man-indicted-on-terror-charges-for-kafr-qasim-ramming-claimed-to-avenge-oct-7/",
+          "role": "Independent same-day report quoting the indictment and noting contrast with police's initial assessment."
+        }
+      ],
+      "verificationStatus": "indictment_filing_reported_by_two_reputable_israeli_outlets; primary_indictment_document_not_retrieved; allegations_not_adjudicated",
+      "suggestedArticleAngle": "Explain the change from the initial police assessment to the prosecution's terrorism allegations, the charges, the legal process and the importance of distinguishing indictment claims from proven guilt.",
+      "priority": "high",
+      "deduplication": "No Kafr Qasim ramming case article found in app/articles.ts; unrelated to the older Kafr Dahi mosque-arson story.",
+      "caution": "Use 'accused' and 'prosecutors allege'; the suspect's name is under gag order. Do not state guilt as established."
+    },
+    {
+      "id": "highway-6-north-extension-2b-nis-agreement-2026-12-04",
+      "topic": "The Finance Ministry announced a NIS 2 billion concession agreement with Shapir to extend Highway 6 north by approximately 22 kilometers from Somakh Interchange to Beit Ha'emek, with opening targeted for 2030.",
+      "category": "economy_and_infrastructure",
+      "firstReportedAt": "2026-12-04T02:59:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Jerusalem Post",
+          "publishedAt": "2026-12-04T02:59:00+02:00",
+          "url": "https://www.jpost.com/israel-news/article-917081",
+          "role": "Reports the Finance Ministry announcement, concessionaire, route, cost and 2030 target."
+        },
+        {
+          "source": "Finance Ministry announcement as quoted by JPost",
+          "publishedAt": "2026-12-03",
+          "url": "https://www.gov.il/en/departments/ministry_of_finance",
+          "role": "Primary ministry source is cited by the report; a direct project-specific release URL was not retrieved."
+        }
+      ],
+      "verificationStatus": "finance_ministry_announcement_reported_by_jpost; direct_project_release_url_not_independently_retrieved",
+      "suggestedArticleAngle": "What the 22-kilometer extension means for northern communities, toll-road users and freight; explain the concession model, reserved corridor for a future railway and the 2030 target.",
+      "priority": "medium",
+      "deduplication": "No Highway 6 Somakh–Beit Ha'emek extension article found in app/articles.ts.",
+      "caution": "Describe 2030 as the announced target, not a guaranteed opening date."
+    },
+    {
+      "id": "israel-average-wage-october-flash-estimate-2026-12-03",
+      "topic": "The CBS's October flash estimate put average gross monthly pay for Israeli employees at NIS 14,197, up 4.9% year over year, while salaried jobs rose 1.6% year over year.",
+      "category": "economy_and_labor",
+      "firstReportedAt": "2026-12-03T15:58:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "Israel Central Bureau of Statistics",
+          "publishedAt": "2026-12-03",
+          "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/390/26_26_390b.pdf",
+          "role": "Primary statistical release; includes September final figures and October flash estimates."
+        },
+        {
+          "source": "Globes",
+          "publishedAt": "2026-12-03T15:58:00+02:00",
+          "url": "https://en.globes.co.il/en/article-average-wage-in-israel-up-49-1001566200",
+          "role": "Explains October wage estimate and salaried-job count."
+        }
+      ],
+      "verificationStatus": "confirmed_by_CBS_primary_release; October_values_are_flash_estimates_based_on_partial_data",
+      "suggestedArticleAngle": "A data-led explainer on nominal wage growth versus inflation, why the October number is a preliminary flash estimate, employment counts and the difference between average pay and a typical worker's salary.",
+      "priority": "medium",
+      "deduplication": "No October 2026 average-wage article found in app/articles.ts. Avoid using the CBS final September average of NIS 14,528 as though it were the October estimate.",
+      "caution": "Clearly label October as a flash estimate and distinguish nominal wages from inflation-adjusted wages."
+    }
+  ],
+  "updatesToExistingArticles": [
+    {
+      "id": "eisenkot-coalition-talks-utj-rabbinical-approval-december-4-2026",
+      "topic": "Eisenkot's Yashar and UTJ reportedly reached a draft Haredi conscription framework after overnight talks, but it still requires approval from UTJ's senior rabbis; the Yashar faction reportedly remains divided over the terms and unity versus minority-government options.",
+      "targetExistingCoverage": "Existing Eisenkot/Bennett coalition-formation article(s) in app/articles.ts and Dec 3 queue",
+      "materiallyChangedAt": "2026-12-04T04:48:00+02:00",
+      "sourceTimestamps": [
+        {
+          "source": "The Jerusalem Post live updates",
+          "publishedAt": "2026-12-04T04:48:00+02:00",
+          "url": "https://www.jpost.com/israel-election-2026/2026-12-04/live-updates-917084",
+          "role": "Reports draft conscription framework, pending rabbinical approval and reported internal divisions."
+        },
+        {
+          "source": "Associated Press",
+          "publishedAt": "2026-12-04",
+          "url": "https://apnews.com/article/c3c451618d4538910a905083b0e44f83",
+          "role": "Independent current account of the Sunday deadline, UTJ rabbinical gatekeepers and coalition arithmetic."
+        },
+        {
+          "source": "The Times of Israel",
+          "publishedAt": "2026-12-03",
+          "url": "https://www.timesofisrael.com/the-daily-edition/2026-12-03/",
+          "role": "Prior-day context on faction split and reported draft exemption negotiations."
+        }
+      ],
+      "verificationStatus": "negotiations_and_deadline_corroborated_by_AP_and_israeli_outlets; exact_draft_text_and_rabbinical_approval_not_publicly_verified",
+      "suggestedUpdate": "Update existing coalition coverage only. Make clear that a negotiated framework is not yet a signed coalition agreement, enacted Basic Law or completed government formation. Recheck the Sunday mandate deadline and seat arithmetic before publication.",
+      "priority": "high"
+    }
+  ],
+  "watchlist": [
+    {
+      "id": "israel-electricity-tariff-2-17-percent-january-2027",
+      "topic": "Ynet reports the Electricity Authority announced a 2.17% electricity tariff increase from January 1, 2027, adding about NIS 8.60 monthly for an average household.",
+      "status": "reported_by_reputable_outlet_primary_authority_notice_not_located",
+      "sourceTimestamps": [
+        {
+          "source": "Ynet",
+          "publishedAt": "2026-12-03T14:06:00+02:00",
+          "url": "https://www.ynet.co.il/economy/article/rkchhg1gqg",
+          "role": "Reports the regulator's tariff decision and household impact."
+        }
+      ],
+      "verificationStatus": "single_major_outlet_report; specific_official_tariff_decision_not_found_on_Electricity_Authority_site",
+      "suggestedArticleAngle": "Promote only after locating the official tariff decision and tariff tables; then explain the January bill impact and the formula's currency, coal and network-cost components.",
+      "priority": "low"
+    }
+  ],
+  "alreadyCoveredOrSkipped": [
+    {
+      "id": "zenity-funding-or-ora-ai-platform",
+      "status": "distinct_not_duplicate",
+      "reason": "The new candidate concerns an acquisition of Zenity by F5, not the existing Ora funding story."
+    },
+    {
+      "id": "jerusalem-light-rail-route-planning",
+      "status": "related_existing_story_but_distinct_event",
+      "reason": "The existing article concerns planning/route selection; L4's actual commercial launch is a new service milestone."
+    },
+    {
+      "id": "coalition-bennett-faction-split",
+      "status": "existing_story_update",
+      "reason": "The six-MK split and negotiations were already covered in the Dec 3 queue; only the new UTJ draft-framework and approval developments are recorded as an update."
+    },
+    {
+      "id": "arrow-4-first-flight-test",
+      "status": "already_covered_skip",
+      "reason": "Arrow 4 first-flight-test article already exists in app/articles.ts; no separate candidate added."
+    },
+    {
+      "id": "anduril-tel-aviv-office-and-nvidia-ai-chips",
+      "status": "already_covered_or_previous-day-signal_skip",
+      "reason": "Prominent Dec 3 coverage, not a new Dec 4 development established in this scan."
+    }
+  ],
+  "publishing": {
+    "articlesPublished": 0,
+    "articlesUpdated": 0,
+    "siteContentChanged": false,
+    "onlyDurableQueueWritten": true
+  }
+}
