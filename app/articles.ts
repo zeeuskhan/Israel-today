@@ -14009,8 +14009,8 @@ sourceNote: "הטענה על הביקור והשיחות מבוססת על של�
     {"label": "The Knesset — official website and public parliamentary information", "url": "https://main.knesset.gov.il/"}
   ],
   "sourceNote": "הודעת הפרידה מיוחסת לסרטון של מפלגת זהות כפי שצוטט בדיווח The Jerusalem Post. לא אותר בסריקה זו מסמך רשמי של הכנסת המאשר את מלוא ההשלכות הפרוצדורליות; אין להסיק שינוי במספר המושבים או בתמיכה הקואליציונית."
-}
-},{
+},
+{
   "slug": "anduril-opens-tel-aviv-office-israel-defense-tech-december-3-2026",
   "category": "כלכלה וטכנולוגיה",
   "contentType": "news",
