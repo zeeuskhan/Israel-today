@@ -14437,7 +14437,7 @@ sourceNote: "הטענה על הביקור והשיחות מבוססת על של�
       }
     ],
     "sourceNote": "העובדות הדיוניות וסוגיות הדיון מבוססות על דיווח The Times of Israel מ-3 בדצמבר 2026 ועל הודעת עדאלה לקראת הדיון. טענות העותרים והמדינה מוצגות כעמדות צדדים; לא דווחה הכרעה סופית בעתירות."
-  }
+  },
 {
   "slug": "syria-sharaa-security-agreement-next-israeli-government-doha-forum-december-5-2026",
   "category": "ביטחון ומדיניות חוץ",
