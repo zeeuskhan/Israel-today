@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { articles } from "../articles";
+import { extraArticles } from "../articles-extra";
+const allArticles = [...articles, ...extraArticles];
 import { categoryPath } from "../category-utils";
 import Pagination from "../components/pagination";
 
@@ -22,7 +24,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   const query = (params.q || "").trim().slice(0, 100);
   const page = Math.max(1, Number.parseInt(params.page || "1", 10) || 1);
   const term = normalize(query);
-  const results = term ? articles.filter((article) => {
+  const results = term ? allArticles.filter((article) => {
     const haystack = normalize([
       article.title, article.description, article.intro, article.category,
       ...article.keywords, ...article.sections.flatMap((section) => [section.heading, ...section.paragraphs])
