@@ -40,6 +40,6 @@ Sources:
 - https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-917379
 - https://www.timesofisrael.com/off-duty-soldier-expected-to-be-charged-for-shooting-palestinian-in-west-bank-village/
 - https://www.timesofisrael.com/schumer-hails-eisenkot-government-as-real-opportunity-to-reset-strained-us-israel-ties/
-- https://www.idf.il/
+- https://www.idf.il/%D7%90%D7%AA%D7%A8-%D7%99%D7%97%D7%99%D7%93%D7%95%D7%AA/%D7%99%D7%95%D7%9E%D7%9F-%D7%94%D7%9E%D7%9C%D7%97%D7%9E%D7%94/%D7%99%D7%95%D7%9E%D7%9F-%D7%94%D7%9E%D7%9C%D7%97%D7%9E%D7%94-%D7%94%D7%9E%D7%AA%D7%A2%D7%93%D7%9B%D7%9F-%D7%9B%D7%9C-%D7%94%D7%A2%D7%93%D7%9B%D7%95%D7%A0%D7%99%D7%9D-%D7%94%D7%AA%D7%99%D7%A2%D7%95%D7%93%D7%99%D7%9D-%D7%9C%D7%95%D7%97%D7%9E%D7%99%D7%9D-%D7%9E%D7%98%D7%95%D7%A1%D7%99%D7%9D-%D7%AA%D7%9E%D7%95%D7%A0%D7%AA-%D7%94%D7%9E%D7%A6%D7%91/
 - https://pubmed.ncbi.nlm.nih.gov/43085360/
 - https://www.weizmann-usa.org/news-media/news-releases/knock-knock-who-s-there/
