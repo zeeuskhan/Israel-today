@@ -1,11 +1,13 @@
 import type { MetadataRoute } from "next";
 import { articles } from "./articles";
+import { extraArticles } from "./articles-extra";
+const allArticles = [...articles, ...extraArticles];
 import { categoryPath } from "./category-utils";
 
 const baseUrl = "https://todayisrael.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const latestArticleDate = articles.reduce(
+  const latestArticleDate = allArticles.reduce(
     (latest, article) => Math.max(latest, new Date(article.updatedAt ?? article.publishedAt).getTime()),
     0
   );
@@ -23,12 +25,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly" as const,
       priority: 0.3
     })),
-    ...Array.from(new Set(articles.map((article) => article.category))).filter((category) => articles.filter((article) => article.category === category || (category === "ביטחון" && article.category === "ביטחון ודיפלומטיה")).length >= 2).map((category) => ({
+    ...Array.from(new Set(allArticles.map((article) => article.category))).filter((category) => allArticles.filter((article) => article.category === category || (category === "ביטחון" && article.category === "ביטחון ודיפלומטיה")).length >= 2).map((category) => ({
       url: `${baseUrl}${categoryPath(category)}`,
       changeFrequency: "daily" as const,
       priority: 0.7
     })),
-    ...articles.map((article) => ({
+    ...allArticles.map((article) => ({
       url: `${baseUrl}/articles/${article.slug}`,
       lastModified: new Date(article.updatedAt ?? article.publishedAt),
       changeFrequency: "daily" as const,
