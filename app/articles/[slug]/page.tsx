@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { articles, getArticle } from "../../articles";
+import { extraArticles } from "../../articles-extra";
+const allArticles = [...articles, ...extraArticles];
+const getAnyArticle = (slug: string) => getArticle(slug) ?? extraArticles.find((article) => article.slug === slug);
 import { categoryPath } from "../../category-utils";
 import { notFound } from "next/navigation";
 import ArticleActions from "../../components/article-actions";
@@ -10,12 +13,12 @@ const baseUrl = "https://todayisrael.vercel.app";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return articles.map((article) => ({ slug: article.slug }));
+  return allArticles.map((article) => ({ slug: article.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  const article = getArticle(slug);
+  const article = getAnyArticle(slug);
   if (!article) return {};
   return {
     title: article.title,
@@ -38,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const article = getArticle(slug);
+  const article = getAnyArticle(slug);
   if (!article) notFound();
   const isEnglish = article.language === "en";
 
@@ -67,7 +70,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   };
   // Rank related stories by shared keywords first, then by category and recency.
   const articleKeywords = new Set(article.keywords.map((keyword) => keyword.trim().toLocaleLowerCase("he")));
-  const relatedArticles = articles
+  const relatedArticles = allArticles
     .filter((candidate) => candidate.slug !== article.slug)
     .map((candidate) => {
       const sharedKeywords = candidate.keywords.filter((keyword) =>
