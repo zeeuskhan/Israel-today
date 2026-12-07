@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { articles } from "./articles";
+import { extraArticles } from "./articles-extra";
 import { categoryPath } from "./category-utils";
 import Pagination from "./components/pagination";
 
@@ -21,7 +22,7 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
   };
 }
 
-const sortedArticles = [...articles].sort((a, b) => Date.parse(b.updatedAt ?? b.publishedAt) - Date.parse(a.updatedAt ?? a.publishedAt));
+const sortedArticles = [...articles, ...extraArticles].sort((a, b) => Date.parse(b.updatedAt ?? b.publishedAt) - Date.parse(a.updatedAt ?? a.publishedAt));
 const lead = sortedArticles[0];
 const PAGE_SIZE = 12;
 
