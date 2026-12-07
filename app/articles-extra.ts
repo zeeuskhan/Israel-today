@@ -174,7 +174,7 @@ export const extraArticles: Article[] = [
       ]}
     ],
     sources: [
-      { label: "צה״ל — יומן המלחמה, 7 בדצמבר 2026: ראש הזרוע הצבאית של חמאס שלקח חלק בחטיפת אורון שאול", url: "https://www.idf.il/" },
+      { label: "צה״ל — יומן המלחמה, 7 בדצמבר 2026: ראש הזרוע הצבאית של חמאס שלקח חלק בחטיפת אורון שאול", url: "https://www.idf.il/%D7%90%D7%AA%D7%A8-%D7%99%D7%97%D7%99%D7%93%D7%95%D7%AA/%D7%99%D7%95%D7%9E%D7%9F-%D7%94%D7%9E%D7%9C%D7%97%D7%9E%D7%94/%D7%99%D7%95%D7%9E%D7%9F-%D7%94%D7%9E%D7%9C%D7%97%D7%9E%D7%94-%D7%94%D7%9E%D7%AA%D7%A2%D7%93%D7%9B%D7%9F-%D7%9B%D7%9C-%D7%94%D7%A2%D7%93%D7%9B%D7%95%D7%A0%D7%99%D7%9D-%D7%94%D7%AA%D7%99%D7%A2%D7%95%D7%93%D7%99%D7%9D-%D7%9C%D7%95%D7%97%D7%9E%D7%99%D7%9D-%D7%9E%D7%98%D7%95%D7%A1%D7%99%D7%9D-%D7%AA%D7%9E%D7%95%D7%A0%D7%AA-%D7%94%D7%9E%D7%A6%D7%91/" },
       { label: "The Times of Israel — Slain head of Hamas's military wing took part in abduction of Oron Shaul, 7 December 2026", url: "https://www.timesofisrael.com/liveblog_entry/slain-head-of-hamass-military-wing-took-part-in-abduction-holding-of-idf-soldier-oron-shauls-body/" },
       { label: "Reuters — Israeli military kills chief of Hamas's armed wing in Gaza strike, 6 December 2026", url: "https://www.dawn.com/news/2049440" }
     ],
