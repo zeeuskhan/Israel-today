@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articles } from "../../articles";
+import { extraArticles } from "../../articles-extra";
+const allArticles = [...articles, ...extraArticles];
 import { categoryFromSlug, categoryPath, categorySlugs } from "../../category-utils";
 import Pagination from "../../components/pagination";
 
@@ -14,7 +16,7 @@ function formatPublishedDate(value: string) {
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return [...new Set(articles.map((article) => article.category))].map((category) => ({ slug: categorySlugs[category] ?? category }));
+  return [...new Set(allArticles.map((article) => article.category))].map((category) => ({ slug: categorySlugs[category] ?? category }));
 }
 
 export async function generateMetadata({ params, searchParams }: { params: Promise<{ slug: string }>; searchParams: Promise<{ page?: string }> }): Promise<Metadata> {
@@ -23,7 +25,7 @@ export async function generateMetadata({ params, searchParams }: { params: Promi
   const page = Math.max(1, Number.parseInt(query.page || "1", 10) || 1);
   const category = categoryFromSlug(slug);
   if (!category) return {};
-  const articleCount = articles.filter((article) => article.category === category || (category === "ביטחון" && article.category === "ביטחון ודיפלומטיה")).length;
+  const articleCount = allArticles.filter((article) => article.category === category || (category === "ביטחון" && article.category === "ביטחון ודיפלומטיה")).length;
   return {
     robots: articleCount < 2 ? { index: false, follow: true } : { index: true, follow: true },
     title: `חדשות ${category} בישראל — עדכונים וכתבות`,
