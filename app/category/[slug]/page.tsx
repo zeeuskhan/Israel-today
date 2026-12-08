@@ -47,7 +47,7 @@ export default async function CategoryPage({ params, searchParams }: { params: P
   const category = categoryFromSlug(slug);
   if (!category) notFound();
 
-  const items = articles
+  const items = allArticles
     .filter((article) => article.category === category || (category === "ביטחון" && article.category === "ביטחון ודיפלומטיה"))
     .sort((a, b) => Date.parse(b.updatedAt ?? b.publishedAt) - Date.parse(a.updatedAt ?? a.publishedAt));
 
