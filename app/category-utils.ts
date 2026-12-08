@@ -1,4 +1,5 @@
 import { articles } from "./articles";
+import { extraArticles } from "./articles-extra";
 
 export const categorySlugs: Record<string, string> = {
   "פוליטיקה": "politics",
@@ -24,5 +25,5 @@ export function categoryFromSlug(slug: string): string | undefined {
   if (mapped) return mapped;
   let decoded = slug;
   try { decoded = decodeURIComponent(slug); } catch {}
-  return articles.some((article) => article.category === decoded) ? decoded : undefined;
+  return [...articles, ...extraArticles].some((article) => article.category === decoded) ? decoded : undefined;
 }
