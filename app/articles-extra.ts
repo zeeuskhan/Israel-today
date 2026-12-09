@@ -366,7 +366,6 @@ export const extraArticles: Article[] = [
     sourceNote: "עצם הרכישה והצטרפות המייסדים והעובדים מבוססות על דיווחי CTech ו־The Jerusalem Post. שווי של כ־100 מיליון דולר הוא הערכה שדווחה בתקשורת ואינו מחיר רשמי שאושר בידי החברות. פרטים שלא פורסמו מסומנים במפורש כלא ידועים."
   }
 ,
-[
   {
     "slug": "redefine-meat-recall-beef-mince-plastic-december-7-2026",
     "category": "צרכנות וחברה",
@@ -599,5 +598,4 @@ export const extraArticles: Article[] = [
     ],
     "sourceNote": "הפרטים על תנאי האישור והעדות מיוחסים ל־AP ולדיווח Globes. התנאים החסויים אינם מוצגים כעובדות מלאות; לא נטען כי אנבידיה הפרה חוק או העבירה טכנולוגיה שלא כדין."
   }
-]
 ];
