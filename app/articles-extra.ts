@@ -654,8 +654,8 @@ export const extraArticles: Article[] = [
       {"label": "Funder — הסכמי אגירת אנרגיה ואספקת חשמל ל־20 שנה, 9 בדצמבר 2026", "url": "https://www.funder.co.il/article/217402"}
     ],
     "sourceNote": "הנתונים על ההסכמים, הקיבולת והיקף החשמל מבוססים על הודעת nGrid ועל דיווחי Globes, Bizportal ו־Funder. הסכומים מוצגים כתחזית לשווי אספקת חשמל לאורך 20 שנה, ולא כהכנסה או רווח שכבר מומשו. לא נוספה תמונה משום שלא אומת רישיון שימוש בתמונה עיתונאית."
-  }
-    {
+  },
+  {
     "slug": "lapid-first-diplomatic-calls-us-eu-gulf-december-11-2026",
     "category": "דיפלומטיה ויחסי חוץ",
     "contentType": "news",
