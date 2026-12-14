@@ -86,7 +86,6 @@
 2. `lapid-gaza-humanitarian-west-bank-policy-december-14-2026` — לפיד: הסבל בעזה אינו מחזק את ביטחון ישראל; אין כרגע אופק למדינה פלסטינית
 3. `lapid-jordan-egypt-diplomatic-calls-board-peace-december-2026` — לפיד שוחח עם שרי החוץ של ירדן ומצרים: ירושלים מבקשת לפתוח ערוץ אזורי חדש
 4. `von-der-leyen-eisenkot-eu-israel-reset-december-2026` — האיחוד האירופי מאותת על התחלה חדשה מול ישראל: פון דר ליין שוחחה עם איזנקוט
-5. `european-lawmakers-israel-relations-jerusalem-summit-december-2026` — היחסים עם אירופה במבחן: מחוקקים זרים מתווכחים על מדיניות ישראל ועל התמיכה בה
 6. `israel-defense-budget-185-billion-coalition-pact-december-2026` — תקציב הביטחון עשוי להגיע ל־185 מיליארד שקל: האוצר מזהיר מפגיעה בתקציב האזרחי
 7. `israel-reserve-duty-war-cost-269-billion-december-2026` — עלות שירות המילואים מאז המלחמה: האוצר מעריך שהנטל יגיע ל־269 מיליארד שקל עד סוף העשור
 8. `israel-state-budget-conscription-law-condition-december-2026` — התקציב הבא תלוי בחוק השירות: ההסכם הקואליציוני קובע לוח זמנים לחקיקה
