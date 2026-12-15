@@ -3308,5 +3308,864 @@ export const extraArticles: Article[] = [
       }
     ],
     "sourceNote": "המינוי מיוחס להודעת בית המלוכה המרוקני כפי שדווחה ב־Reuters, Al Jazeera ו־Euronews. ההסכמה לשדרוג הנציגויות קדמה למינוי; אין לטעון כי כל שלבי פתיחת השגרירויות הושלמו."
-  }
+  },
+{
+  "slug": "eu-israel-reset-kallas-lapid-december-15-2026",
+  "category": "דיפלומטיה ויחסי חוץ",
+  "contentType": "news",
+  "title": "האיחוד האירופי מאותת על פתיחת דף חדש עם ממשלת איזנקוט",
+  "description": "קאיה קאלאס בירושלים הציגה הזדמנות לשיקום היחסים, לצד דרישות בנושא עזה ואלימות מתנחלים.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "האיחוד האירופי",
+    "ישראל",
+    "קאיה קאלאס",
+    "יאיר לפיד"
+  ],
+  "intro": "ביקורה של קאיה קאלאס בירושלים מסמן ניסיון לפתוח פרק חדש ביחסים עם ממשלת גדי איזנקוט. קאלאס ולפיד הציגו נכונות לחידוש שיתוף הפעולה, אך הבהירו שהשיקום תלוי גם במדיניות בשטח.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "קאלאס הזכירה את הקשרים הכלכליים והמדעיים בין הצדדים. לפיד הציג את אירופה כעדיפות מדינית, אך הפערים בנוגע לעזה ולהתנחלויות לא נעלמו."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "קאלאס הזמינה את לפיד לבריסל בינואר. מדובר בהזדמנות לפתיחת ערוץ חדש ולא בהסכם שכבר נחתם."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters — EU foreign policy chief visits Israel",
+      "url": "https://www.reuters.com/world/middle-east/eu-foreign-policy-chief-visits-israel-sees-chance-improve-relations-2026-12-15/"
+    },
+    {
+      "label": "EEAS — Kallas and Lapid press conference",
+      "url": "https://www.eeas.europa.eu/eeas/israel-press-conference-high-representativevice-president-kaja-kallas-and-yair-lapid-minister_en"
+    }
+  ],
+  "sourceNote": "הצהרות קאלאס ולפיד מיוחסות לתמליל EEAS ולדיווח Reuters."
+},
+{
+  "slug": "eu-horizon-israel-accelerator-pause-december-15-2026",
+  "category": "טכנולוגיה ומחקר",
+  "contentType": "news",
+  "title": "דיווח: האיחוד מקפיא את המהלך להגבלת ישראל בתוכנית Horizon",
+  "description": "לפי דיווח בישראל, הוקפא זמנית המהלך להגבלת השתתפות ישראל במסלול מימון לסטארט־אפים.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "Horizon Europe",
+    "האיחוד האירופי",
+    "ישראל",
+    "מימון מחקר"
+  ],
+  "intro": "לפי דיווח Channel 12 שצוטט ב־The Times of Israel, האיחוד השהה את המאמצים להגביל את השתתפות ישראל במסלול Accelerator של מועצת החדשנות האירופית. אין מדובר בהחלטה משפטית סופית.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "הדיון עסק באפשרות להוציא את ישראל ממסלול מימון לחברות בתחומי רחפנים, סייבר ובינה מלאכותית. הצעה קודמת לא השיגה רוב ב־2025."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "חברות צריכות להסתמך על תנאי הקול הקורא והודעות הנציבות. עד לפרסום רשמי יש לתאר את המהלך כהקפאה מדווחת ולא כביטול סופי."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Times of Israel — EU reportedly suspending efforts to boot Israel from research funding program",
+      "url": "https://www.timesofisrael.com/liveblog_entry/eu-reportedly-suspending-efforts-to-boot-israel-from-research-funding-program/"
+    },
+    {
+      "label": "Reuters — EU foreign policy chief visits Israel",
+      "url": "https://www.reuters.com/world/middle-east/eu-foreign-policy-chief-visits-israel-sees-chance-improve-relations-2026-12-15/"
+    }
+  ],
+  "sourceNote": "ההקפאה מיוחסת לדיווח Channel 12 כפי שצוטט ב־ToI; Reuters מאמת את הפגישה אך לא את ההחלטה על Horizon."
+},
+{
+  "slug": "lapid-settler-violence-west-bank-policy-shift-december-15-2026",
+  "category": "דיפלומטיה וביטחון",
+  "contentType": "news",
+  "title": "לפיד: אלימות מתנחלים בגדה מביישת את ישראל — הממשלה מבטיחה לפעול",
+  "description": "שר החוץ הכיר בביקורת האירופית על אלימות מתנחלים. המבחן הוא אכיפה בשטח.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "יאיר לפיד",
+    "אלימות מתנחלים",
+    "הגדה המערבית",
+    "ישראל והאיחוד"
+  ],
+  "intro": "שר החוץ יאיר לפיד אמר כי אלימות מתנחלים נגד פלסטינים בגדה היא תופעה שישראל חייבת להתמודד איתה. הדברים נאמרו במהלך ביקור קאיה קאלאס בירושלים כחלק מניסיון לשקם את היחסים עם אירופה.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "לפי The Guardian ו־Reuters, לפיד תיאר את האלימות כבעיה שמביישת את ישראל והתחייב שהממשלה תטפל בה. קאלאס בירכה על ההתחייבות אך דרשה שינוי מוחשי."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "המדדים יהיו חקירות, כתבי אישום כאשר קיימות ראיות והגנה על קהילות בסיכון. לא הוצגה תוכנית אכיפה מפורטת."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Guardian — New Israeli foreign minister says settler violence ‘brings shame on us’",
+      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame"
+    },
+    {
+      "label": "Reuters — EU foreign policy chief visits Israel",
+      "url": "https://www.reuters.com/world/middle-east/eu-foreign-policy-chief-visits-israel-sees-chance-improve-relations-2026-12-15/"
+    },
+    {
+      "label": "EEAS — Kallas and Lapid press conference",
+      "url": "https://www.eeas.europa.eu/eeas/israel-press-conference-high-representativevice-president-kaja-kallas-and-yair-lapid-minister_en"
+    }
+  ],
+  "sourceNote": "הציטוטים מיוחסים ל־Guardian, Reuters ולתמליל EEAS. הכתבה מבחינה בין התחייבות לבין תוצאות אכיפה."
+},
+{
+  "slug": "kallas-ramallah-pa-elections-eu-aid-december-15-2026",
+  "category": "דיפלומטיה אזורית",
+  "contentType": "news",
+  "title": "קאלאס ברמאללה: עיכוב הבחירות הפלסטיניות ישפיע על הסיוע האירופי",
+  "description": "שרת החוץ של האיחוד קשרה בין רפורמות ובחירות לבין הדיון על הסיוע העתידי.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "קאיה קאלאס",
+    "רמאללה",
+    "הרשות הפלסטינית",
+    "בחירות פלסטיניות",
+    "סיוע אירופי"
+  ],
+  "intro": "לאחר ביקורה בירושלים נפגשה קאיה קאלאס עם ראש הממשלה הפלסטיני מוחמד מוסטפא ברמאללה. היא הזהירה כי דחיית הבחירות תשפיע על הדיונים לגבי הסיוע הכספי העתידי של האיחוד.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "לפי AFP שצוטט ב־ToI, הדיונים על הסיוע כבר מתנהלים והתקדמות ברפורמות ובקיום בחירות תשפיע על ההחלטות. היא לא הודיעה על הפסקת סיוע מיידית."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "לא פורסמה החלטה סופית על היקף הסיוע. דברי קאלאס מתארים שיקולים לדיונים עתידיים ולא סנקציה שכבר נכנסה לתוקף."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Times of Israel / AFP — Visiting Ramallah, EU top diplomat warns election delay will impact future aid",
+      "url": "https://www.timesofisrael.com/liveblog_entry/visiting-ramallah-eu-top-diplomat-warns-delay-in-palestinian-election-will-impact-future-aid/"
+    },
+    {
+      "label": "EEAS — Kallas and Lapid press conference",
+      "url": "https://www.eeas.europa.eu/eeas/israel-press-conference-high-representativevice-president-kaja-kallas-and-yair-lapid-minister_en"
+    },
+    {
+      "label": "NAMPA / AFP — EU top diplomat tells PA election delay to impact future aid",
+      "url": "https://www.nampa.org/text/23091259"
+    }
+  ],
+  "sourceNote": "דברי קאלאס מיוחסים ל־AFP ולתמליל EEAS. אין דיווח על הפסקת סיוע."
+},
+{
+  "slug": "trump-eisenkot-meeting-iran-policy-december-15-2026",
+  "category": "יחסי ישראל וארצות הברית",
+  "contentType": "news",
+  "title": "טראמפ מצפה לפגוש את איזנקוט בשבוע הבא: איראן במרכז השיחה",
+  "description": "נשיא ארה״ב אמר כי הוא מצפה לפגישה עם ראש הממשלה והעריך שמדיניותו כלפי איראן דומה לזו של נתניהו.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "דונלד טראמפ",
+    "גדי איזנקוט",
+    "איראן",
+    "יחסי ישראל ארצות הברית"
+  ],
+  "intro": "דונלד טראמפ אמר כי הוא מצפה לפגוש את גדי איזנקוט בשבוע הבא והציג את איראן כאחד הנושאים המרכזיים. פרטי סדר היום וההחלטות האפשריות טרם פורסמו.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "בדיווחי ToI ו־JPost צוטט טראמפ כאומר שאיזנקוט לא יאפשר לאיראן להשיג נשק גרעיני. הדברים משקפים את עמדת הנשיא ולא הסכם בין הממשלות."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "הסימנים הבאים יהיו הודעה רשמית על מועד הפגישה והצהרה משותפת. עד אז מדובר בפגישה צפויה ובעמדות פומביות."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Times of Israel — Live updates, Trump touts potential meeting with Eisenkot",
+      "url": "https://www.timesofisrael.com/liveblog-december-15-2026/"
+    },
+    {
+      "label": "The Jerusalem Post — Israel politics live updates",
+      "url": "https://www.jpost.com/israel-election-2026/2026-12-15/live-updates-918217"
+    }
+  ],
+  "sourceNote": "הדברים מיוחסים לציטוטים של טראמפ כפי שדווחו ב־ToI וב־JPost."
+},
+{
+  "slug": "idf-strikes-hezbollah-bekaa-underground-sites-december-15-2026",
+  "category": "ביטחון",
+  "contentType": "news",
+  "title": "צה״ל תקף תשתיות תת־קרקעיות של חיזבאללה בבקעת לבנון",
+  "description": "צה״ל מסר כי תקף אתרים ששימשו לייצור ולאחסון אמצעי לחימה במזרח לבנון. לא דווח מיד על נפגעים.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "צה״ל",
+    "לבנון",
+    "בקעת הלבנון",
+    "חיזבאללה"
+  ],
+  "intro": "צה״ל הודיע כי תקף ב־14 בדצמבר תשתיות תת־קרקעיות של חיזבאללה באזור בקעת הלבנון, ובהן אתר שלפי הצבא שימש בעבר לייצור טילים.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "לפי Reuters ו־Al Jazeera, התקיפות בוצעו לאחר זיהוי פעילות של חיזבאללה. לבנון דיווחה על כמה תקיפות במזרח המדינה, ולא פורסם מידע מאומת על נפגעים."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "התקיפות התרחשו למרות הפסקת האש שנכנסה לתוקף ביוני. אין די מידע לקבוע אם מדובר באירוע נקודתי או בשינוי מדיניות."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters — Israeli military says it struck Hezbollah infrastructure in eastern Lebanon",
+      "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-hezbollah-infrastructure-eastern-lebanon-2026-12-14/"
+    },
+    {
+      "label": "Al Jazeera — Israel strikes Lebanon in first attack under new Eisenkot government",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+    },
+    {
+      "label": "ThePrint / Reuters — Israeli military says it struck Hezbollah infrastructure",
+      "url": "https://theprint.in/world/israeli-military-says-it-struck-hezbollah-infrastructure-in-eastern-lebanon/3126741/"
+    }
+  ],
+  "sourceNote": "טענות על השימוש באתרים מיוחסות לצה״ל; היעדר דיווח מיידי על נפגעים מיוחס ל־Reuters ולדיווחי לבנון."
+},
+{
+  "slug": "netanyahu-targets-utj-weak-link-eisenkot-coalition-december-15-2026",
+  "category": "פוליטיקה וממשל",
+  "contentType": "news",
+  "title": "נתניהו מזהה את יהדות התורה כחוליה החלשה בקואליציית איזנקוט",
+  "description": "לפי JPost, הליכוד מתכנן להפעיל לחץ פוליטי וציבורי על נציגי יהדות התורה כדי לערער את השותפות בממשלה.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "בנימין נתניהו",
+    "יהדות התורה",
+    "גדי איזנקוט",
+    "הליכוד"
+  ],
+  "intro": "בנימין נתניהו מזהה לפי JPost את יהדות התורה כנקודת תורפה אפשרית בקואליציה של גדי איזנקוט. לפי הדיווח, הליכוד מבקש להפעיל לחץ סביב סוגיות דת ומדינה.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "יהדות התורה הצטרפה לקואליציה לאחר משא ומתן על תקציבי חינוך, מעמד תלמידי הישיבות וסוגיות דת ומדינה. חלק מההתחייבויות עשויות להתנגש עם הבטחות של שותפים אחרים."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "זהו תיאור של אסטרטגיה פוליטית, לא הוכחה שהמפלגה עומדת לפרוש. הסימנים החשובים יהיו הצבעות תקציביות ועמדת הנהגת יהדות התורה."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Jerusalem Post — Netanyahu targets UTJ as weak link in Eisenkot government",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918273"
+    },
+    {
+      "label": "The Times of Israel — Abbas said demanding Ra’am join government",
+      "url": "https://www.timesofisrael.com/abbas-said-demanding-raam-join-government-warns-outside-support-wont-last-forever/"
+    }
+  ],
+  "sourceNote": "האסטרטגיה מיוחסת לדיווח JPost. אין הודעה רשמית על פרישת יהדות התורה."
+},
+{
+  "slug": "shas-will-not-join-eisenkot-government-december-15-2026",
+  "category": "פוליטיקה וממשל",
+  "contentType": "news",
+  "title": "ש״ס לא תצטרף לממשלת איזנקוט, לפי דיווח: הקואליציה נותרת צרה",
+  "description": "דיווח פוליטי מ־15 בדצמבר מצביע על החלטה צפויה של ש״ס להישאר באופוזיציה.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "ש״ס",
+    "גדי איזנקוט",
+    "הקואליציה",
+    "הכנסת"
+  ],
+  "intro": "ש״ס לא צפויה להצטרף לממשלת גדי איזנקוט, כך דווח ב־JPost. לפי הדיווח, רב המפלגה צפוי לאשר את העמדה, וההחלטה משאירה את הממשלה ללא אחת השותפות החרדיות האפשריות.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "הדיווח מתאר החלטה צפויה ולא הודעה רשמית מלאה. הצטרפות ש״ס הייתה עשויה להרחיב את בסיס התמיכה של הממשלה, אך גם לדרוש פשרות."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "השלב הבא הוא הצהרה רשמית של הנהגת ש״ס והאם יימשכו מגעים בנושאים מוגדרים. עד אז יש לתאר את המהלך כדיווח ולא כהחלטה שהושלמה."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Jerusalem Post — Shas will not join Eisenkot government, report",
+      "url": "https://www.jpost.com/israel-election-2026/2026-12-15/live-updates-918217"
+    },
+    {
+      "label": "The Times of Israel — The Daily Edition, 15 December 2026",
+      "url": "https://www.timesofisrael.com/the-daily-edition/2026-12-15/"
+    }
+  ],
+  "sourceNote": "עמדת ש״ס מיוחסת לדיווח JPost. לא פורסמה הודעה רשמית עצמאית של המפלגה."
+},
+{
+  "slug": "supreme-court-amit-herzog-oct7-panel-selection-december-15-2026",
+  "category": "משפט וממשל",
+  "contentType": "news",
+  "title": "נשיא העליון נפגש עם הרצוג: החל הליך בחירת חברי ועדת חקירת 7 באוקטובר",
+  "description": "יצחק עמית נפגש עם נשיא המדינה ועם נציגי ציבור כדי לדון בהרכב ועדת החקירה הממלכתית.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "יצחק עמית",
+    "יצחק הרצוג",
+    "ועדת חקירה ממלכתית",
+    "7 באוקטובר"
+  ],
+  "intro": "נשיא בית המשפט העליון יצחק עמית נפגש עם יצחק הרצוג ועם נציגים נוספים כחלק מגיבוש הרכב ועדת החקירה הממלכתית לאירועי 7 באוקטובר.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "הממשלה אישרה את הקמת הוועדה, אך ההרכב טרם נקבע. לפי JPost ו־ToI, עמית החל בהתייעצויות לקראת מינוי חברי הוועדה."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "לא הוכרזו כל חברי הוועדה ולא פורסם כתב מינוי סופי. תחילת ההתייעצויות אינה שקולה לפתיחת חקירה או לפרסום מסקנות."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Jerusalem Post — Supreme Court President Amit meets Herzog to discuss Oct. 7 inquiry panel",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918261"
+    },
+    {
+      "label": "The Times of Israel — Meeting Amit on makeup of Oct. 7 probe panel",
+      "url": "https://www.timesofisrael.com/meeting-amit-on-makeup-of-oct-7-probe-panel-herzog-and-kahana-emphasize-need-for-broad-public-trust/"
+    }
+  ],
+  "sourceNote": "הפגישות מיוחסות ל־JPost ול־ToI. הוועדה אושרה אך הרכבה הסופי טרם פורסם."
+},
+{
+  "slug": "justice-minister-forer-judicial-system-public-not-politicians-december-15-2026",
+  "category": "משפט וממשל",
+  "contentType": "news",
+  "title": "שר המשפטים החדש: מערכת המשפט אינה רכושם של פוליטיקאים",
+  "description": "אבי פורר הציג מסר של עצמאות מוסדית ושירות לציבור לאחר תקופה של עימות בין הממשלה למערכת המשפט.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "אבי פורר",
+    "שר המשפטים",
+    "מערכת המשפט",
+    "עצמאות שיפוטית"
+  ],
+  "intro": "שר המשפטים החדש אבי פורר אמר עם כניסתו לתפקיד כי מערכת המשפט אינה רכושם של פוליטיקאים או של אנשי מקצוע, אלא שייכת לכל אזרחי ישראל.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "לפי ToI, פורר אמר כי מערכת המשפט קיימת כדי לשרת את הציבור. הוא החליף את יריב לוין, שהיה ממובילי המהלכים לשינוי מערכת המשפט בממשלה הקודמת."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "ההצהרה אינה מפרטת תוכנית חקיקה או שינוי מוסדי שכבר אושר. המדדים יהיו היחס לעצמאות היועצת המשפטית וקידום חקיקה."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Times of Israel — Incoming justice minister: Judicial system ‘not the property of politicians’",
+      "url": "https://www.timesofisrael.com/incoming-justice-minister-judicial-system-not-the-property-of-politicians/"
+    },
+    {
+      "label": "The Jerusalem Post — Israel politics live updates",
+      "url": "https://www.jpost.com/israel-election-2026/2026-12-15/live-updates-918217"
+    }
+  ],
+  "sourceNote": "הציטוט מיוחס לדיווח ToI. לא הוצגה תוכנית חקיקה חדשה."
+},
+{
+  "slug": "knesset-ben-barak-pindrus-committee-chairmen-december-15-2026",
+  "category": "פוליטיקה וכנסת",
+  "contentType": "news",
+  "title": "בן ברק ופינדרוס נבחרו לעמוד בראש ועדות מפתח בכנסת",
+  "description": "רם בן ברק נבחר לראשות ועדת החוץ והביטחון ויצחק פינדרוס לראשות ועדת הכספים.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "רם בן ברק",
+    "יצחק פינדרוס",
+    "ועדת הכספים",
+    "ועדת החוץ והביטחון"
+  ],
+  "intro": "הכנסת אישרה את בחירתם של רם בן ברק מיש עתיד ויצחק פינדרוס מיהדות התורה לראשות שתי ועדות מרכזיות לאחר הקמת הממשלה.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "בן ברק נבחר לוועדת החוץ והביטחון במקום אביגדור ליברמן, ופינדרוס נבחר לוועדת הכספים במקום לירן אבישר בן־חורין. ועדת הכספים תהיה מרכזית לקראת דיוני התקציב."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "הבחירה משקפת גם את ההסכמים הקואליציוניים. תפקוד הוועדות ייבחן לפי עצמאות הפיקוח והיכולת לקיים דיון מקצועי."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Times of Israel — Pindrus, Ben Barak elected to head powerful Knesset panels",
+      "url": "https://www.timesofisrael.com/liveblog_entry/pindrus-ben-barak-elected-to-head-powerful-knesset-panels/"
+    },
+    {
+      "label": "The Jerusalem Post — Israel politics live updates",
+      "url": "https://www.jpost.com/israel-election-2026/2026-12-15/live-updates-918217"
+    }
+  ],
+  "sourceNote": "פרטי המינויים מיוחסים ל־ToI ול־JPost."
+},
+{
+  "slug": "israel-cabinet-seven-deputy-ministers-druze-appointments-december-15-2026",
+  "category": "ממשלה ומינויים",
+  "contentType": "news",
+  "title": "הממשלה אישרה שבעה סגני שרים, בהם שני חברי כנסת דרוזים",
+  "description": "הקבינט אישר מינויים במשרדי הביטחון, ראש הממשלה, החוץ, הפנים, האוצר, החינוך והביטחון הלאומי.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "סגני שרים",
+    "ממשלת איזנקוט",
+    "חברי כנסת דרוזים",
+    "חמד עמאר"
+  ],
+  "intro": "הממשלה אישרה שבעה מינויים לתפקידי סגני שרים, בהם שני חברי כנסת דרוזים. המינויים מחלקים אחריות בשבעה משרדי ממשלה.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "חמד עמאר אושר כסגן שר הביטחון; כמיל אבו רוקון כסגן שר במשרד ראש הממשלה; ודבורה שריפיאן בכר כסגנית שר החוץ. מינויים נוספים אושרו במשרדי הפנים, האוצר, החינוך והביטחון הלאומי."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "לפי ToI, הממשלה כוללת 23 שרים ושבעה סגני שרים. תפקיד סגן שר אינו זהה לתפקיד שר ואינו מעניק אוטומטית שליטה מלאה במשרד."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Times of Israel — Cabinet approves appointments of 7 deputy ministers, including two Druze MKs",
+      "url": "https://www.timesofisrael.com/liveblog_entry/cabinet-approves-appointments-of-7-deputy-ministers-including-two-druze-mks"
+    },
+    {
+      "label": "The Times of Israel — Eisenkot holds first meeting with AG",
+      "url": "https://www.timesofisrael.com/eisenkot-holds-first-meeting-with-ag-who-had-bitter-ties-with-last-government/"
+    }
+  ],
+  "sourceNote": "רשימת המינויים מיוחסת לדיווח ToI."
+},
+{
+  "slug": "israel-november-cpi-inflation-1-4-percent-december-15-2026",
+  "category": "כלכלה ויוקר המחיה",
+  "contentType": "news",
+  "title": "האינפלציה בישראל עלתה ל־1.4% בנובמבר, המדד ירד ב־0.2%",
+  "description": "הלמ״ס דיווחה על ירידה חודשית במדד לצד עלייה בקצב האינפלציה השנתי. הנתון נותר בתוך יעד בנק ישראל.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "אינפלציה בישראל",
+    "מדד המחירים לצרכן",
+    "הלמ״ס",
+    "נובמבר 2026",
+    "בנק ישראל"
+  ],
+  "intro": "האינפלציה השנתית בישראל עלתה ל־1.4% בנובמבר לעומת 1.1% באוקטובר, בעוד שמדד המחירים ירד ב־0.2% בחישוב חודשי. הנתונים תאמו את תחזיות Reuters והותירו את האינפלציה בתוך יעד בנק ישראל.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "המדד החודשי משווה לאוקטובר והנתון השנתי לנובמבר אשתקד. ירידה חודשית אינה אומרת שכל סעיפי הצריכה הוזלו או שכל משקי הבית חוו ירידה דומה."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "בנק ישראל הותיר בנובמבר את הריבית ברמה של 3.25%. ההחלטה הבאה נקבעה ל־4 בינואר, והבנק יבחן גם פעילות כלכלית ושער חליפין."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reuters — Israel inflation rate rises to 1.4% in November",
+      "url": "https://www.reuters.com/world/middle-east/israel-inflation-rate-rises-14-november-within-1-3-target-2026-12-15/"
+    },
+    {
+      "label": "Israel Central Bureau of Statistics — Main Indicators",
+      "url": "https://www.cbs.gov.il/en/Pages/Main-Indicators.aspx"
+    }
+  ],
+  "sourceNote": "הנתונים מיוחסים להודעת הלמ״ס ולדיווח Reuters."
+},
+{
+  "slug": "israel-terror-victims-103448-national-insurance-december-15-2026",
+  "category": "חברה ובריאות",
+  "contentType": "news",
+  "title": "נתוני הביטוח הלאומי: יותר מ־103 אלף נפגעי פעולות איבה חיים בישראל",
+  "description": "לפי נתוני הביטוח הלאומי, כ־86% מהנפגעים הוכרו מאז 7 באוקטובר ויותר מ־27 אלף מתמודדים עם נכות מעל 20%.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "נפגעי פעולות איבה",
+    "ביטוח לאומי",
+    "7 באוקטובר",
+    "שיקום נפגעים"
+  ],
+  "intro": "נתונים שפרסם המוסד לביטוח לאומי מצביעים על 103,448 נפגעי פעולות איבה המוכרים בישראל. לפי JPost, 88,688 מהם הוכרו מאז 7 באוקטובר ו־27,157 מוכרים עם דרגת נכות העולה על 20%.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "הנתונים מתייחסים לאנשים שהוכרו במסגרת מנגנוני הביטוח הלאומי, ולא לספירה כללית של כל מי שנפגעו נפשית או פיזית."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "הגידול מציב אתגר למערכות הבריאות, הרווחה והשיקום. הנתון המצטבר אינו מפרט לבדו את סוגי הפגיעה או את היקף הטיפול שכל אדם זקוק לו."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Jerusalem Post — Over 100,000 terror victims live in Israel, data reveals",
+      "url": "https://www.jpost.com/israel-news/article-918223"
+    },
+    {
+      "label": "National Insurance Institute of Israel — Official website",
+      "url": "https://www.btl.gov.il/English%20Homepage/Pages/default.aspx"
+    }
+  ],
+  "sourceNote": "המספרים מיוחסים לנתוני הביטוח הלאומי כפי שצוטטו ב־JPost."
+},
+{
+  "slug": "zafran-security-funding-100-130m-unicorn-talks-december-15-2026",
+  "category": "טכנולוגיה ועסקים",
+  "contentType": "news",
+  "title": "Zafran הישראלית במגעים לגיוס עד 130 מיליון דולר לפי שווי של כמיליארד",
+  "description": "חברת הסייבר בוחנת סבב גיוס שעשוי להפוך אותה ליוניקורן. המגעים טרם הושלמו.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "Zafran Security",
+    "סייבר ישראלי",
+    "גיוס הון",
+    "סטארט־אפ ישראלי"
+  ],
+  "intro": "חברת הסייבר הישראלית Zafran Security מנהלת מגעים לגיוס של 100 עד 130 מיליון דולר, לפי שווי שעשוי להגיע למיליארד דולר, כך דיווח Globes. לא נבחר משקיע מוביל ולא נחתם הסכם סופי.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "לפי Globes, החברה מנהלת שיחות עם כמה משקיעים. Techwire ציין כי היא פועלת בתחום אבטחת מערכות ארגוניות וסוכני AI."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "השווי המדווח הוא הערכה של תנאי המשא ומתן ולא שווי שנקבע בעסקה שהושלמה."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Globes — Zafran Security raising funds at $1b valuation",
+      "url": "https://en.globes.co.il/en/article-zafran-security-raising-funds-at-1b-valuation-1001567292"
+    },
+    {
+      "label": "Techwire — Israeli tech news",
+      "url": "https://www.techwire.co.il/en"
+    }
+  ],
+  "sourceNote": "היקף הגיוס והשווי מיוחסים לדיווח Globes. מדובר במגעים שלא הושלמו."
+},
+{
+  "slug": "wonderful-israeli-ai-startup-125m-arr-december-15-2026",
+  "category": "בינה מלאכותית",
+  "contentType": "news",
+  "title": "Wonderful הישראלית מדווחת על ARR של 125 מיליון דולר",
+  "description": "חברת סוכני ה־AI טוענת שהגיעה לקצב הכנסות שנתי של 125 מיליון דולר בתוך 15 חודשים. הנתון אינו מבוקר.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "Wonderful AI",
+    "סטארט־אפ ישראלי",
+    "בינה מלאכותית",
+    "ARR"
+  ],
+  "intro": "חברת הבינה המלאכותית הישראלית Wonderful דיווחה כי הגיעה לקצב הכנסות חוזרות שנתי של 125 מיליון דולר בתוך 15 חודשים. הנתון הוצג על ידי המייסד־שותף רועי לזר.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "לפי Israel National News ו־Techwire, החברה הציגה עלייה מקצב הכנסות של כמיליון דולר ל־125 מיליון דולר. לא פורסמו דוחות מבוקרים לאימות עצמאי."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "ARR מחשב הכנסה חוזרת שנתית על בסיס הקצב הנוכחי ואינו זהה להכנסה בפועל, לרווח או לתזרים מזומנים."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Israel National News — Israeli AI startup reaches $125 million in 15 months",
+      "url": "https://www.israelnationalnews.com/news/438688"
+    },
+    {
+      "label": "Techwire — Wonderful says it hit $125M ARR in 15 months",
+      "url": "https://www.techwire.co.il/en"
+    }
+  ],
+  "sourceNote": "נתון ה־125 מיליון דולר מיוחס להצהרת המייסד ולדיווחים שציטטו אותה."
+},
+{
+  "slug": "israel-meta-whatsapp-instinct-competition-authority-injunction-december-15-2026",
+  "category": "טכנולוגיה ורגולציה",
+  "contentType": "news",
+  "title": "רשות התחרות מבקשת למנוע ממטא לחסום את Instinct בוואטסאפ",
+  "description": "הרשות הודיעה שתבקש צו ביניים נגד חסימת סוכני AI חיצוניים. טרם פורסמה החלטה של בית הדין לתחרות.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "מטא",
+    "WhatsApp",
+    "Instinct",
+    "רשות התחרות",
+    "סוכני AI"
+  ],
+  "intro": "רשות התחרות בישראל הודיעה כי תפנה לבית הדין לתחרות בבקשה לצו ביניים נגד חסימת Instinct וסוכני AI חיצוניים ב־WhatsApp. הרשות בוחנת אם המהלך עלול לפגוע בתחרות.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "לפי Slate ו־Techwire, הרשות מבקשת למנוע את החסימה עד לסיום בדיקה מעמיקה. היא בוחנת אם WhatsApp מחזיקה כוח שוק משמעותי בישראל."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "לא פורסמה החלטה של בית הדין ולא נקבע מועד דיון. הטענות נגד מטא הן חשדות הנבדקים ולא קביעה שיפוטית סופית."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Slate — Israel seeks order to stop WhatsApp’s Instinct block",
+      "url": "https://www.slate.co.il/en/news/2026-12-15-competition-authority-whatsapp-instinct-injunction"
+    },
+    {
+      "label": "Techwire — Israel asks court to stop Meta blocking Instinct",
+      "url": "https://www.techwire.co.il/en"
+    }
+  ],
+  "sourceNote": "הבקשה מיוחסת להודעת רשות התחרות כפי שדווחה ב־Slate וב־Techwire."
+},
+{
+  "slug": "israel-access-to-space-startup-subsidy-35-percent-december-15-2026",
+  "category": "חלל וחדשנות",
+  "contentType": "news",
+  "title": "ישראל מציעה לחברות טכנולוגיה סבסוד של 35% לשיגור ניסויים לחלל",
+  "description": "תוכנית Access to Space בתקציב 60 מיליון שקל מבקשת לאפשר לחברות ישראליות להדגים טכנולוגיות בחלל. מועד הגשת הבקשות הוא 24 בדצמבר.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "Access to Space",
+    "רשות החדשנות",
+    "סוכנות החלל הישראלית",
+    "סטארט־אפים"
+  ],
+  "intro": "תוכנית Access to Space מציעה לחברות ישראליות סבסוד של 35% מעלויות שיגור זכאיות, לצד סיוע טכני ומנהלי. התוכנית בתקציב של 60 מיליון שקל צפויה לבחור עד 15 חברות.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "התוכנית מופעלת על ידי Creation Space בתמיכת רשות החדשנות וסוכנות החלל הישראלית. היא מיועדת לטכנולוגיות היכולות להיבחן בתנאי חלל."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "הסיוע אינו מכסה את מלוא העלות. מועד הגשת הבקשות הוא 24 בדצמבר; הצלחת התוכנית תימדד במספר החברות שישגרו טכנולוגיות."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Jerusalem Post — Israel launches NIS 60m program to help local companies get tech into space",
+      "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-918029"
+    },
+    {
+      "label": "Creation Space — Access to Space program",
+      "url": "https://www.creation-space.com/"
+    },
+    {
+      "label": "Israel Innovation Authority — National R&D laboratory for access to space",
+      "url": "https://innovationisrael.org.il/en/press_release/space-lab-tech-2025/"
+    }
+  ],
+  "sourceNote": "תנאי התוכנית מיוחסים ל־JPost ולאתר Creation Space."
+},
+{
+  "slug": "israel-culture-ministry-cancels-state-film-awards-december-15-2026",
+  "category": "תרבות ואמנות",
+  "contentType": "news",
+  "title": "שר התרבות גילעד קריב ביטל את טקס פרסי הקולנוע הממשלתי",
+  "description": "הטקס שיזם קודמו מיקי זוהר בוטל, אך חלוקת פרסי 2026 תימשך. המשרד מעריך שההחלטה תחסוך כמיליון שקל.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "גילעד קריב",
+    "משרד התרבות",
+    "פרסי הקולנוע",
+    "מיקי זוהר"
+  ],
+  "intro": "שר התרבות גילעד קריב הודיע על ביטול טקס פרסי הקולנוע הממשלתי שיזם קודמו מיקי זוהר. לפי הודעת המשרד, הטקס לא ייערך, אך חלוקת הפרסים לשנת 2026 תימשך.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "הטקס נועד לשמש חלופה לפרסי אופיר לאחר מחלוקת פוליטית על תכני סרטים. קריב החליט לבטל את האירוע לאחר התייעצות עם גורמי מקצוע ויועצים משפטיים."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "המשרד מסר כי תיבחן מתכונת חדשה ב־2027. פרטי המתכונת והיקף התמיכה העתידית בתעשייה עדיין לא פורסמו."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Jerusalem Post — Culture Ministry cancels state-sponsored film awards",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918299"
+    },
+    {
+      "label": "The Times of Israel — New culture minister scraps film award created by predecessor",
+      "url": "https://www.timesofisrael.com/liveblog_entry/new-culture-minister-scraps-film-award-created-by-his-predecessor-to-protest-pro-palestinian-ophirs/"
+    }
+  ],
+  "sourceNote": "ההחלטה מיוחסת להודעת משרד התרבות כפי שצוטטה ב־JPost וב־ToI."
+},
+{
+  "slug": "beitar-hapoel-teddy-stadium-violence-arrests-december-15-2026",
+  "category": "ספורט וחברה",
+  "contentType": "news",
+  "title": "13 אוהדים נעצרו לאחר עימותים ופריצה למגרש במשחק בטדי",
+  "description": "המשטרה דיווחה על פריצה של אוהדים לכר הדשא ועימותים בין הקהלים ובין שוטרים. המשחק הסתיים בניצחון בית״ר 0:1.",
+  "publishedAt": "2026-12-15T20:10:00+02:00",
+  "displayDate": "15 בדצמבר 2026",
+  "readTime": "5 דקות קריאה",
+  "keywords": [
+    "בית״ר ירושלים",
+    "הפועל תל אביב",
+    "אצטדיון טדי",
+    "אלימות בספורט"
+  ],
+  "intro": "המשטרה עצרה 13 בני אדם לאחר שמאות אוהדים פרצו לכר הדשא באצטדיון טדי בירושלים בתום המשחק בין בית״ר ירושלים להפועל תל אביב ב־14 בדצמבר.",
+  "sections": [
+    {
+      "heading": "מה ידוע",
+      "paragraphs": [
+        "לפי JPost ו־ToI, מאות אוהדים נכנסו למגרש ושוטרים רכובים נכנסו כדי להפריד בין הקהלים. המשטרה מסרה כי חלק מהאוהדים השליכו חפצים לעבר שוטרים וסדרנים."
+      ]
+    },
+    {
+      "heading": "ההקשר והשלבים הבאים",
+      "paragraphs": [
+        "האירועים עשויים להוביל להליכים משמעתיים, קנסות או הגבלות קהל. מעצר אינו הרשעה והאחריות האישית תיקבע לפי ראיות."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Jerusalem Post — Thirteen arrested after fans storm Teddy Stadium",
+      "url": "https://www.jpost.com/israel-news/sports/article-918233"
+    },
+    {
+      "label": "The Times of Israel — Police: fans storm pitch after soccer match in Jerusalem",
+      "url": "https://www.timesofisrael.com/liveblog_entry/police-3-arrested-after-hundreds-of-fans-storm-pitch-at-end-of-soccer-match-in-jerusalem/"
+    }
+  ],
+  "sourceNote": "מספר העצורים מיוחס לדיווחי המשטרה כפי שצוטטו ב־JPost וב־ToI."
+}
 ];
