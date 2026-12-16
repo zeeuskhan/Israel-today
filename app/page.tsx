@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { articles } from "./articles";
 import { extraArticles } from "./articles-extra";
+import { evergreenArticles } from "./articles-evergreen";
 import { categoryPath } from "./category-utils";
 import Pagination from "./components/pagination";
 
@@ -22,7 +23,9 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
   };
 }
 
-const sortedArticles = [...articles, ...extraArticles].sort((a, b) => Date.parse(b.updatedAt ?? b.publishedAt) - Date.parse(a.updatedAt ?? a.publishedAt));
+const allArticles = [...articles, ...extraArticles, ...evergreenArticles];
+const sortedArticles = allArticles.filter((article) => article.contentType !== "evergreen").sort((a, b) => Date.parse(b.updatedAt ?? b.publishedAt) - Date.parse(a.updatedAt ?? a.publishedAt));
+const evergreenGuides = [...evergreenArticles].sort((a, b) => a.title.localeCompare(b.title, "he"));
 const lead = sortedArticles[0];
 const PAGE_SIZE = 12;
 
@@ -32,7 +35,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ p
   const totalPages = Math.max(1, Math.ceil(sortedArticles.length / PAGE_SIZE));
   const currentPage = Math.min(requestedPage, totalPages);
   const pageArticles = sortedArticles.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
-  const categories = [...new Set(sortedArticles.map((article) => article.category))];
+  const categories = [...new Set(allArticles.map((article) => article.category))];
   const categoryCounts = categories.map((category) => ({
     category,
     count: sortedArticles.filter((article) => article.category === category).length
@@ -53,7 +56,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ p
             <button type="submit">חיפוש</button>
           </form>
         </div>
-        <nav className="nav" aria-label="ניווט ראשי"><Link href="/">ראשי</Link><Link href="/#latest">כל החדשות</Link><Link href="/search">חיפוש</Link><Link href="/salary-tax-toolkit">מחשבון שכר ומסים</Link>{categories.map(category=><Link href={categoryPath(category)} key={category}>{category}</Link>)}</nav>
+        <nav className="nav" aria-label="ניווט ראשי"><Link href="/">ראשי</Link><Link href="/#latest">כל החדשות</Link><Link href="/search">חיפוש</Link><Link href="/salary-tax-toolkit">מחשבון שכר ומסים</Link><Link href="/guides">מדריכים שימושיים</Link>{categories.map(category=><Link href={categoryPath(category)} key={category}>{category}</Link>)}</nav>
       </div></header>
       <div className="breaking"><div className="container"><strong>העדכונים האחרונים</strong><span>הכתבות האחרונות מישראל — עם ייחוס למקורות וקישור לפרסום המקורי.</span></div></div>
       <main className="container" id="top">
@@ -94,6 +97,10 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ p
           </article>)}
         </section>
         <Pagination currentPage={currentPage} totalPages={totalPages} hrefForPage={(page) => `/?page=${page}#latest`}/>
+        <section className="category-section" aria-labelledby="evergreen-guides-title" id="guides">
+          <div className="section-head"><h2 id="evergreen-guides-title">מדריכים שימושיים לחיים בישראל</h2><Link href="/guides">לכל המדריכים ←</Link></div>
+          <div className="category-links">{evergreenGuides.map((guide) => <article className="category-entry" key={guide.slug}><span className="meta">מדריך מעשי • {guide.readTime}</span><h3><Link href={\`/articles/\${guide.slug}\`}>{guide.title}</Link></h3><p>{guide.description}</p></article>)}</div>
+        </section>
         <div className="notice"><strong>שקיפות מערכתית:</strong> הכתבות מבוססות על המקורות המקושרים בכל עמוד. דיווחים מיוחסים לכלי התקשורת או לרשויות שמסרו אותם; טענות שטרם אומתו מוצגות כטענות. אין מדובר בעדכון חי אוטומטי.</div>
       </main>
       <footer className="footer"><div className="container footer-inner">
