@@ -1,5 +1,6 @@
 import { articles } from "../articles";
 import { extraArticles } from "../articles-extra";
+import { evergreenArticles } from "../articles-evergreen";
 
 const baseUrl = "https://todayisrael.vercel.app";
 
@@ -8,7 +9,7 @@ function escapeXml(value: string) {
 }
 
 export async function GET() {
-  const items = [...articles, ...extraArticles].sort((a, b) => Date.parse(b.updatedAt ?? b.publishedAt) - Date.parse(a.updatedAt ?? a.publishedAt)).map((article) => `
+  const items = [...articles, ...extraArticles, ...evergreenArticles].filter((article) => article.contentType !== "evergreen").sort((a, b) => Date.parse(b.updatedAt ?? b.publishedAt) - Date.parse(a.updatedAt ?? a.publishedAt)).map((article) => `
     <item>
       <title>${escapeXml(article.title)}</title>
       <link>${baseUrl}/articles/${article.slug}</link>
