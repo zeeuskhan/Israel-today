@@ -38,7 +38,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ p
   const categories = [...new Set(allArticles.map((article) => article.category))];
   const categoryCounts = categories.map((category) => ({
     category,
-    count: sortedArticles.filter((article) => article.category === category).length
+    count: allArticles.filter((article) => article.category === category).length
   }));
   const today = new Intl.DateTimeFormat("he-IL", { timeZone: "Asia/Jerusalem", dateStyle: "full" }).format(new Date());
   const formatDate = (value: string) => new Intl.DateTimeFormat("he-IL", { timeZone: "Asia/Jerusalem", dateStyle: "long" }).format(new Date(value));
