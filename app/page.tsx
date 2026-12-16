@@ -99,7 +99,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ p
         <Pagination currentPage={currentPage} totalPages={totalPages} hrefForPage={(page) => `/?page=${page}#latest`}/>
         <section className="category-section" aria-labelledby="evergreen-guides-title" id="guides">
           <div className="section-head"><h2 id="evergreen-guides-title">מדריכים שימושיים לחיים בישראל</h2><Link href="/guides">לכל המדריכים ←</Link></div>
-          <div className="category-links">{evergreenGuides.map((guide) => <article className="category-entry" key={guide.slug}><span className="meta">מדריך מעשי • {guide.readTime}</span><h3><Link href={\`/articles/\${guide.slug}\`}>{guide.title}</Link></h3><p>{guide.description}</p></article>)}</div>
+          <div className="category-links">{evergreenGuides.map((guide) => <article className="category-entry" key={guide.slug}><span className="meta">מדריך מעשי • {guide.readTime}</span><h3><Link href={`/articles/${guide.slug}`}>{guide.title}</Link></h3><p>{guide.description}</p></article>)}</div>
         </section>
         <div className="notice"><strong>שקיפות מערכתית:</strong> הכתבות מבוססות על המקורות המקושרים בכל עמוד. דיווחים מיוחסים לכלי התקשורת או לרשויות שמסרו אותם; טענות שטרם אומתו מוצגות כטענות. אין מדובר בעדכון חי אוטומטי.</div>
       </main>
