@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
 import { articles } from "./articles";
 import { extraArticles } from "./articles-extra";
-const allArticles = [...articles, ...extraArticles];
+import { evergreenArticles } from "./articles-evergreen";
+const allArticles = [...articles, ...extraArticles, ...evergreenArticles];
 import { categoryPath } from "./category-utils";
 
 const baseUrl = "https://todayisrael.vercel.app";
