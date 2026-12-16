@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { articles, getArticle } from "../../articles";
 import { extraArticles } from "../../articles-extra";
-const allArticles = [...articles, ...extraArticles];
-const getAnyArticle = (slug: string) => getArticle(slug) ?? extraArticles.find((article) => article.slug === slug);
+import { evergreenArticles } from "../../articles-evergreen";
+const allArticles = [...articles, ...extraArticles, ...evergreenArticles];
+const getAnyArticle = (slug: string) => getArticle(slug) ?? extraArticles.find((article) => article.slug === slug) ?? evergreenArticles.find((article) => article.slug === slug);
 import { categoryPath } from "../../category-utils";
 import { notFound } from "next/navigation";
 import ArticleActions from "../../components/article-actions";
@@ -102,7 +103,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <header className="masthead"><div className="container">
         <Link href="/" className="brand">Israel <span>Today</span></Link>
         <div className="tagline">{isEnglish ? "Israel news — reporting, context and sources" : "חדשות ישראל — דיווחים, הקשר ומקורות"}</div>
-        <nav className="nav" aria-label="ניווט ראשי"><Link href="/">{isEnglish ? "Home" : "ראשי"}</Link><Link href="/#latest">{isEnglish ? "All articles" : "כל הכתבות"}</Link><Link href="/search">{isEnglish ? "Search" : "חיפוש"}</Link><a className="language-toggle" href={`https://translate.google.com/translate?sl=iw&tl=en&u=${encodeURIComponent(`${baseUrl}/articles/${article.slug}`)}`} hrefLang="en">English (automatic translation)</a></nav>
+        <nav className="nav" aria-label="ניווט ראשי"><Link href="/">{isEnglish ? "Home" : "ראשי"}</Link><Link href="/#latest">{isEnglish ? "All articles" : "כל הכתבות"}</Link><Link href="/search">{isEnglish ? "Search" : "חיפוש"}</Link><Link href="/guides">{isEnglish ? "Guides" : "מדריכים"}</Link><a className="language-toggle" href={`https://translate.google.com/translate?sl=iw&tl=en&u=${encodeURIComponent(`${baseUrl}/articles/${article.slug}`)}`} hrefLang="en">English (automatic translation)</a></nav>
       </div></header>
       <main className="container">
         <article className="article" itemScope itemType={article.contentType === "news" || !article.contentType ? "https://schema.org/NewsArticle" : "https://schema.org/Article"}>
