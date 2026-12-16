@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articles } from "../../articles";
 import { extraArticles } from "../../articles-extra";
-const allArticles = [...articles, ...extraArticles];
+import { evergreenArticles } from "../../articles-evergreen";
+const allArticles = [...articles, ...extraArticles, ...evergreenArticles];
 import { categoryFromSlug, categoryPath, categorySlugs } from "../../category-utils";
 import Pagination from "../../components/pagination";
 

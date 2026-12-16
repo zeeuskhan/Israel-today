@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
 import { articles } from "./articles";
 import { extraArticles } from "./articles-extra";
-const allArticles = [...articles, ...extraArticles];
+import { evergreenArticles } from "./articles-evergreen";
+const allArticles = [...articles, ...extraArticles, ...evergreenArticles];
 import { categoryPath } from "./category-utils";
 
 const baseUrl = "https://todayisrael.vercel.app";
@@ -20,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1
     },
     { url: `${baseUrl}/salary-tax-toolkit`, changeFrequency: "monthly" as const, priority: 0.85 },
-    ...["about", "editorial-policy", "privacy", "authors/editorial-team"].map((path) => ({
+    ...["about", "editorial-policy", "privacy", "authors/editorial-team", "guides"].map((path) => ({
       url: `${baseUrl}/${path}`,
       changeFrequency: "yearly" as const,
       priority: 0.3

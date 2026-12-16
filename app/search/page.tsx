@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { articles } from "../articles";
 import { extraArticles } from "../articles-extra";
-const allArticles = [...articles, ...extraArticles];
+import { evergreenArticles } from "../articles-evergreen";
+const allArticles = [...articles, ...extraArticles, ...evergreenArticles];
 import { categoryPath } from "../category-utils";
 import Pagination from "../components/pagination";
 
