@@ -29,8 +29,8 @@ export async function generateMetadata({ params, searchParams }: { params: Promi
   const articleCount = allArticles.filter((article) => article.category === category || (category === "ביטחון" && article.category === "ביטחון ודיפלומטיה")).length;
   return {
     robots: articleCount < 2 ? { index: false, follow: true } : { index: true, follow: true },
-    title: `חדשות ${category} בישראל — עדכונים וכתבות`,
-    description: `כל הכתבות והעדכונים בנושא ${category} בישראל. דיווחים בעברית, הקשר וקישורים למקורות.`,
+    title: page > 1 ? `חדשות ${category} בישראל — עמוד ${page}` : `חדשות ${category} בישראל — עדכונים וכתבות`,
+    description: page > 1 ? `כתבות בנושא ${category} בישראל, עמוד ${page}, עם קישורים למקורות.` : `כל הכתבות והעדכונים בנושא ${category} בישראל. דיווחים בעברית, הקשר וקישורים למקורות.`,
     alternates: { canonical: page > 1 ? `${categoryPath(category)}?page=${page}` : categoryPath(category) },
     openGraph: {
       type: "website",
@@ -55,7 +55,8 @@ export default async function CategoryPage({ params, searchParams }: { params: P
   const pageSize = 10;
   const requestedPage = Math.max(1, Number.parseInt(query.page || "1", 10) || 1);
   const totalPages = Math.max(1, Math.ceil(items.length / pageSize));
-  const currentPage = Math.min(requestedPage, totalPages);
+  if (requestedPage > totalPages || (query.page !== undefined && !/^[1-9]\d*$/.test(query.page))) notFound();
+  const currentPage = requestedPage;
   const visibleItems = items.slice((currentPage - 1) * pageSize, currentPage * pageSize);
 
   const collectionData = {
@@ -64,12 +65,12 @@ export default async function CategoryPage({ params, searchParams }: { params: P
     name: `חדשות ${category} בישראל`,
     description: `כתבות ועדכונים בנושא ${category} בישראל.`,
     inLanguage: "he-IL",
-    url: baseUrl + categoryPath(category),
+    url: baseUrl + categoryPath(category) + (currentPage > 1 ? `?page=${currentPage}` : ""),
     mainEntity: {
       "@type": "ItemList",
-      itemListElement: items.map((article, index) => ({
+      itemListElement: visibleItems.map((article, index) => ({
         "@type": "ListItem",
-        position: index + 1,
+        position: (currentPage - 1) * pageSize + index + 1,
         url: `${baseUrl}/articles/${article.slug}`,
         name: article.title
       }))
@@ -100,7 +101,7 @@ export default async function CategoryPage({ params, searchParams }: { params: P
               ))}
             </div>
           ) : <p>טרם פורסמו כתבות בנושא זה.</p>}
-          <Pagination currentPage={currentPage} totalPages={totalPages} hrefForPage={(page) => `${categoryPath(category)}?page=${page}`}/>
+          <Pagination currentPage={currentPage} totalPages={totalPages} hrefForPage={(page) => page === 1 ? categoryPath(category) : `${categoryPath(category)}?page=${page}`}/>
         </section>
         <p className="more-link"><Link href="/">← חזרה לכל חדשות ישראל</Link></p>
       </main>
