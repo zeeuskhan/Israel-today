@@ -35,3 +35,13 @@ jobs:
 
       - name: Build and type-check
         run: npm run build
+      - name: SEO HTTP smoke tests
+        run: |
+          npm run start > /tmp/next-seo.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true; cat /tmp/next-seo.log' EXIT
+          for i in $(seq 1 60); do
+            if curl -fsS http://localhost:3000/ > /dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/seo-smoke.mjs
