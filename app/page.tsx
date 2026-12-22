@@ -5,13 +5,14 @@ import { extraArticles } from "./articles-extra";
 import { evergreenArticles } from "./articles-evergreen";
 import { categoryPath } from "./category-utils";
 import Pagination from "./components/pagination";
+import { notFound } from "next/navigation";
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<{ page?: string }> }): Promise<Metadata> {
   const params = await searchParams;
   const page = Math.max(1, Number.parseInt(params.page || "1", 10) || 1);
   return {
-    title: "חדשות ישראל היום: פוליטיקה, ביטחון, כלכלה וחברה",
-    description: "חדשות ישראל בעברית: כתבות ועדכונים על פוליטיקה, ביטחון, כלכלה, חברה ויחסי חוץ, עם קישורים למקורות.",
+    title: page > 1 ? `חדשות ישראל — עמוד ${page}` : "חדשות ישראל היום: פוליטיקה, ביטחון, כלכלה וחברה",
+    description: page > 1 ? `כתבות חדשות מישראל, עמוד ${page}, עם קישורים למקורות.` : "חדשות ישראל בעברית: כתבות ועדכונים על פוליטיקה, ביטחון, כלכלה, חברה ויחסי חוץ, עם קישורים למקורות.",
     alternates: { canonical: page > 1 ? `/?page=${page}` : "/" },
     openGraph: {
       type: "website",
@@ -33,7 +34,8 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ p
   const params = await searchParams;
   const requestedPage = Math.max(1, Number.parseInt(params.page || "1", 10) || 1);
   const totalPages = Math.max(1, Math.ceil(sortedArticles.length / PAGE_SIZE));
-  const currentPage = Math.min(requestedPage, totalPages);
+  if (requestedPage > totalPages || (params.page !== undefined && !/^[1-9]\d*$/.test(params.page))) notFound();
+  const currentPage = requestedPage;
   const pageArticles = sortedArticles.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
   const categories = [...new Set(allArticles.map((article) => article.category))];
   const categoryCounts = categories.map((category) => ({
@@ -96,7 +98,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ p
             </div>
           </article>)}
         </section>
-        <Pagination currentPage={currentPage} totalPages={totalPages} hrefForPage={(page) => `/?page=${page}#latest`}/>
+        <Pagination currentPage={currentPage} totalPages={totalPages} hrefForPage={(page) => page === 1 ? "/#latest" : `/?page=${page}#latest`}/>
         <section className="category-section" aria-labelledby="evergreen-guides-title" id="guides">
           <div className="section-head"><h2 id="evergreen-guides-title">מדריכים שימושיים לחיים בישראל</h2><Link href="/guides">לכל המדריכים ←</Link></div>
           <div className="category-links">{evergreenGuides.map((guide) => <article className="category-entry" key={guide.slug}><span className="meta">מדריך מעשי • {guide.readTime}</span><h3><Link href={`/articles/${guide.slug}`}>{guide.title}</Link></h3><p>{guide.description}</p></article>)}</div>
