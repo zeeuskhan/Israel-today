@@ -55,7 +55,8 @@ export default async function CategoryPage({ params, searchParams }: { params: P
   const pageSize = 10;
   const requestedPage = Math.max(1, Number.parseInt(query.page || "1", 10) || 1);
   const totalPages = Math.max(1, Math.ceil(items.length / pageSize));
-  const currentPage = Math.min(requestedPage, totalPages);
+  if (requestedPage > totalPages) notFound();
+  const currentPage = requestedPage;
   const visibleItems = items.slice((currentPage - 1) * pageSize, currentPage * pageSize);
 
   const collectionData = {
@@ -64,7 +65,7 @@ export default async function CategoryPage({ params, searchParams }: { params: P
     name: `חדשות ${category} בישראל`,
     description: `כתבות ועדכונים בנושא ${category} בישראל.`,
     inLanguage: "he-IL",
-    url: baseUrl + categoryPath(category),
+    url: baseUrl + categoryPath(category) + (currentPage > 1 ? `?page=${currentPage}` : ""),
     mainEntity: {
       "@type": "ItemList",
       itemListElement: items.map((article, index) => ({
