@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { articles } from "./articles";
@@ -33,7 +34,8 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ p
   const params = await searchParams;
   const requestedPage = Math.max(1, Number.parseInt(params.page || "1", 10) || 1);
   const totalPages = Math.max(1, Math.ceil(sortedArticles.length / PAGE_SIZE));
-  const currentPage = Math.min(requestedPage, totalPages);
+  if (requestedPage > totalPages) notFound();
+  const currentPage = requestedPage;
   const pageArticles = sortedArticles.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
   const categories = [...new Set(allArticles.map((article) => article.category))];
   const categoryCounts = categories.map((category) => ({
