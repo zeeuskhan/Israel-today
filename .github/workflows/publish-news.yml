@@ -1,5 +1,8 @@
 name: Publish Israel news
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-news.yml']
   schedule:
     - cron: '30 17 * * *'
   workflow_dispatch:
