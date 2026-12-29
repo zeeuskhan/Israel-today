@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import HorizontalAd from "./components/horizontal-ad";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -87,7 +88,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ p
 
         <div className="section-head" id="latest"><h2>כל החדשות מישראל</h2><span className="meta">{sortedArticles.length} כתבות</span></div>
         <section className="news-grid" aria-label="רשימת כתבות">
-          {pageArticles.map((article, index)=><div className="news-grid-entry" key={article.slug}><article className="news-card">
+          {pageArticles.map((article, index)=><Fragment key={article.slug}><article className="news-card">
             <div className="thumb" aria-hidden="true"><span>{article.category}</span></div>
             <div className="news-card-body">
               <span className="category"><Link href={categoryPath(article.category)}>{article.category}</Link></span>
@@ -96,7 +97,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ p
               <div className="meta">{formatDate(article.publishedAt)}　•　{article.readTime}</div>
               <Link className="read-more" href={`/articles/${article.slug}`}>לקריאת הכתבה ←</Link>
             </div>
-          </article>{(index + 1) % 3 === 0 && index < pageArticles.length - 1 && <HorizontalAd />}</div>)}
+          </article>{(index + 1) % 3 === 0 && index < pageArticles.length - 1 && <HorizontalAd />}</Fragment>)}
         </section>
         <Pagination currentPage={currentPage} totalPages={totalPages} hrefForPage={(page) => `/?page=${page}#latest`}/>
         <section className="category-section" aria-labelledby="evergreen-guides-title" id="guides">
