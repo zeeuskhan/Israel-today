@@ -48,6 +48,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="he-IL" dir="rtl">
       <body>
+        <script data-cfasync="false" src="https://afders.org/1/f07196f623babcc623ee6026e0254474" async />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }} />
         {children}
       </body>
