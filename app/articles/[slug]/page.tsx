@@ -1,3 +1,4 @@
+import HorizontalAd from "../../components/horizontal-ad";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { articles, getArticle } from "../../articles";
@@ -113,11 +114,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <p className="article-lead" itemProp="description">{article.intro}</p>
           <div className="article-meta"><time dateTime={article.publishedAt} itemProp="datePublished">{isEnglish ? "Published: " : "פורסם: "}{new Intl.DateTimeFormat(isEnglish ? "en-US" : "he-IL", { timeZone: "Asia/Jerusalem", dateStyle: "long" }).format(new Date(article.publishedAt))}</time>{article.updatedAt ? <span>　•　{isEnglish ? "Updated: " : "עודכן: "}{new Intl.DateTimeFormat(isEnglish ? "en-US" : "he-IL", { timeZone: "Asia/Jerusalem", dateStyle: "long" }).format(new Date(article.updatedAt))}</span> : null}　•　{article.readTime}　•　<Link href="/authors/editorial-team">{isEnglish ? "Israel Today Editorial Team" : "מערכת Israel Today"}</Link></div>
           <ArticleActions />
+          <HorizontalAd />
           <div className="article-body">
-            {article.sections.map((section) => (
+            {article.sections.map((section, sectionIndex) => (
               <section key={section.heading}>
                 <h2>{section.heading}</h2>
-                {section.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+                {section.paragraphs.map((paragraph, index) => <div key={index}><p>{paragraph}</p>{(index + 1) % 3 === 0 && index < section.paragraphs.length - 1 && <HorizontalAd />}</div>)}
+                {sectionIndex % 2 === 1 && sectionIndex < article.sections.length - 1 && <HorizontalAd />}
               </section>
             ))}
           </div>
