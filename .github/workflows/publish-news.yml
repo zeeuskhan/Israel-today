@@ -1,0 +1,40 @@
+name: Publish Israel news
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-news.yml']
+  schedule:
+    - cron: '30 17 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: israel-news-publishing
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate grounded Hebrew articles
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMEINI }}
+        run: node scripts/publish-israel-news.mjs
+      - name: Install and validate
+        run: |
+          npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+          npm run build
+      - name: Publish validated articles
+        run: |
+          git config user.name "Israel Today News Bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add app/articles-extra.ts
+          git diff --cached --quiet && exit 1
+          git commit -m "Publish daily Hebrew news"
+          git push origin HEAD:main
