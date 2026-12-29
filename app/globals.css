@@ -205,3 +205,10 @@ img,video,iframe{max-width:100%;height:auto}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* Publisher's fixed 728x90 banner; scroll on narrow screens without cropping. */
+.horizontal-ad{grid-column:1/-1;display:block;max-width:100%;margin:24px auto;text-align:center;clear:both;direction:ltr}
+.horizontal-ad-label{font-size:11px;color:var(--muted);margin-bottom:5px;direction:rtl}
+.horizontal-ad-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;text-align:center}
+.horizontal-ad iframe{display:block;width:728px;max-width:none;height:90px;border:0;margin:0 auto}
+@media print{.horizontal-ad{display:none!important}}
