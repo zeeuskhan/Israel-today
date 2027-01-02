@@ -5,7 +5,7 @@ const file='app/articles-extra.ts';
 const original=fs.readFileSync(file,'utf8');
 const existing=fs.readFileSync('app/articles.ts','utf8')+original;
 const date=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-const model=process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const model=process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const results=[];
 for(let i=0;i<5;i++){
  const prompt=`You are a careful Hebrew news editor. Today in Israel: ${date}. Research a distinct current Israel news story using Google Search. Existing slugs and recent coverage: ${existing.slice(-18000)}. Already selected: ${results.map(x=>x.title).join('; ')}. Return ONLY a JSON object with slug (unique lowercase English hyphenated), category, contentType:"news", title, description, publishedAt (ISO with Israel offset), displayDate (Hebrew), readTime, keywords (array), intro, sections (array of {heading,paragraphs:string[]}), sources (array of {label,url}), sourceNote. Write original, accurate, neutral Hebrew, at least 2000 Hebrew words per article, no invented facts or quotes. Use at least two credible source URLs from search results; clearly distinguish reporting and analysis. Avoid filler and duplication. If insufficient verified facts, choose another story.`;
