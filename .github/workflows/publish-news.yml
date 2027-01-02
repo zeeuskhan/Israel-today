@@ -25,6 +25,7 @@ jobs:
       - name: Generate grounded Hebrew articles (model fallback)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: node scripts/publish-israel-news.mjs
       - name: Install and validate
         run: |
