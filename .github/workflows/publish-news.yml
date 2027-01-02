@@ -24,7 +24,7 @@ jobs:
           node-version: 22
       - name: Generate grounded Hebrew articles
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMEINI }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/publish-israel-news.mjs
       - name: Install and validate
         run: |
