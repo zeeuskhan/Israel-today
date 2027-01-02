@@ -19,7 +19,7 @@ for(let i=0;i<5;i++){
   const data=await response.json(); const c=data.candidates?.[0];
   if(c?.finishReason!=='STOP') throw Error('Incomplete Gemini response');
   grounded=(c.groundingMetadata?.groundingChunks||[]).map(x=>x.web?.uri).filter(Boolean);
-  a=JSON.parse(c.content.parts.map(p=>p.text||'').join('').replace(/^\\s*```(?:json)?\\s*/,'').replace(/\\s*```\\s*$/,''));
+  a=JSON.parse(c.content.parts.map(p=>p.text||'').join('').replace(/^\s*```(?:json)?\s*/,'').replace(/\s*```\s*$/,''));
   if(!grounded.length) throw Error('No Gemini search grounding');
  } catch(err) {
   console.warn('Gemini unavailable or invalid response:',String(err.message).slice(0,150));
@@ -30,15 +30,17 @@ for(let i=0;i<5;i++){
    const d=await res.json(); if(d.status!=='completed') throw Error('Incomplete OpenAI response');
    const parts=(d.output||[]).flatMap(o=>o.content||[]);
    grounded=[...new Set([...(d.output||[]).flatMap(o=>o.action?.sources||[]).map(x=>x.url),...parts.flatMap(p=>p.annotations||[]).map(x=>x.url)].filter(u=>typeof u==='string'&&u.startsWith('https://')))];
-   a=JSON.parse(parts.filter(p=>p.type==='output_text').map(p=>p.text).join('').replace(/^\\s*```(?:json)?\\s*/,'').replace(/\\s*```\\s*$/,''));
+   a=JSON.parse(parts.filter(p=>p.type==='output_text').map(p=>p.text).join('').replace(/^\s*```(?:json)?\s*/,'').replace(/\s*```\s*$/,''));
    if(grounded.length<2) throw Error('Insufficient search sources');
   } catch(e){console.warn('Fallback failed:',String(e.message).slice(0,150));break;}
  }
+ try {
  const words=[a.intro,...(a.sections||[]).flatMap(s=>s.paragraphs||[])].join(' ').trim().split(/\s+/).length;
  if(words<2000||!/^[-a-z0-9]+$/.test(a.slug)||existing.includes(a.slug)||results.some(x=>x.slug===a.slug)||!a.title||!a.description||!a.category||!a.keywords?.length||!a.intro||!a.sections?.length||!a.sources?.length||!a.publishedAt||!a.displayDate||!a.readTime) throw Error('Article failed validation: '+i+' words='+words);
 
  a.sources=grounded.slice(0,8).map((url,j)=>({label:'מקור '+(j+1),url}));
  a.contentType='news'; results.push(a);
+ } catch(e){console.warn('Skipping invalid article:',String(e.message).slice(0,150));}
 }
 if(!results.length) throw Error('No valid articles generated');
 const pos=original.lastIndexOf('];'); if(pos<0) throw Error('Article array end not found');
